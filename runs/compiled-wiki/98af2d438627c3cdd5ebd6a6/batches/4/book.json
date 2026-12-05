@@ -1,0 +1,43 @@
+{
+  "space_id": "space_bing",
+  "fingerprint": "ccdcf4807132279ca5587b27263c24687d58b10c831576b2f137445a1f7a053c",
+  "pages": [
+    {
+      "title": "预算执行责任人",
+      "claims": [
+        {
+          "text": "决定：同意，由李四执行，编号 seed1000-0001-6。",
+          "evidence_ids": [
+            "V-5a86180d"
+          ]
+        },
+        {
+          "text": "决定：同意，由李四执行，编号 seed1000-0001-2。",
+          "evidence_ids": [
+            "V-676b2841"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "title": "任务负责人分配",
+      "claims": [
+        {
+          "text": "会议决定：由钱七负责该项，编号 seed1000-0038-0。",
+          "evidence_ids": [
+            "V-61eeb0e0"
+          ]
+        },
+        {
+          "text": "会议决定：由孙八负责该项，编号 seed1000-0006-1。",
+          "evidence_ids": [
+            "V-693992cf"
+          ]
+        }
+      ],
+      "links": []
+    }
+  ],
+  "status": "试验草稿，未发布"
+}

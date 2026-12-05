@@ -1,0 +1,37 @@
+{
+  "space_id": "space_bing",
+  "fingerprint": "0961d2631a8e437ad5d5ad2add456f203a89470010c773f3ac65a44dfb1bf80a",
+  "pages": [
+    {
+      "title": "预算执行责任人",
+      "claims": [
+        {
+          "text": "决定：同意，由周九执行，编号 seed1000-0015-0。",
+          "evidence_ids": [
+            "V-c9cc58ee"
+          ]
+        },
+        {
+          "text": "决定：同意，由周九执行，编号 seed1000-0007-0。",
+          "evidence_ids": [
+            "V-d4723ba8"
+          ]
+        },
+        {
+          "text": "决定：同意，由孙八执行，编号 seed1000-0012-0。",
+          "evidence_ids": [
+            "V-d83ac7c9"
+          ]
+        },
+        {
+          "text": "决定：同意，由王五执行，编号 seed1000-0001-5。",
+          "evidence_ids": [
+            "V-e0f7e355"
+          ]
+        }
+      ],
+      "links": []
+    }
+  ],
+  "status": "试验草稿，未发布"
+}

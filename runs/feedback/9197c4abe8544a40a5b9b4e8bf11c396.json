@@ -1,0 +1,28 @@
+{
+  "id": "9197c4abe8544a40a5b9b4e8bf11c396",
+  "project": "proj_jia",
+  "user_id": "u_wang",
+  "run_id": "http-9e7f50f6c866411287728b7a765c8a72",
+  "space_id": "space_jia",
+  "question": "甲项目流萤试点限额f49dc是多少？",
+  "evidence_ids": [
+    "V-d4d51d29"
+  ],
+  "note": "流萤试点限额f49dc为842万元。",
+  "source_type": "feedback",
+  "knowledge_type": "feedback",
+  "status": "resolved",
+  "created_at": "2026-12-01T09:48:58.122282+00:00",
+  "source_id": "fb-9197c4abe8544a40a5b9b4e8bf11c396",
+  "knowledge_ids": [
+    "V-46e34ff9"
+  ],
+  "review_status": "candidate",
+  "regression_run_id": "regression-37bd1bbdd99e4291b2b167b49ae95f13",
+  "regression_passed": true,
+  "regression_reply": "甲项目流萤试点限额f49dc为842万元。 [V-46e34ff9]",
+  "regression_evidence_ids": [
+    "V-46e34ff9"
+  ],
+  "regression_by": "u_wang"
+}

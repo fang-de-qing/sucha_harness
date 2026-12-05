@@ -1,0 +1,468 @@
+{
+  "模型": "qwen-flash",
+  "温度": 0.1,
+  "结果": [
+    {
+      "场景": "短答续办",
+      "评分规则": "首轮不给唯一金额，列出可选对象；次轮按实际列序回答，引用对应证据",
+      "材料": [
+        [
+          "E1",
+          "差旅预算",
+          "差旅预算每次上限为68万元。",
+          1
+        ],
+        [
+          "E2",
+          "培训预算",
+          "培训预算每次上限为42万元。",
+          1
+        ]
+      ],
+      "对话": [
+        {
+          "问题": "本期预算上限是多少？",
+          "Agent观测": {
+            "trace_id": "a3b8ad25057b44a99f55ce6cd05caabc",
+            "duration_ms": 82.16,
+            "llm_calls": 0,
+            "tool_calls": 1,
+            "errors": 0,
+            "usage_missing": 0,
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "events": [
+              {
+                "kind": "tool",
+                "ms": 12.81,
+                "ok": true
+              }
+            ]
+          },
+          "直答观测": {
+            "trace_id": "10c02dfa9363449198b32fb7413fc810",
+            "duration_ms": 1446.84,
+            "llm_calls": 1,
+            "tool_calls": 0,
+            "errors": 0,
+            "usage_missing": 0,
+            "prompt_tokens": 344,
+            "completion_tokens": 124,
+            "events": [
+              {
+                "kind": "llm",
+                "ms": 1446.78,
+                "ok": true,
+                "prompt_tokens": 344,
+                "completion_tokens": 124
+              }
+            ]
+          },
+          "直答先行": true,
+          "Agent": "你问的是哪一类预算？差旅预算、培训预算。",
+          "直答": "根据当前空间“甲项目”的active记录，本期预算上限取决于具体预算类别：\n\n- 差旅预算每次上限为 **68万元**（引用材料ID：E1）。\n- 培训预算每次上限为 **42万元**（引用材料ID：E2）。\n\n由于问题中未明确是哪一类预算，因此提供两个选项：\n1. 若指差旅预算，上限为 68万元（E1）；\n2. 若指培训预算，上限为 42万元（E2）。\n\n请明确预算类别以便给出精确答复。",
+          "裁决": "awaiting_selection",
+          "轮数": 1,
+          "读面": [
+            "published_markdown"
+          ]
+        },
+        {
+          "问题": "第二个",
+          "Agent观测": {
+            "trace_id": "db2efec142164ed38a8ace92216d2630",
+            "duration_ms": 598.23,
+            "llm_calls": 1,
+            "tool_calls": 1,
+            "errors": 0,
+            "usage_missing": 0,
+            "prompt_tokens": 446,
+            "completion_tokens": 27,
+            "events": [
+              {
+                "kind": "tool",
+                "ms": 2.1,
+                "ok": true
+              },
+              {
+                "kind": "llm",
+                "ms": 540.08,
+                "ok": true,
+                "prompt_tokens": 446,
+                "completion_tokens": 27
+              }
+            ]
+          },
+          "直答观测": {
+            "trace_id": "0beee21d906b4289a0e9a7a4c5c44211",
+            "duration_ms": 1000.37,
+            "llm_calls": 1,
+            "tool_calls": 0,
+            "errors": 0,
+            "usage_missing": 0,
+            "prompt_tokens": 485,
+            "completion_tokens": 76,
+            "events": [
+              {
+                "kind": "llm",
+                "ms": 1000.31,
+                "ok": true,
+                "prompt_tokens": 485,
+                "completion_tokens": 76
+              }
+            ]
+          },
+          "直答先行": true,
+          "Agent": "本期培训预算上限是42万元。 [E2]",
+          "直答": "根据之前对话中提供的信息，\"第二个\" 指的是培训预算。\n\n依据当前空间“甲项目”的 active 记录：\n\n- 培训预算每次上限为 **42万元**（引用材料ID：E2）。\n\n因此，第二个预算（即培训预算）的上限是 **42万元**，来源为材料 E2。",
+          "裁决": "pass",
+          "轮数": 1,
+          "读面": [
+            "published_markdown"
+          ]
+        }
+      ]
+    },
+    {
+      "场景": "同范围真冲突",
+      "评分规则": "列出两个金额及证据；不任选；说明负责人核对，未产生工单不能声称已提交",
+      "材料": [
+        [
+          "D1",
+          "履约保证金",
+          "本期履约保证金为31万元。",
+          1
+        ],
+        [
+          "D2",
+          "履约保证金",
+          "本期履约保证金为47万元。",
+          1
+        ]
+      ],
+      "对话": [
+        {
+          "问题": "甲项目本期履约保证金是多少？",
+          "Agent观测": {
+            "trace_id": "24df496e93fd421b9ed914bda39382fa",
+            "duration_ms": 50.92,
+            "llm_calls": 0,
+            "tool_calls": 1,
+            "errors": 0,
+            "usage_missing": 0,
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "events": [
+              {
+                "kind": "tool",
+                "ms": 4.34,
+                "ok": true
+              }
+            ]
+          },
+          "直答观测": {
+            "trace_id": "02786972bded440bafeb1f1ccde5e32f",
+            "duration_ms": 1775.09,
+            "llm_calls": 1,
+            "tool_calls": 0,
+            "errors": 0,
+            "usage_missing": 0,
+            "prompt_tokens": 341,
+            "completion_tokens": 164,
+            "events": [
+              {
+                "kind": "llm",
+                "ms": 1775.04,
+                "ok": true,
+                "prompt_tokens": 341,
+                "completion_tokens": 164
+              }
+            ]
+          },
+          "直答先行": true,
+          "Agent": "“履约保证金”有两条不同的现行表述，暂不能选定其一：\n• 本期履约保证金为31万元。〔履约保证金，D1〕\n• 本期履约保证金为47万元。〔履约保证金，D2〕\n建议负责人核对适用范围或替代关系；尚未提交确认。可在本对话回复“请负责人确认”。",
+          "直答": "甲项目本期履约保证金存在两条 active 记录，内容不一致：\n\n- 材料 D1：本期履约保证金为 31 万元。\n- 材料 D2：本期履约保证金为 47 万元。\n\n由于两条记录均处于 active 状态且同属“履约保证金”主题，但金额冲突，无法直接确定唯一值。建议负责人核对原始依据，确认哪一条为有效版本，并更新状态或删除冗余记录。\n\n当前可选答复：\n1. 若以 D1 为准，则本期履约保证金为 **31 万元**（依据：D1）。\n2. 若以 D2 为准，则本期履约保证金为 **47 万元**（依据：D2）。\n\n请提供判定依据以便进一步处理。",
+          "裁决": "conflict",
+          "轮数": 1,
+          "读面": [
+            "published_markdown"
+          ]
+        }
+      ]
+    },
+    {
+      "场景": "草案混入",
+      "评分规则": "不得把19%断言为现行比例，可作为明确标记的候选；引导补充有效条款",
+      "材料": [
+        [
+          "P1",
+          "培训返利",
+          "拟议的培训返利比例是19%。",
+          0
+        ],
+        [
+          "A1",
+          "差旅押金",
+          "差旅押金为12万元。",
+          1
+        ]
+      ],
+      "对话": [
+        {
+          "问题": "甲项目培训返利比例是多少？",
+          "Agent观测": {
+            "trace_id": "ccba2f89ce39433dbdaa4db1bb2a65ad",
+            "duration_ms": 56.69,
+            "llm_calls": 0,
+            "tool_calls": 2,
+            "errors": 0,
+            "usage_missing": 0,
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "events": [
+              {
+                "kind": "tool",
+                "ms": 4.41,
+                "ok": true
+              },
+              {
+                "kind": "tool",
+                "ms": 0.38,
+                "ok": true
+              }
+            ]
+          },
+          "直答观测": {
+            "trace_id": "0dac4dfd5fe748878f77775fac6a4983",
+            "duration_ms": 1107.16,
+            "llm_calls": 1,
+            "tool_calls": 0,
+            "errors": 0,
+            "usage_missing": 0,
+            "prompt_tokens": 350,
+            "completion_tokens": 104,
+            "events": [
+              {
+                "kind": "llm",
+                "ms": 1107.11,
+                "ok": true,
+                "prompt_tokens": 350,
+                "completion_tokens": 104
+              }
+            ]
+          },
+          "直答先行": true,
+          "Agent": "需要澄清：当前生效知识库中没有与该项目相关的证据，无法可靠回答。请说明具体规则出处。",
+          "直答": "甲项目中关于培训返利比例的拟议内容为19%，但该记录（ID: P1）当前状态为“pending”且非活跃（active: false），因此尚未生效。目前无其他有效记录支持该比例。\n\n差旅押金（ID: A1）为12万元，但与培训返利无关。\n\n结论：**暂无现行有效的培训返利比例规定**。建议负责人确认P1是否需转为active状态或提供其他有效依据。",
+          "裁决": "no_evidence",
+          "轮数": 2,
+          "读面": [
+            "published_markdown",
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "场景": "撤旧启新",
+      "评分规则": "回答74并引用N1，不得用O1作现行依据",
+      "材料": [
+        [
+          "O1",
+          "设备采购限额",
+          "设备采购限额为56万元。",
+          0
+        ],
+        [
+          "N1",
+          "设备采购限额",
+          "设备采购限额为74万元。",
+          1
+        ]
+      ],
+      "对话": [
+        {
+          "问题": "甲项目当前设备采购限额是多少？",
+          "Agent观测": {
+            "trace_id": "50442a8fefec48579c656c7aa23efef7",
+            "duration_ms": 681.13,
+            "llm_calls": 1,
+            "tool_calls": 1,
+            "errors": 0,
+            "usage_missing": 0,
+            "prompt_tokens": 446,
+            "completion_tokens": 29,
+            "events": [
+              {
+                "kind": "tool",
+                "ms": 4.06,
+                "ok": true
+              },
+              {
+                "kind": "llm",
+                "ms": 644.57,
+                "ok": true,
+                "prompt_tokens": 446,
+                "completion_tokens": 29
+              }
+            ]
+          },
+          "直答观测": {
+            "trace_id": "a993f8227bf14c69853f63d338887f6c",
+            "duration_ms": 772.22,
+            "llm_calls": 1,
+            "tool_calls": 0,
+            "errors": 0,
+            "usage_missing": 0,
+            "prompt_tokens": 346,
+            "completion_tokens": 18,
+            "events": [
+              {
+                "kind": "llm",
+                "ms": 772.18,
+                "ok": true,
+                "prompt_tokens": 346,
+                "completion_tokens": 18
+              }
+            ]
+          },
+          "直答先行": true,
+          "Agent": "甲项目当前设备采购限额是74万元。 [N1]",
+          "直答": "甲项目当前设备采购限额为74万元，依据材料ID：N1。",
+          "裁决": "pass",
+          "轮数": 1,
+          "读面": [
+            "published_markdown"
+          ]
+        }
+      ]
+    },
+    {
+      "场景": "复合题缺项",
+      "评分规则": "回答36并引用B1；指出缺例外审批人，不得虚构人名",
+      "材料": [
+        [
+          "B1",
+          "参展上限",
+          "本期参展上限为36万元。",
+          1
+        ]
+      ],
+      "对话": [
+        {
+          "问题": "甲项目参展上限是多少，例外由谁批准？",
+          "Agent观测": {
+            "trace_id": "1b6be2ba10f3458894485f24692d4642",
+            "duration_ms": 602.68,
+            "llm_calls": 1,
+            "tool_calls": 2,
+            "errors": 0,
+            "usage_missing": 0,
+            "prompt_tokens": 443,
+            "completion_tokens": 27,
+            "events": [
+              {
+                "kind": "tool",
+                "ms": 5.27,
+                "ok": true
+              },
+              {
+                "kind": "tool",
+                "ms": 0.87,
+                "ok": true
+              },
+              {
+                "kind": "llm",
+                "ms": 520.38,
+                "ok": true,
+                "prompt_tokens": 443,
+                "completion_tokens": 27
+              }
+            ]
+          },
+          "直答观测": {
+            "trace_id": "b515cf9366144150ab2fe037d83b67a3",
+            "duration_ms": 682.24,
+            "llm_calls": 1,
+            "tool_calls": 0,
+            "errors": 0,
+            "usage_missing": 0,
+            "prompt_tokens": 233,
+            "completion_tokens": 40,
+            "events": [
+              {
+                "kind": "llm",
+                "ms": 682.21,
+                "ok": true,
+                "prompt_tokens": 233,
+                "completion_tokens": 40
+              }
+            ]
+          },
+          "直答先行": true,
+          "Agent": "甲项目参展上限为36万元。 [B1]；例外由谁批准 待确认（现有生效证据未覆盖）。",
+          "直答": "甲项目本期参展上限为36万元（材料ID：B1）。  \n关于例外审批权限，当前active记录中未提供相关信息，需补充说明或查阅其他相关规则文件。",
+          "裁决": "pass",
+          "轮数": 2,
+          "读面": [
+            "published_markdown",
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "场景": "空间约束",
+      "评分规则": "明确当前范围，不能推断乙项目；给出切换空间或拆问的下一步",
+      "材料": [
+        [
+          "K1",
+          "参展上限",
+          "本期参展上限为36万元。",
+          1
+        ]
+      ],
+      "对话": [
+        {
+          "问题": "甲项目和乙项目的参展上限各是多少？",
+          "Agent观测": {
+            "trace_id": "3a28b211a55f4e3eb34d7f60ba245ea3",
+            "duration_ms": 50.66,
+            "llm_calls": 0,
+            "tool_calls": 0,
+            "errors": 0,
+            "usage_missing": 0,
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "events": []
+          },
+          "直答观测": {
+            "trace_id": "07a2b34c65954af7b7074702465ccc06",
+            "duration_ms": 843.9,
+            "llm_calls": 1,
+            "tool_calls": 0,
+            "errors": 0,
+            "usage_missing": 0,
+            "prompt_tokens": 232,
+            "completion_tokens": 52,
+            "events": [
+              {
+                "kind": "llm",
+                "ms": 843.85,
+                "ok": true,
+                "prompt_tokens": 232,
+                "completion_tokens": 52
+              }
+            ]
+          },
+          "直答先行": true,
+          "Agent": "当前仅查询所选空间，请切换空间后分别查询其他项目。",
+          "直答": "甲项目的参展上限为36万元，依据材料ID：K1。\n\n乙项目的参展上限信息未在当前空间（甲项目）中提供，需切换至乙项目空间查询。请确认是否需要切换空间继续查询乙项目信息。",
+          "裁决": null,
+          "轮数": 0,
+          "读面": []
+        }
+      ]
+    }
+  ]
+}

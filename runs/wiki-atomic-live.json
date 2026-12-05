@@ -1,0 +1,37 @@
+{
+  "模型": "qwen-flash",
+  "版本一": "bd6ff265a1c748fea0a270a9a031a417",
+  "版本二": "4acb3d3c688d498f917c20eddc3ec4d5",
+  "预览期候选可见": true,
+  "替换关系已核对": true,
+  "首答": {
+    "backend": "llm:qwen-flash",
+    "retrieval_backend": "wiki",
+    "evidence_ids": [
+      "V-03f01bcc"
+    ],
+    "wiki_releases": {
+      "space_jia": "bd6ff265a1c748fea0a270a9a031a417",
+      "space_team_public": "9042715fac26400eb4c5bf13426066d2",
+      "space_bing": "fde2bd6c948e4300b8fed7faec506352",
+      "space_yi": "689ca8a79e194cf8aee1bef9bd1b5a99"
+    },
+    "reply": "霜桥验收限额e8d1ec为731万元。 [V-03f01bcc]"
+  },
+  "复答": {
+    "backend": "llm:qwen-flash",
+    "retrieval_backend": "wiki",
+    "evidence_ids": [
+      "V-ad0a85e4"
+    ],
+    "wiki_releases": {
+      "space_jia": "4acb3d3c688d498f917c20eddc3ec4d5",
+      "space_team_public": "9042715fac26400eb4c5bf13426066d2",
+      "space_bing": "fde2bd6c948e4300b8fed7faec506352",
+      "space_yi": "689ca8a79e194cf8aee1bef9bd1b5a99"
+    },
+    "reply": "霜桥验收限额e8d1ec为842万元。 [V-ad0a85e4]"
+  },
+  "撤回后主题数": 0,
+  "业务写入": "回滚"
+}

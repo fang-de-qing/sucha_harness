@@ -1,0 +1,91 @@
+{
+  "space_id": "space_bing",
+  "fingerprint": "7d03107d33a8486f14ed39ca1641a5ddd79fc645cb6de84e0d0e0dcc623add4d",
+  "pages": [
+    {
+      "title": "预算管理",
+      "claims": [
+        {
+          "text": "决定：同意，由周九执行，编号 seed1000-0001-3。",
+          "evidence_ids": [
+            "V-70b40b66"
+          ]
+        },
+        {
+          "text": "决定：同意，由周九执行，编号 seed1000-0001-0。",
+          "evidence_ids": [
+            "V-80843b8a"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "title": "申请流程",
+      "claims": [
+        {
+          "text": "上次丙项目因排期冲突导致延期，教训是提前确认资源，记录编号 seed1000-0019。",
+          "evidence_ids": [
+            "V-6a5d428f"
+          ]
+        },
+        {
+          "text": "上次丙项目因排期冲突导致延期，教训是提前确认资源，记录编号 seed1000-0127。",
+          "evidence_ids": [
+            "V-76db3ad1"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "title": "复核与归档要求",
+      "claims": [
+        {
+          "text": "补充条款：本条记录需经项目负责人复核后归档。",
+          "evidence_ids": [
+            "V-6a5d428f"
+          ]
+        },
+        {
+          "text": "补充条款：本条记录需经项目负责人复核后归档。",
+          "evidence_ids": [
+            "V-76db3ad1"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "title": "执行依据说明",
+      "claims": [
+        {
+          "text": "执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。",
+          "evidence_ids": [
+            "V-6a5d428f"
+          ]
+        },
+        {
+          "text": "执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。",
+          "evidence_ids": [
+            "V-76db3ad1"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "title": "适用范围限定",
+      "claims": [
+        {
+          "text": "范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+          "evidence_ids": [
+            "V-76db3ad1"
+          ]
+        }
+      ],
+      "links": []
+    }
+  ],
+  "status": "试验草稿，未发布"
+}

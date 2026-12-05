@@ -1,0 +1,517 @@
+{
+  "通过": true,
+  "运行指纹": "fb1b7d2934c3dda15bc768a726d311c529609c93223ef1b7ef51f8290ae36e84",
+  "评分版本": "meeting-scope-v2",
+  "综述问题": "甲项目8月29日的会议具体讲了什么？",
+  "综述必答点": [
+    "设备排期",
+    "分两批验收",
+    "陈安"
+  ],
+  "运行": [
+    {
+      "task_id": "LF-01",
+      "kind": "前后段指代",
+      "group": "C",
+      "repeat": 0,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": true,
+      "steps": 1,
+      "stop_reason": "gaps_resolved",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF1-001",
+        "KB-LF1-002"
+      ],
+      "reply": "甲项目8月29日会议纪要里负责该项的议题是设备排期。 [KB-LF1-002]",
+      "completion_mode": "coverage_plus",
+      "trace_id": "a573974863a946a7a7d5c43c23cd9458",
+      "trace_version": "fb1b7d2934c3dda15bc768a726d311c529609c93223ef1b7ef51f8290ae36e84",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "supplement.delegate",
+        "supplement.decide",
+        "supplement.read_next",
+        "tool.invoke",
+        "tool",
+        "supplement.decide",
+        "supplement.finish",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T13:48:07.695+08:00",
+        "finished_at": "2026-12-05T13:48:08.767+08:00",
+        "duration_ms": 1071.87,
+        "llm_calls": 1,
+        "tool_calls": 3,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 553,
+          "completion_tokens": 44
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "real_gap_with_cursor",
+        "supplement_delegated": true,
+        "supplement_steps": 1,
+        "supplement_stop_reason": "gaps_resolved",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF1-001"
+        ],
+        "supplement_locators": [
+          "KB-LF1-002"
+        ],
+        "draft_locators": [],
+        "completion_locator_count": 2
+      }
+    },
+    {
+      "task_id": "LF-01-summary",
+      "kind": "前后段指代",
+      "group": "C",
+      "repeat": 0,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": true,
+      "steps": 1,
+      "stop_reason": "gaps_resolved",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 3,
+      "evidence_ids": [
+        "KB-LF1-001",
+        "KB-LF1-002"
+      ],
+      "reply": "甲项目8月29日的会议议题为设备排期，决定分两批验收，由陈安跟进。 [KB-LF1-002]",
+      "completion_mode": "coverage_plus",
+      "trace_id": "f0d60d702874436497a5b250892576b7",
+      "trace_version": "fb1b7d2934c3dda15bc768a726d311c529609c93223ef1b7ef51f8290ae36e84",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "supplement.delegate",
+        "supplement.decide",
+        "supplement.read_next",
+        "tool.invoke",
+        "tool",
+        "supplement.decide",
+        "supplement.finish",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T13:48:08.779+08:00",
+        "finished_at": "2026-12-05T13:48:09.879+08:00",
+        "duration_ms": 1099.76,
+        "llm_calls": 1,
+        "tool_calls": 3,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 550,
+          "completion_tokens": 50
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 3,
+        "answer_item_statuses": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "supplement_trigger": "real_gap_with_cursor",
+        "supplement_delegated": true,
+        "supplement_steps": 1,
+        "supplement_stop_reason": "gaps_resolved",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF1-001"
+        ],
+        "supplement_locators": [
+          "KB-LF1-002"
+        ],
+        "draft_locators": [],
+        "completion_locator_count": 2
+      }
+    },
+    {
+      "task_id": "LF-01",
+      "kind": "前后段指代",
+      "group": "C",
+      "repeat": 1,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": true,
+      "steps": 1,
+      "stop_reason": "gaps_resolved",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF1-001",
+        "KB-LF1-002"
+      ],
+      "reply": "甲项目8月29日会议纪要里负责该项的议题是设备排期。 [KB-LF1-002]",
+      "completion_mode": "coverage_plus",
+      "trace_id": "e15f9471485d4c51bb593979a499c371",
+      "trace_version": "fb1b7d2934c3dda15bc768a726d311c529609c93223ef1b7ef51f8290ae36e84",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "supplement.delegate",
+        "supplement.decide",
+        "supplement.read_next",
+        "tool.invoke",
+        "tool",
+        "supplement.decide",
+        "supplement.finish",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T13:48:09.892+08:00",
+        "finished_at": "2026-12-05T13:48:10.842+08:00",
+        "duration_ms": 950.37,
+        "llm_calls": 1,
+        "tool_calls": 3,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 553,
+          "completion_tokens": 44
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "real_gap_with_cursor",
+        "supplement_delegated": true,
+        "supplement_steps": 1,
+        "supplement_stop_reason": "gaps_resolved",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF1-001"
+        ],
+        "supplement_locators": [
+          "KB-LF1-002"
+        ],
+        "draft_locators": [],
+        "completion_locator_count": 2
+      }
+    },
+    {
+      "task_id": "LF-01-summary",
+      "kind": "前后段指代",
+      "group": "C",
+      "repeat": 1,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": true,
+      "steps": 1,
+      "stop_reason": "gaps_resolved",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 3,
+      "evidence_ids": [
+        "KB-LF1-001",
+        "KB-LF1-002"
+      ],
+      "reply": "甲项目8月29日的会议议题为设备排期，决定分两批验收，由陈安跟进。 [KB-LF1-002]",
+      "completion_mode": "coverage_plus",
+      "trace_id": "bc098e2c433146f9a81e5ecf6a7271e8",
+      "trace_version": "fb1b7d2934c3dda15bc768a726d311c529609c93223ef1b7ef51f8290ae36e84",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "supplement.delegate",
+        "supplement.decide",
+        "supplement.read_next",
+        "tool.invoke",
+        "tool",
+        "supplement.decide",
+        "supplement.finish",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T13:48:10.855+08:00",
+        "finished_at": "2026-12-05T13:48:11.896+08:00",
+        "duration_ms": 1041.74,
+        "llm_calls": 1,
+        "tool_calls": 3,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 550,
+          "completion_tokens": 50
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 3,
+        "answer_item_statuses": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "supplement_trigger": "real_gap_with_cursor",
+        "supplement_delegated": true,
+        "supplement_steps": 1,
+        "supplement_stop_reason": "gaps_resolved",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF1-001"
+        ],
+        "supplement_locators": [
+          "KB-LF1-002"
+        ],
+        "draft_locators": [],
+        "completion_locator_count": 2
+      }
+    },
+    {
+      "task_id": "LF-01",
+      "kind": "前后段指代",
+      "group": "C",
+      "repeat": 2,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": true,
+      "steps": 1,
+      "stop_reason": "gaps_resolved",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF1-001",
+        "KB-LF1-002"
+      ],
+      "reply": "甲项目8月29日会议纪要里负责该项的议题是设备排期。 [KB-LF1-002]",
+      "completion_mode": "coverage_plus",
+      "trace_id": "85ba7f11d59e47d8ba66b8bf472c12bc",
+      "trace_version": "fb1b7d2934c3dda15bc768a726d311c529609c93223ef1b7ef51f8290ae36e84",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "supplement.delegate",
+        "supplement.decide",
+        "supplement.read_next",
+        "tool.invoke",
+        "tool",
+        "supplement.decide",
+        "supplement.finish",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T13:48:11.907+08:00",
+        "finished_at": "2026-12-05T13:48:12.824+08:00",
+        "duration_ms": 916.13,
+        "llm_calls": 1,
+        "tool_calls": 3,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 553,
+          "completion_tokens": 44
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "real_gap_with_cursor",
+        "supplement_delegated": true,
+        "supplement_steps": 1,
+        "supplement_stop_reason": "gaps_resolved",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF1-001"
+        ],
+        "supplement_locators": [
+          "KB-LF1-002"
+        ],
+        "draft_locators": [],
+        "completion_locator_count": 2
+      }
+    },
+    {
+      "task_id": "LF-01-summary",
+      "kind": "前后段指代",
+      "group": "C",
+      "repeat": 2,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": true,
+      "steps": 1,
+      "stop_reason": "gaps_resolved",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 3,
+      "evidence_ids": [
+        "KB-LF1-001",
+        "KB-LF1-002"
+      ],
+      "reply": "甲项目8月29日的会议议题为设备排期，决定分两批验收，由陈安跟进。 [KB-LF1-002]",
+      "completion_mode": "coverage_plus",
+      "trace_id": "46b59ec090184a08b8bd5d6a97c39f3a",
+      "trace_version": "fb1b7d2934c3dda15bc768a726d311c529609c93223ef1b7ef51f8290ae36e84",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "supplement.delegate",
+        "supplement.decide",
+        "supplement.read_next",
+        "tool.invoke",
+        "tool",
+        "supplement.decide",
+        "supplement.finish",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T13:48:12.835+08:00",
+        "finished_at": "2026-12-05T13:48:13.828+08:00",
+        "duration_ms": 993.59,
+        "llm_calls": 1,
+        "tool_calls": 3,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 550,
+          "completion_tokens": 50
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 3,
+        "answer_item_statuses": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "supplement_trigger": "real_gap_with_cursor",
+        "supplement_delegated": true,
+        "supplement_steps": 1,
+        "supplement_stop_reason": "gaps_resolved",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF1-001"
+        ],
+        "supplement_locators": [
+          "KB-LF1-002"
+        ],
+        "draft_locators": [],
+        "completion_locator_count": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "stack": "kb-acc-a5e92b3d",
+  "note": "隔离栈真实双轮；候选取真实展示结果，不注入答案",
+  "seed": {
+    "published": [
+      {
+        "id": "KB-JIA-001",
+        "release": "ba81cbf491d549af95a85c09c7a82142"
+      },
+      {
+        "id": "KB-JIA-002",
+        "release": "a49ef4fb8dea4f20b092ee8baff76983"
+      },
+      {
+        "id": "KB-JIA-003",
+        "release": "372f89fcb1a44040b4ced913f8420116"
+      },
+      {
+        "id": "KB-JIA-004",
+        "release": "010f0de4b5dd4570966ee50df63bd4f9"
+      },
+      {
+        "id": "KB-JIA-005",
+        "release": "84629e70c9c64a849d207eacc3618fa4"
+      },
+      {
+        "id": "KB-JIA-006",
+        "release": "4872ed99df3f438eaabb68830483f724"
+      },
+      {
+        "id": "KB-JIA-007",
+        "release": "4f09b030a7c841368295c77b0c4e84ed"
+      },
+      {
+        "id": "KB-JIA-009",
+        "release": "ffbaa7f923f14c189cd8e8944598254e"
+      },
+      {
+        "id": "KB-JIA-010",
+        "release": "02f5c30754ab440ea67ab32f47dc03af"
+      },
+      {
+        "id": "KB-JIA-011",
+        "release": "52477d1dabeb4376a38fb7ce4483a57e"
+      },
+      {
+        "id": "KB-JIA-012",
+        "release": "4c1fb68c262f4c268320aea293e60aa7"
+      },
+      {
+        "id": "KB-YI-001",
+        "release": "1b4bed98763e40b8b7367e2bef3390b5"
+      },
+      {
+        "id": "KB-YI-002",
+        "release": "c39bd07c533941089cff07406c71ddb6"
+      }
+    ]
+  },
+  "ready": {
+    "status": "ready"
+  },
+  "turn1": {
+    "question": "甲项目8月29日的会议讲了什么？",
+    "trace_id": "5349df973e5149dfa0c921e0108f22e2",
+    "reply": "需要澄清：当天有多场来源：甲项目预算评审会议纪要；甲项目返点规则讨论会议纪要。请选一个。",
+    "verdict": "awaiting_selection",
+    "clarification": "当天有多场来源：甲项目预算评审会议纪要；甲项目返点规则讨论会议纪要。请选一个。",
+    "tool_path": [
+      "triage",
+      "source_lookup",
+      "verify",
+      "answer"
+    ]
+  },
+  "turn2": {
+    "question": "第二个",
+    "trace_id": "2df862a11f2a46d2ae89c0712c3ebe7d",
+    "reply": "根据知识库当前生效记录（证据：KB-JIA-005, KB-JIA-006, KB-JIA-007）：\n- [KB-JIA-005] 甲项目返点比例为销售额的3%。（来源：SRC-JIA-M02；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n- [KB-JIA-006] 该返点规则适用于全部直营渠道。（来源：SRC-JIA-M02；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n- [KB-JIA-007] 返点事项由李四负责。（来源：SRC-JIA-M02；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+    "verdict": "pass",
+    "evidence_ids": [
+      "KB-JIA-005",
+      "KB-JIA-006",
+      "KB-JIA-007"
+    ],
+    "tool_path": [
+      "triage",
+      "source_read",
+      "verify",
+      "answer"
+    ]
+  },
+  "fresh_second": {
+    "reply": "需要澄清：当前生效知识库中没有与该项目相关的证据，无法可靠回答。请说明具体规则出处。",
+    "evidence_ids": [],
+    "trace_id": "fff71a7781eb4a4393fd5806cc807214"
+  },
+  "candidates_shown": [
+    "SRC-JIA-M01",
+    "SRC-JIA-M02"
+  ],
+  "selected_source": "SRC-JIA-M02",
+  "probes": {
+    "s03_status": "registry_no_topic",
+    "s03_source": [
+      "SRC-JIA-N01"
+    ],
+    "s03_missing_status": "doc_number_not_found",
+    "b_top1_status": "multiple",
+    "b_top1_shown": 1,
+    "b_topic_status": "unique",
+    "a_read_ids": [
+      "KB-JIA-001",
+      "KB-JIA-002"
+    ],
+    "a_has_before_after": false
+  },
+  "revoked_second": {
+    "reply": "需要澄清：当前生效知识库中没有与该项目相关的证据，无法可靠回答。请说明具体规则出处。",
+    "evidence_ids": [],
+    "trace_id": "aa98e286abf94e46bf8d660b0c401d50"
+  },
+  "candidate_source": "turn1.trace.scope_options（真实展示候选）",
+  "teardown": "ok",
+  "checks": {
+    "ready": true,
+    "turn1_clarify": true,
+    "candidates_exact": true,
+    "turn2_second": true,
+    "no_cross_session_leak": true,
+    "revoke_recheck": true,
+    "s03_registry": true,
+    "s03_missing": true,
+    "b_top1_not_unique": true,
+    "b_topic_unique": true,
+    "a_no_full_context": true
+  },
+  "passed": 11,
+  "total": 11
+}

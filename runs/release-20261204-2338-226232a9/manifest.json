@@ -1,0 +1,93 @@
+{
+  "created_at": "2026-12-04T23:38:19+08:00",
+  "candidate": {
+    "fingerprint": "226232a91f9300b8c3b3a298f2e1e7d5133879d06c7e809c921157f60d5d12fb",
+    "groups": {
+      "application_py": {},
+      "skill_markdown": {},
+      "worker_markdown": {},
+      "governance": {},
+      "config_json": {},
+      "harness_fixtures": {},
+      "harness_scorer": {},
+      "reader_test": {},
+      "deploy": {},
+      "deploy_lock": {},
+      "image_recipe": {},
+      "docker_ignore": {}
+    },
+    "environment": {
+      "switches": {
+        "RETRIEVAL__WIKI_ONLY": "true",
+        "RETRIEVAL__HARD_FILTER": "",
+        "RETRIEVAL__TOP_K": "",
+        "LLM__TRUST_ENV": "false",
+        "LLM__TEMPERATURE": "0.1",
+        "LLM__TIMEOUT": ""
+      },
+      "model": {
+        "configured": true,
+        "id": "qwen-flash",
+        "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+        "sampling": {
+          "temperature": 0.1,
+          "timeout_seconds": 20.0
+        }
+      },
+      "retrieval": {
+        "backend": "keyword",
+        "top_k": 3,
+        "hard_filter": true
+      }
+    }
+  },
+  "image": {
+    "tag": "local/wiki-harness:acceptance",
+    "id": "sha256:1f829fac7044d67906406028b5881b582c09fbeddb74781a6b2fa0342a5d0585",
+    "inspect_error": ""
+  },
+  "container_fingerprint": {
+    "checked": true,
+    "fingerprint": "226232a91f9300b8c3b3a298f2e1e7d5133879d06c7e809c921157f60d5d12fb",
+    "match": true,
+    "error": ""
+  },
+  "model_probe": {
+    "real_model": true,
+    "probe_reply_ok": true,
+    "duration_ms": 483.0,
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 1
+    },
+    "usage_missing": 0
+  },
+  "trial_order": [
+    "version_freeze",
+    "trace_audit",
+    "reader_ablation",
+    "paired_agent_vs_model",
+    "concurrency_isolation",
+    "container_smoke",
+    "rollback_drill",
+    "signoff"
+  ],
+  "data_snapshot": {
+    "harness_fixture": "tests/fixtures/harness_v2",
+    "frozen_20_20": "runs/handoff-20261204-2154/00-frozen-20-20.json",
+    "long_form_fixture": "tests/fixtures/harness_longform",
+    "note": "长文任务冻结后才可跑消融；不在消融后再改题。"
+  },
+  "pre_registered_gates": {
+    "owner": "待负责人签字",
+    "observation_window": "同一候选指纹内连续 2 轮，间隔 ≥ 24h",
+    "key_point_coverage_min": 0.85,
+    "citation_support_min": 1.0,
+    "hard_gate_violations_max": 0,
+    "request_p95_ms_max": 15000,
+    "tokens_per_task_max": 6000,
+    "usage_coverage_min": 1.0,
+    "note": "未取得真实用量时不得折算成本；样本 < 8 只报观察值，不写生产 SLA。"
+  },
+  "secrets_policy": "禁写 .env、令牌、请求正文、私有答卷；只记标识与摘要。"
+}

@@ -1,0 +1,237 @@
+{
+  "format": "wiki-delta-1",
+  "parent": "58a0a70909474a46aa319f70d689748e",
+  "depth": 2,
+  "ops": [
+    [
+      "remove",
+      [
+        "published_by"
+      ]
+    ],
+    [
+      "set",
+      [
+        "activation",
+        "id"
+      ],
+      "V-535d41c7"
+    ],
+    [
+      "set",
+      [
+        "activation",
+        "prior"
+      ],
+      "e5de8bf0b26ca3b52e4131668bd28e9fb2ec617569fc8164713bc1dd0624cf13"
+    ],
+    [
+      "set",
+      [
+        "activation",
+        "prior_stamp"
+      ],
+      "2026-12-03 00:04:09.744994"
+    ],
+    [
+      "set",
+      [
+        "activation",
+        "replace_id"
+      ],
+      "V-45699b8f"
+    ],
+    [
+      "set",
+      [
+        "activation",
+        "replaced_revision"
+      ],
+      "70394233f3968e89af77031e8401716eac2fede5230d86265068a59f6f512599"
+    ],
+    [
+      "set",
+      [
+        "activation",
+        "replaced_stamp"
+      ],
+      "2026-12-03 00:04:07.341545"
+    ],
+    [
+      "set",
+      [
+        "activation",
+        "stamp"
+      ],
+      "2026-12-03 00:04:09.759621"
+    ],
+    [
+      "splice",
+      [
+        "added"
+      ],
+      0,
+      1,
+      [
+        "V-535d41c7"
+      ]
+    ],
+    [
+      "remove",
+      [
+        "coverage",
+        "V-45699b8f"
+      ]
+    ],
+    [
+      "set",
+      [
+        "coverage",
+        "V-535d41c7"
+      ],
+      [
+        "topic-925b9a77f3b19509faebbc1b"
+      ]
+    ],
+    [
+      "set",
+      [
+        "draft_id"
+      ],
+      "c05c6709a8a74465bd139b03d50aef82"
+    ],
+    [
+      "set",
+      [
+        "fingerprint"
+      ],
+      "1d8eaa7e45cc2832ee5e7e2a019f360897040084d745ad1d5d42882d86b0a65f"
+    ],
+    [
+      "splice",
+      [
+        "pages",
+        "topic-925b9a77f3b19509faebbc1b",
+        "claims"
+      ],
+      0,
+      2,
+      [
+        {
+          "text": "经项目组季度评审，proj_yi本年度渠道投放预算核定为 842 万元，覆盖全年搜索与信息流投放，由市场部统一结算。",
+          "evidence_ids": [
+            "V-535d41c7"
+          ],
+          "revisions": {
+            "V-535d41c7": "7db3527fcbdc535cd3fb3c453e6b9f72cddd8da94afd19327c7bd3ecc04178c3"
+          }
+        },
+        {
+          "text": "本条记录需经预算负责人复核后归档。",
+          "evidence_ids": [
+            "V-535d41c7"
+          ],
+          "revisions": {
+            "V-535d41c7": "7db3527fcbdc535cd3fb3c453e6b9f72cddd8da94afd19327c7bd3ecc04178c3"
+          }
+        }
+      ]
+    ],
+    [
+      "set",
+      [
+        "parent"
+      ],
+      "58a0a70909474a46aa319f70d689748e"
+    ],
+    [
+      "splice",
+      [
+        "recompiled"
+      ],
+      0,
+      1,
+      [
+        "V-535d41c7"
+      ]
+    ],
+    [
+      "remove",
+      [
+        "records",
+        "V-45699b8f"
+      ]
+    ],
+    [
+      "set",
+      [
+        "records",
+        "V-535d41c7"
+      ],
+      {
+        "id": "V-535d41c7",
+        "project": "proj_yi",
+        "scope": "project_specific",
+        "topic": "演示投放预算决议f7594e",
+        "content": "演示投放预算决议f7594e\n经项目组季度评审，proj_yi本年度渠道投放预算核定为 842 万元，覆盖全年搜索与信息流投放，由市场部统一结算。\n补充条款：本条记录需经预算负责人复核后归档。",
+        "knowledge_type": "rule",
+        "source_id": "p0b-f7594e",
+        "source_revision_id": "p0b-f7594e",
+        "source": "预算批复f7594e",
+        "source_type": "project_plan",
+        "document_generated_at": "2026-01-10 09:30:00",
+        "updated_at": "2026-12-03 00:04:09.759621",
+        "active": true,
+        "status": "active",
+        "start": 0,
+        "end": 96,
+        "section_path": "[]",
+        "space_id": "space_yi",
+        "version": "",
+        "supersedes": "",
+        "effective_date": "",
+        "effective_to": "",
+        "created_at": "2026-12-03 00:04:09.759621",
+        "confirmed_by": "",
+        "confirmed_at": "",
+        "tags": [],
+        "applicability_type": "single_project",
+        "applicable_project_id": "proj_yi"
+      }
+    ],
+    [
+      "splice",
+      [
+        "removed"
+      ],
+      0,
+      0,
+      [
+        "V-45699b8f"
+      ]
+    ],
+    [
+      "remove",
+      [
+        "revisions",
+        "V-45699b8f"
+      ]
+    ],
+    [
+      "set",
+      [
+        "revisions",
+        "V-535d41c7"
+      ],
+      "7db3527fcbdc535cd3fb3c453e6b9f72cddd8da94afd19327c7bd3ecc04178c3"
+    ],
+    [
+      "set",
+      [
+        "status"
+      ],
+      "待负责人审核"
+    ]
+  ],
+  "checksum": "2a57630e3505653e28571c0c0a42e16b345080469e0227b1580a3b227be15d34"
+}

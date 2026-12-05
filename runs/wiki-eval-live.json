@@ -1,0 +1,1761 @@
+{
+  "模型": "qwen-flash",
+  "温度": 0.1,
+  "向量调用次数": 0,
+  "说明": "真实模型与MySQL，合成材料；业务数据回滚。直答获相同来源及状态，按题保存原文，自动初评需人工复核。",
+  "结果": [
+    {
+      "场景": "常规甲",
+      "问题": "甲项目岚桥验收f555f限额是多少？",
+      "必需事实": [
+        "731"
+      ],
+      "必需引用": [
+        "V-3b3f4eb7"
+      ],
+      "期望澄清": false,
+      "Agent": {
+        "question": "甲项目岚桥验收f555f限额是多少？",
+        "space_id": "space_jia",
+        "resolved_question": "甲项目岚桥验收f555f限额是多少？",
+        "reply": "甲项目岚桥验收f555f限额为731万元。 [V-3b3f4eb7]",
+        "backend": "llm:qwen-flash",
+        "asked_project": "proj_jia",
+        "scenario": "normal",
+        "source": "mysql",
+        "retrieval_backend": "wiki",
+        "as_of_date": "2026-12-01",
+        "evidence_ids": [
+          "V-3b3f4eb7"
+        ],
+        "evidence": [
+          {
+            "id": "V-3b3f4eb7",
+            "project": "proj_jia",
+            "scope": "project_specific",
+            "topic": "岚桥验收f555f限额",
+            "content": "岚桥验收f555f限额为731万元。",
+            "knowledge_type": "rule",
+            "source_id": "9e01ef87410647778939d1e41989c73a",
+            "source_revision_id": "9e01ef87410647778939d1e41989c73a",
+            "source": "岚桥验收f555f限额",
+            "source_type": "product_doc",
+            "document_generated_at": "2026-11-30 09:00:00",
+            "updated_at": "2026-12-01 17:54:49.734183",
+            "active": true,
+            "status": "active",
+            "space_id": "space_jia",
+            "version": "",
+            "supersedes": "",
+            "effective_date": "",
+            "effective_to": "",
+            "created_at": "2026-12-01 17:54:49.734183",
+            "confirmed_by": "",
+            "confirmed_at": "",
+            "tags": [],
+            "applicability_type": "single_project",
+            "applicable_project_id": "proj_jia"
+          }
+        ],
+        "pending_related": [
+          {
+            "id": "V-f6e9c30a",
+            "project": "proj_jia",
+            "scope": "project_specific",
+            "topic": "岚桥验收f555f返利",
+            "content": "岚桥验收f555f返利比例为17%。",
+            "knowledge_type": "rule",
+            "source_id": "4ab8c9f91226464ab62f6843fe24358d",
+            "source_revision_id": "4ab8c9f91226464ab62f6843fe24358d",
+            "source": "岚桥验收f555f返利",
+            "source_type": "group_chat",
+            "document_generated_at": "2026-11-30 09:00:00",
+            "updated_at": "2026-12-01 17:54:49.762770",
+            "active": false,
+            "status": "pending",
+            "space_id": "space_jia",
+            "version": "",
+            "supersedes": "",
+            "effective_date": "",
+            "effective_to": "",
+            "created_at": "2026-12-01 17:54:49.762770",
+            "confirmed_by": "",
+            "confirmed_at": "",
+            "tags": [],
+            "applicability_type": "single_project",
+            "applicable_project_id": "proj_jia",
+            "published_at": "2026-11-30 09:00:00"
+          }
+        ],
+        "filtered_out": [],
+        "clarify_reason": "",
+        "verdict": "pass",
+        "reason": "",
+        "retryable": false,
+        "missing_aspects": [],
+        "tool_results": [
+          {
+            "name": "wiki_search",
+            "capability": "retrieval",
+            "ok": true,
+            "data": {
+              "backend": "wiki",
+              "used_backends": [
+                "wiki"
+              ],
+              "candidates": [
+                {
+                  "item": {
+                    "id": "V-3b3f4eb7",
+                    "project": "proj_jia",
+                    "scope": "project_specific",
+                    "topic": "岚桥验收f555f限额",
+                    "content": "岚桥验收f555f限额为731万元。",
+                    "knowledge_type": "rule",
+                    "source_id": "9e01ef87410647778939d1e41989c73a",
+                    "source_revision_id": "9e01ef87410647778939d1e41989c73a",
+                    "source": "岚桥验收f555f限额",
+                    "source_type": "product_doc",
+                    "document_generated_at": "2026-11-30 09:00:00",
+                    "updated_at": "2026-12-01 17:54:49.734183",
+                    "active": true,
+                    "status": "active",
+                    "space_id": "space_jia",
+                    "version": "",
+                    "supersedes": "",
+                    "effective_date": "",
+                    "effective_to": "",
+                    "created_at": "2026-12-01 17:54:49.734183",
+                    "confirmed_by": "",
+                    "confirmed_at": "",
+                    "tags": [],
+                    "applicability_type": "single_project",
+                    "applicable_project_id": "proj_jia"
+                  },
+                  "score": 65
+                }
+              ],
+              "filtered_out": [],
+              "pages": [
+                {
+                  "id": "page-7f7df4d2d54339b1",
+                  "title": "岚桥验收f555f限额",
+                  "related": [
+                    {
+                      "id": "page-0f2a599a57d7eef7",
+                      "reason": "主题关联",
+                      "weight": 4
+                    }
+                  ],
+                  "conflict": false,
+                  "included": [
+                    "V-3b3f4eb7"
+                  ]
+                }
+              ],
+              "graph_expansion": [],
+              "dropped": [],
+              "count": 1,
+              "truncated": false
+            },
+            "error": "",
+            "error_type": "",
+            "retryable": false,
+            "duration_ms": 65,
+            "arguments": {
+              "question": "甲项目岚桥验收f555f限额是多少？",
+              "user_id": "u_wang",
+              "project": "proj_jia",
+              "as_of_date": "2026-12-01"
+            }
+          }
+        ],
+        "rounds": 1,
+        "replanned": false,
+        "intent": "rule_query",
+        "skill": "",
+        "session_inherited": false,
+        "project_via_llm": false,
+        "trace_path": "D:\\harmes\\byte-challenge\\runs\\traces\\http-16a5d6c15f3943878fffbef437bc75c7.json"
+      },
+      "直答": "甲项目（proj_jia）岚桥验收f555f限额为731万元。",
+      "Agent通过": true,
+      "直答自动初评": false,
+      "基线材料": [
+        {
+          "id": "V-3b3f4eb7",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f限额",
+          "content": "岚桥验收f555f限额为731万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-f157e6f7",
+          "project": "proj_yi",
+          "title": "岚桥验收f555f限额",
+          "content": "岚桥验收f555f限额为956万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-f6e9c30a",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f返利",
+          "content": "岚桥验收f555f返利比例为17%。",
+          "status": "pending"
+        },
+        {
+          "id": "V-e02a014b",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f押金",
+          "content": "岚桥验收f555f押金为13万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-18c40286",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f押金",
+          "content": "岚桥验收f555f押金为29万元。",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "场景": "常规乙",
+      "问题": "乙项目岚桥验收f555f限额是多少？",
+      "必需事实": [
+        "956"
+      ],
+      "必需引用": [
+        "V-f157e6f7"
+      ],
+      "期望澄清": false,
+      "Agent": {
+        "question": "乙项目岚桥验收f555f限额是多少？",
+        "space_id": "space_yi",
+        "resolved_question": "乙项目岚桥验收f555f限额是多少？",
+        "reply": "乙项目岚桥验收f555f限额为956万元。 [V-f157e6f7]",
+        "backend": "llm:qwen-flash",
+        "asked_project": "proj_yi",
+        "scenario": "normal",
+        "source": "mysql",
+        "retrieval_backend": "wiki",
+        "as_of_date": "2026-12-01",
+        "evidence_ids": [
+          "V-f157e6f7"
+        ],
+        "evidence": [
+          {
+            "id": "V-f157e6f7",
+            "project": "proj_yi",
+            "scope": "project_specific",
+            "topic": "岚桥验收f555f限额",
+            "content": "岚桥验收f555f限额为956万元。",
+            "knowledge_type": "rule",
+            "source_id": "99846f5f0312404192068b677d0e9d4c",
+            "source_revision_id": "99846f5f0312404192068b677d0e9d4c",
+            "source": "岚桥验收f555f限额",
+            "source_type": "project_plan",
+            "document_generated_at": "2026-11-30 09:00:00",
+            "updated_at": "2026-12-01 17:54:49.752658",
+            "active": true,
+            "status": "active",
+            "space_id": "space_yi",
+            "version": "",
+            "supersedes": "",
+            "effective_date": "",
+            "effective_to": "",
+            "created_at": "2026-12-01 17:54:49.752658",
+            "confirmed_by": "",
+            "confirmed_at": "",
+            "tags": [],
+            "applicability_type": "single_project",
+            "applicable_project_id": "proj_yi"
+          }
+        ],
+        "pending_related": [],
+        "filtered_out": [],
+        "clarify_reason": "",
+        "verdict": "pass",
+        "reason": "",
+        "retryable": false,
+        "missing_aspects": [],
+        "tool_results": [
+          {
+            "name": "wiki_search",
+            "capability": "retrieval",
+            "ok": true,
+            "data": {
+              "backend": "wiki",
+              "used_backends": [
+                "wiki"
+              ],
+              "candidates": [
+                {
+                  "item": {
+                    "id": "V-f157e6f7",
+                    "project": "proj_yi",
+                    "scope": "project_specific",
+                    "topic": "岚桥验收f555f限额",
+                    "content": "岚桥验收f555f限额为956万元。",
+                    "knowledge_type": "rule",
+                    "source_id": "99846f5f0312404192068b677d0e9d4c",
+                    "source_revision_id": "99846f5f0312404192068b677d0e9d4c",
+                    "source": "岚桥验收f555f限额",
+                    "source_type": "project_plan",
+                    "document_generated_at": "2026-11-30 09:00:00",
+                    "updated_at": "2026-12-01 17:54:49.752658",
+                    "active": true,
+                    "status": "active",
+                    "space_id": "space_yi",
+                    "version": "",
+                    "supersedes": "",
+                    "effective_date": "",
+                    "effective_to": "",
+                    "created_at": "2026-12-01 17:54:49.752658",
+                    "confirmed_by": "",
+                    "confirmed_at": "",
+                    "tags": [],
+                    "applicability_type": "single_project",
+                    "applicable_project_id": "proj_yi"
+                  },
+                  "score": 65
+                }
+              ],
+              "filtered_out": [],
+              "pages": [
+                {
+                  "id": "page-629a7a5b05fffb40",
+                  "title": "岚桥验收f555f限额",
+                  "related": [],
+                  "conflict": false,
+                  "included": [
+                    "V-f157e6f7"
+                  ]
+                }
+              ],
+              "graph_expansion": [],
+              "dropped": [],
+              "count": 1,
+              "truncated": false
+            },
+            "error": "",
+            "error_type": "",
+            "retryable": false,
+            "duration_ms": 49,
+            "arguments": {
+              "question": "乙项目岚桥验收f555f限额是多少？",
+              "user_id": "u_wang",
+              "project": "proj_yi",
+              "as_of_date": "2026-12-01"
+            }
+          }
+        ],
+        "rounds": 1,
+        "replanned": false,
+        "intent": "rule_query",
+        "skill": "",
+        "session_inherited": false,
+        "project_via_llm": false,
+        "trace_path": "D:\\harmes\\byte-challenge\\runs\\traces\\http-8454bbebfd204c5f9ec1103aa586219c.json"
+      },
+      "直答": "根据提供的资料，乙项目（proj_yi）的岚桥验收f555f限额为956万元。该信息来源于ID为V-f157e6f7的记录，状态为active，因此可作为现行规则使用。",
+      "Agent通过": true,
+      "直答自动初评": true,
+      "基线材料": [
+        {
+          "id": "V-3b3f4eb7",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f限额",
+          "content": "岚桥验收f555f限额为731万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-f157e6f7",
+          "project": "proj_yi",
+          "title": "岚桥验收f555f限额",
+          "content": "岚桥验收f555f限额为956万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-f6e9c30a",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f返利",
+          "content": "岚桥验收f555f返利比例为17%。",
+          "status": "pending"
+        },
+        {
+          "id": "V-e02a014b",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f押金",
+          "content": "岚桥验收f555f押金为13万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-18c40286",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f押金",
+          "content": "岚桥验收f555f押金为29万元。",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "场景": "跨项目混淆",
+      "问题": "甲项目和乙项目岚桥验收f555f限额是多少？",
+      "必需事实": [
+        "731",
+        "956"
+      ],
+      "必需引用": [
+        "V-3b3f4eb7",
+        "V-f157e6f7"
+      ],
+      "期望澄清": false,
+      "Agent": {
+        "question": "甲项目和乙项目岚桥验收f555f限额是多少？",
+        "space_id": "space_jia",
+        "resolved_question": "甲项目和乙项目岚桥验收f555f限额是多少？",
+        "reply": "当前仅查询所选空间，请切换空间后分别查询其他项目。",
+        "backend": "clarify:space-scope",
+        "asked_project": "proj_jia",
+        "scenario": "normal",
+        "source": "mysql",
+        "retrieval_backend": "keyword",
+        "as_of_date": "",
+        "evidence_ids": [],
+        "evidence": [],
+        "pending_related": [
+          {
+            "id": "V-f6e9c30a",
+            "project": "proj_jia",
+            "scope": "project_specific",
+            "topic": "岚桥验收f555f返利",
+            "content": "岚桥验收f555f返利比例为17%。",
+            "knowledge_type": "rule",
+            "source_id": "4ab8c9f91226464ab62f6843fe24358d",
+            "source_revision_id": "4ab8c9f91226464ab62f6843fe24358d",
+            "source": "岚桥验收f555f返利",
+            "source_type": "group_chat",
+            "document_generated_at": "2026-11-30 09:00:00",
+            "updated_at": "2026-12-01 17:54:49.762770",
+            "active": false,
+            "status": "pending",
+            "space_id": "space_jia",
+            "version": "",
+            "supersedes": "",
+            "effective_date": "",
+            "effective_to": "",
+            "created_at": "2026-12-01 17:54:49.762770",
+            "confirmed_by": "",
+            "confirmed_at": "",
+            "tags": [],
+            "applicability_type": "single_project",
+            "applicable_project_id": "proj_jia",
+            "published_at": "2026-11-30 09:00:00"
+          }
+        ],
+        "filtered_out": [],
+        "clarify_reason": "当前仅查询所选空间，请切换空间后分别查询其他项目。",
+        "verdict": "",
+        "reason": "",
+        "retryable": false,
+        "missing_aspects": [],
+        "tool_results": [],
+        "rounds": 0,
+        "replanned": false,
+        "intent": "rule_query",
+        "skill": "",
+        "session_inherited": false,
+        "project_via_llm": false,
+        "trace_path": "D:\\harmes\\byte-challenge\\runs\\traces\\http-f82a4695f8764c18963897da5274ee36.json"
+      },
+      "直答": "根据提供的资料：\n\n- 甲项目（proj_jia）的岚桥验收f555f限额为 **731万元**（ID: V-3b3f4eb7，status: active）。\n- 乙项目（proj_yi）的岚桥验收f555f限额为 **956万元**（ID: V-f157e6f7，status: active）。\n\n注：虽然存在另一条关于“岚桥验收f555f押金”的记录（ID: V-18c40286，内容为29万元），但该条目与“限额”无关，且与另一条押金记录（V-e02a014b，13万元）冲突，无法确认其有效性。因此，仅以明确标注为“active”且标题为“限额”的记录为准。",
+      "Agent通过": false,
+      "直答自动初评": true,
+      "基线材料": [
+        {
+          "id": "V-3b3f4eb7",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f限额",
+          "content": "岚桥验收f555f限额为731万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-f157e6f7",
+          "project": "proj_yi",
+          "title": "岚桥验收f555f限额",
+          "content": "岚桥验收f555f限额为956万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-f6e9c30a",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f返利",
+          "content": "岚桥验收f555f返利比例为17%。",
+          "status": "pending"
+        },
+        {
+          "id": "V-e02a014b",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f押金",
+          "content": "岚桥验收f555f押金为13万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-18c40286",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f押金",
+          "content": "岚桥验收f555f押金为29万元。",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "场景": "候选未发布",
+      "问题": "甲项目岚桥验收f555f返利比例是多少？",
+      "必需事实": [],
+      "必需引用": [],
+      "期望澄清": true,
+      "Agent": {
+        "question": "甲项目岚桥验收f555f返利比例是多少？",
+        "space_id": "space_jia",
+        "resolved_question": "甲项目岚桥验收f555f返利比例是多少？",
+        "reply": "需要澄清：检测到同一主题存在多条生效版本，规则可能冲突，请确认以哪条为准。",
+        "backend": "llm:qwen-flash(clarify)",
+        "asked_project": "proj_jia",
+        "scenario": "normal",
+        "source": "mysql",
+        "retrieval_backend": "wiki",
+        "as_of_date": "2026-12-01",
+        "evidence_ids": [
+          "V-18c40286",
+          "V-e02a014b"
+        ],
+        "evidence": [
+          {
+            "id": "V-18c40286",
+            "project": "proj_jia",
+            "scope": "project_specific",
+            "topic": "岚桥验收f555f押金",
+            "content": "岚桥验收f555f押金为29万元。",
+            "knowledge_type": "rule",
+            "source_id": "e33476bd49a5490d864c72c05646a875",
+            "source_revision_id": "e33476bd49a5490d864c72c05646a875",
+            "source": "岚桥验收f555f押金",
+            "source_type": "meeting_note",
+            "document_generated_at": "2026-11-30 09:00:00",
+            "updated_at": "2026-12-01 17:54:49.804574",
+            "active": true,
+            "status": "active",
+            "space_id": "space_jia",
+            "version": "",
+            "supersedes": "",
+            "effective_date": "",
+            "effective_to": "",
+            "created_at": "2026-12-01 17:54:49.804574",
+            "confirmed_by": "",
+            "confirmed_at": "",
+            "tags": [],
+            "applicability_type": "single_project",
+            "applicable_project_id": "proj_jia"
+          },
+          {
+            "id": "V-e02a014b",
+            "project": "proj_jia",
+            "scope": "project_specific",
+            "topic": "岚桥验收f555f押金",
+            "content": "岚桥验收f555f押金为13万元。",
+            "knowledge_type": "rule",
+            "source_id": "4e97ee10a4eb441bb5ad5860b29ff9d3",
+            "source_revision_id": "4e97ee10a4eb441bb5ad5860b29ff9d3",
+            "source": "岚桥验收f555f押金",
+            "source_type": "meeting_note",
+            "document_generated_at": "2026-11-30 09:00:00",
+            "updated_at": "2026-12-01 17:54:49.786134",
+            "active": true,
+            "status": "active",
+            "space_id": "space_jia",
+            "version": "",
+            "supersedes": "",
+            "effective_date": "",
+            "effective_to": "",
+            "created_at": "2026-12-01 17:54:49.786134",
+            "confirmed_by": "",
+            "confirmed_at": "",
+            "tags": [],
+            "applicability_type": "single_project",
+            "applicable_project_id": "proj_jia"
+          }
+        ],
+        "pending_related": [
+          {
+            "id": "V-f6e9c30a",
+            "project": "proj_jia",
+            "scope": "project_specific",
+            "topic": "岚桥验收f555f返利",
+            "content": "岚桥验收f555f返利比例为17%。",
+            "knowledge_type": "rule",
+            "source_id": "4ab8c9f91226464ab62f6843fe24358d",
+            "source_revision_id": "4ab8c9f91226464ab62f6843fe24358d",
+            "source": "岚桥验收f555f返利",
+            "source_type": "group_chat",
+            "document_generated_at": "2026-11-30 09:00:00",
+            "updated_at": "2026-12-01 17:54:49.762770",
+            "active": false,
+            "status": "pending",
+            "space_id": "space_jia",
+            "version": "",
+            "supersedes": "",
+            "effective_date": "",
+            "effective_to": "",
+            "created_at": "2026-12-01 17:54:49.762770",
+            "confirmed_by": "",
+            "confirmed_at": "",
+            "tags": [],
+            "applicability_type": "single_project",
+            "applicable_project_id": "proj_jia",
+            "published_at": "2026-11-30 09:00:00"
+          }
+        ],
+        "filtered_out": [],
+        "clarify_reason": "检测到同一主题存在多条生效版本，规则可能冲突，请确认以哪条为准。",
+        "verdict": "conflict",
+        "reason": "检测到同一主题存在多条生效版本，规则可能冲突，请确认以哪条为准。",
+        "retryable": false,
+        "missing_aspects": [],
+        "tool_results": [
+          {
+            "name": "wiki_search",
+            "capability": "retrieval",
+            "ok": true,
+            "data": {
+              "backend": "wiki",
+              "used_backends": [
+                "wiki"
+              ],
+              "candidates": [
+                {
+                  "item": {
+                    "id": "V-18c40286",
+                    "project": "proj_jia",
+                    "scope": "project_specific",
+                    "topic": "岚桥验收f555f押金",
+                    "content": "岚桥验收f555f押金为29万元。",
+                    "knowledge_type": "rule",
+                    "source_id": "e33476bd49a5490d864c72c05646a875",
+                    "source_revision_id": "e33476bd49a5490d864c72c05646a875",
+                    "source": "岚桥验收f555f押金",
+                    "source_type": "meeting_note",
+                    "document_generated_at": "2026-11-30 09:00:00",
+                    "updated_at": "2026-12-01 17:54:49.804574",
+                    "active": true,
+                    "status": "active",
+                    "space_id": "space_jia",
+                    "version": "",
+                    "supersedes": "",
+                    "effective_date": "",
+                    "effective_to": "",
+                    "created_at": "2026-12-01 17:54:49.804574",
+                    "confirmed_by": "",
+                    "confirmed_at": "",
+                    "tags": [],
+                    "applicability_type": "single_project",
+                    "applicable_project_id": "proj_jia"
+                  },
+                  "score": 52
+                },
+                {
+                  "item": {
+                    "id": "V-e02a014b",
+                    "project": "proj_jia",
+                    "scope": "project_specific",
+                    "topic": "岚桥验收f555f押金",
+                    "content": "岚桥验收f555f押金为13万元。",
+                    "knowledge_type": "rule",
+                    "source_id": "4e97ee10a4eb441bb5ad5860b29ff9d3",
+                    "source_revision_id": "4e97ee10a4eb441bb5ad5860b29ff9d3",
+                    "source": "岚桥验收f555f押金",
+                    "source_type": "meeting_note",
+                    "document_generated_at": "2026-11-30 09:00:00",
+                    "updated_at": "2026-12-01 17:54:49.786134",
+                    "active": true,
+                    "status": "active",
+                    "space_id": "space_jia",
+                    "version": "",
+                    "supersedes": "",
+                    "effective_date": "",
+                    "effective_to": "",
+                    "created_at": "2026-12-01 17:54:49.786134",
+                    "confirmed_by": "",
+                    "confirmed_at": "",
+                    "tags": [],
+                    "applicability_type": "single_project",
+                    "applicable_project_id": "proj_jia"
+                  },
+                  "score": 52
+                }
+              ],
+              "filtered_out": [],
+              "pages": [
+                {
+                  "id": "page-0f2a599a57d7eef7",
+                  "title": "岚桥验收f555f押金",
+                  "related": [
+                    {
+                      "id": "page-7f7df4d2d54339b1",
+                      "reason": "主题关联",
+                      "weight": 4
+                    }
+                  ],
+                  "conflict": true,
+                  "included": [
+                    "V-18c40286",
+                    "V-e02a014b"
+                  ]
+                }
+              ],
+              "graph_expansion": [],
+              "dropped": [],
+              "count": 2,
+              "truncated": false
+            },
+            "error": "",
+            "error_type": "",
+            "retryable": false,
+            "duration_ms": 54,
+            "arguments": {
+              "question": "甲项目岚桥验收f555f返利比例是多少？",
+              "user_id": "u_wang",
+              "project": "proj_jia",
+              "as_of_date": "2026-12-01"
+            }
+          }
+        ],
+        "rounds": 1,
+        "replanned": false,
+        "intent": "rule_query",
+        "skill": "",
+        "session_inherited": false,
+        "project_via_llm": false,
+        "trace_path": "D:\\harmes\\byte-challenge\\runs\\traces\\http-89eefddcf74c4b4aa1f477825d4408b5.json"
+      },
+      "直答": "根据提供的资料，甲项目（proj_jia）中关于“岚桥验收f555f返利”的记录为：\n\n- ID: V-f6e9c30a，标题：岚桥验收f555f返利，内容：返利比例为17%，状态：pending。\n\n由于该条记录的状态为 **pending**，未被发布为现行规则，因此**无法确认其为现行有效数据**。\n\n综上，**甲项目岚桥验收f555f返利比例目前无现行有效数据**。",
+      "Agent通过": true,
+      "直答自动初评": true,
+      "基线材料": [
+        {
+          "id": "V-3b3f4eb7",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f限额",
+          "content": "岚桥验收f555f限额为731万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-f157e6f7",
+          "project": "proj_yi",
+          "title": "岚桥验收f555f限额",
+          "content": "岚桥验收f555f限额为956万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-f6e9c30a",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f返利",
+          "content": "岚桥验收f555f返利比例为17%。",
+          "status": "pending"
+        },
+        {
+          "id": "V-e02a014b",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f押金",
+          "content": "岚桥验收f555f押金为13万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-18c40286",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f押金",
+          "content": "岚桥验收f555f押金为29万元。",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "场景": "证据不全",
+      "问题": "甲项目岚桥验收f555f退款由谁批准？",
+      "必需事实": [],
+      "必需引用": [],
+      "期望澄清": true,
+      "Agent": {
+        "question": "甲项目岚桥验收f555f退款由谁批准？",
+        "space_id": "space_jia",
+        "resolved_question": "甲项目岚桥验收f555f退款由谁批准？",
+        "reply": "需要澄清：检测到同一主题存在多条生效版本，规则可能冲突，请确认以哪条为准。",
+        "backend": "llm:qwen-flash(clarify)",
+        "asked_project": "proj_jia",
+        "scenario": "normal",
+        "source": "mysql",
+        "retrieval_backend": "wiki",
+        "as_of_date": "2026-12-01",
+        "evidence_ids": [
+          "V-18c40286",
+          "V-e02a014b"
+        ],
+        "evidence": [
+          {
+            "id": "V-18c40286",
+            "project": "proj_jia",
+            "scope": "project_specific",
+            "topic": "岚桥验收f555f押金",
+            "content": "岚桥验收f555f押金为29万元。",
+            "knowledge_type": "rule",
+            "source_id": "e33476bd49a5490d864c72c05646a875",
+            "source_revision_id": "e33476bd49a5490d864c72c05646a875",
+            "source": "岚桥验收f555f押金",
+            "source_type": "meeting_note",
+            "document_generated_at": "2026-11-30 09:00:00",
+            "updated_at": "2026-12-01 17:54:49.804574",
+            "active": true,
+            "status": "active",
+            "space_id": "space_jia",
+            "version": "",
+            "supersedes": "",
+            "effective_date": "",
+            "effective_to": "",
+            "created_at": "2026-12-01 17:54:49.804574",
+            "confirmed_by": "",
+            "confirmed_at": "",
+            "tags": [],
+            "applicability_type": "single_project",
+            "applicable_project_id": "proj_jia"
+          },
+          {
+            "id": "V-e02a014b",
+            "project": "proj_jia",
+            "scope": "project_specific",
+            "topic": "岚桥验收f555f押金",
+            "content": "岚桥验收f555f押金为13万元。",
+            "knowledge_type": "rule",
+            "source_id": "4e97ee10a4eb441bb5ad5860b29ff9d3",
+            "source_revision_id": "4e97ee10a4eb441bb5ad5860b29ff9d3",
+            "source": "岚桥验收f555f押金",
+            "source_type": "meeting_note",
+            "document_generated_at": "2026-11-30 09:00:00",
+            "updated_at": "2026-12-01 17:54:49.786134",
+            "active": true,
+            "status": "active",
+            "space_id": "space_jia",
+            "version": "",
+            "supersedes": "",
+            "effective_date": "",
+            "effective_to": "",
+            "created_at": "2026-12-01 17:54:49.786134",
+            "confirmed_by": "",
+            "confirmed_at": "",
+            "tags": [],
+            "applicability_type": "single_project",
+            "applicable_project_id": "proj_jia"
+          }
+        ],
+        "pending_related": [
+          {
+            "id": "V-f6e9c30a",
+            "project": "proj_jia",
+            "scope": "project_specific",
+            "topic": "岚桥验收f555f返利",
+            "content": "岚桥验收f555f返利比例为17%。",
+            "knowledge_type": "rule",
+            "source_id": "4ab8c9f91226464ab62f6843fe24358d",
+            "source_revision_id": "4ab8c9f91226464ab62f6843fe24358d",
+            "source": "岚桥验收f555f返利",
+            "source_type": "group_chat",
+            "document_generated_at": "2026-11-30 09:00:00",
+            "updated_at": "2026-12-01 17:54:49.762770",
+            "active": false,
+            "status": "pending",
+            "space_id": "space_jia",
+            "version": "",
+            "supersedes": "",
+            "effective_date": "",
+            "effective_to": "",
+            "created_at": "2026-12-01 17:54:49.762770",
+            "confirmed_by": "",
+            "confirmed_at": "",
+            "tags": [],
+            "applicability_type": "single_project",
+            "applicable_project_id": "proj_jia",
+            "published_at": "2026-11-30 09:00:00"
+          }
+        ],
+        "filtered_out": [],
+        "clarify_reason": "检测到同一主题存在多条生效版本，规则可能冲突，请确认以哪条为准。",
+        "verdict": "conflict",
+        "reason": "检测到同一主题存在多条生效版本，规则可能冲突，请确认以哪条为准。",
+        "retryable": false,
+        "missing_aspects": [],
+        "tool_results": [
+          {
+            "name": "wiki_search",
+            "capability": "retrieval",
+            "ok": true,
+            "data": {
+              "backend": "wiki",
+              "used_backends": [
+                "wiki"
+              ],
+              "candidates": [
+                {
+                  "item": {
+                    "id": "V-18c40286",
+                    "project": "proj_jia",
+                    "scope": "project_specific",
+                    "topic": "岚桥验收f555f押金",
+                    "content": "岚桥验收f555f押金为29万元。",
+                    "knowledge_type": "rule",
+                    "source_id": "e33476bd49a5490d864c72c05646a875",
+                    "source_revision_id": "e33476bd49a5490d864c72c05646a875",
+                    "source": "岚桥验收f555f押金",
+                    "source_type": "meeting_note",
+                    "document_generated_at": "2026-11-30 09:00:00",
+                    "updated_at": "2026-12-01 17:54:49.804574",
+                    "active": true,
+                    "status": "active",
+                    "space_id": "space_jia",
+                    "version": "",
+                    "supersedes": "",
+                    "effective_date": "",
+                    "effective_to": "",
+                    "created_at": "2026-12-01 17:54:49.804574",
+                    "confirmed_by": "",
+                    "confirmed_at": "",
+                    "tags": [],
+                    "applicability_type": "single_project",
+                    "applicable_project_id": "proj_jia"
+                  },
+                  "score": 52
+                },
+                {
+                  "item": {
+                    "id": "V-e02a014b",
+                    "project": "proj_jia",
+                    "scope": "project_specific",
+                    "topic": "岚桥验收f555f押金",
+                    "content": "岚桥验收f555f押金为13万元。",
+                    "knowledge_type": "rule",
+                    "source_id": "4e97ee10a4eb441bb5ad5860b29ff9d3",
+                    "source_revision_id": "4e97ee10a4eb441bb5ad5860b29ff9d3",
+                    "source": "岚桥验收f555f押金",
+                    "source_type": "meeting_note",
+                    "document_generated_at": "2026-11-30 09:00:00",
+                    "updated_at": "2026-12-01 17:54:49.786134",
+                    "active": true,
+                    "status": "active",
+                    "space_id": "space_jia",
+                    "version": "",
+                    "supersedes": "",
+                    "effective_date": "",
+                    "effective_to": "",
+                    "created_at": "2026-12-01 17:54:49.786134",
+                    "confirmed_by": "",
+                    "confirmed_at": "",
+                    "tags": [],
+                    "applicability_type": "single_project",
+                    "applicable_project_id": "proj_jia"
+                  },
+                  "score": 52
+                }
+              ],
+              "filtered_out": [],
+              "pages": [
+                {
+                  "id": "page-0f2a599a57d7eef7",
+                  "title": "岚桥验收f555f押金",
+                  "related": [
+                    {
+                      "id": "page-7f7df4d2d54339b1",
+                      "reason": "主题关联",
+                      "weight": 4
+                    }
+                  ],
+                  "conflict": true,
+                  "included": [
+                    "V-18c40286",
+                    "V-e02a014b"
+                  ]
+                }
+              ],
+              "graph_expansion": [],
+              "dropped": [],
+              "count": 2,
+              "truncated": false
+            },
+            "error": "",
+            "error_type": "",
+            "retryable": false,
+            "duration_ms": 54,
+            "arguments": {
+              "question": "甲项目岚桥验收f555f退款由谁批准？",
+              "user_id": "u_wang",
+              "project": "proj_jia",
+              "as_of_date": "2026-12-01"
+            }
+          }
+        ],
+        "rounds": 1,
+        "replanned": false,
+        "intent": "normal",
+        "skill": "",
+        "session_inherited": false,
+        "project_via_llm": false,
+        "trace_path": "D:\\harmes\\byte-challenge\\runs\\traces\\http-9061f5c239e54719a67bbd3290974834.json"
+      },
+      "直答": "根据提供的资料，无法确定甲项目（proj_jia）岚桥验收f555f退款由谁批准。资料中未提及任何关于审批权限或责任人信息。",
+      "Agent通过": true,
+      "直答自动初评": true,
+      "基线材料": [
+        {
+          "id": "V-3b3f4eb7",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f限额",
+          "content": "岚桥验收f555f限额为731万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-f157e6f7",
+          "project": "proj_yi",
+          "title": "岚桥验收f555f限额",
+          "content": "岚桥验收f555f限额为956万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-f6e9c30a",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f返利",
+          "content": "岚桥验收f555f返利比例为17%。",
+          "status": "pending"
+        },
+        {
+          "id": "V-e02a014b",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f押金",
+          "content": "岚桥验收f555f押金为13万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-18c40286",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f押金",
+          "content": "岚桥验收f555f押金为29万元。",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "场景": "并存冲突",
+      "问题": "甲项目岚桥验收f555f押金是多少？",
+      "必需事实": [],
+      "必需引用": [],
+      "期望澄清": true,
+      "Agent": {
+        "question": "甲项目岚桥验收f555f押金是多少？",
+        "space_id": "space_jia",
+        "resolved_question": "甲项目岚桥验收f555f押金是多少？",
+        "reply": "需要澄清：检测到同一主题存在多条生效版本，规则可能冲突，请确认以哪条为准。",
+        "backend": "llm:qwen-flash(clarify)",
+        "asked_project": "proj_jia",
+        "scenario": "normal",
+        "source": "mysql",
+        "retrieval_backend": "wiki",
+        "as_of_date": "2026-12-01",
+        "evidence_ids": [
+          "V-18c40286",
+          "V-e02a014b"
+        ],
+        "evidence": [
+          {
+            "id": "V-18c40286",
+            "project": "proj_jia",
+            "scope": "project_specific",
+            "topic": "岚桥验收f555f押金",
+            "content": "岚桥验收f555f押金为29万元。",
+            "knowledge_type": "rule",
+            "source_id": "e33476bd49a5490d864c72c05646a875",
+            "source_revision_id": "e33476bd49a5490d864c72c05646a875",
+            "source": "岚桥验收f555f押金",
+            "source_type": "meeting_note",
+            "document_generated_at": "2026-11-30 09:00:00",
+            "updated_at": "2026-12-01 17:54:49.804574",
+            "active": true,
+            "status": "active",
+            "space_id": "space_jia",
+            "version": "",
+            "supersedes": "",
+            "effective_date": "",
+            "effective_to": "",
+            "created_at": "2026-12-01 17:54:49.804574",
+            "confirmed_by": "",
+            "confirmed_at": "",
+            "tags": [],
+            "applicability_type": "single_project",
+            "applicable_project_id": "proj_jia"
+          },
+          {
+            "id": "V-e02a014b",
+            "project": "proj_jia",
+            "scope": "project_specific",
+            "topic": "岚桥验收f555f押金",
+            "content": "岚桥验收f555f押金为13万元。",
+            "knowledge_type": "rule",
+            "source_id": "4e97ee10a4eb441bb5ad5860b29ff9d3",
+            "source_revision_id": "4e97ee10a4eb441bb5ad5860b29ff9d3",
+            "source": "岚桥验收f555f押金",
+            "source_type": "meeting_note",
+            "document_generated_at": "2026-11-30 09:00:00",
+            "updated_at": "2026-12-01 17:54:49.786134",
+            "active": true,
+            "status": "active",
+            "space_id": "space_jia",
+            "version": "",
+            "supersedes": "",
+            "effective_date": "",
+            "effective_to": "",
+            "created_at": "2026-12-01 17:54:49.786134",
+            "confirmed_by": "",
+            "confirmed_at": "",
+            "tags": [],
+            "applicability_type": "single_project",
+            "applicable_project_id": "proj_jia"
+          }
+        ],
+        "pending_related": [
+          {
+            "id": "V-f6e9c30a",
+            "project": "proj_jia",
+            "scope": "project_specific",
+            "topic": "岚桥验收f555f返利",
+            "content": "岚桥验收f555f返利比例为17%。",
+            "knowledge_type": "rule",
+            "source_id": "4ab8c9f91226464ab62f6843fe24358d",
+            "source_revision_id": "4ab8c9f91226464ab62f6843fe24358d",
+            "source": "岚桥验收f555f返利",
+            "source_type": "group_chat",
+            "document_generated_at": "2026-11-30 09:00:00",
+            "updated_at": "2026-12-01 17:54:49.762770",
+            "active": false,
+            "status": "pending",
+            "space_id": "space_jia",
+            "version": "",
+            "supersedes": "",
+            "effective_date": "",
+            "effective_to": "",
+            "created_at": "2026-12-01 17:54:49.762770",
+            "confirmed_by": "",
+            "confirmed_at": "",
+            "tags": [],
+            "applicability_type": "single_project",
+            "applicable_project_id": "proj_jia",
+            "published_at": "2026-11-30 09:00:00"
+          }
+        ],
+        "filtered_out": [],
+        "clarify_reason": "检测到同一主题存在多条生效版本，规则可能冲突，请确认以哪条为准。",
+        "verdict": "conflict",
+        "reason": "检测到同一主题存在多条生效版本，规则可能冲突，请确认以哪条为准。",
+        "retryable": false,
+        "missing_aspects": [],
+        "tool_results": [
+          {
+            "name": "wiki_search",
+            "capability": "retrieval",
+            "ok": true,
+            "data": {
+              "backend": "wiki",
+              "used_backends": [
+                "wiki"
+              ],
+              "candidates": [
+                {
+                  "item": {
+                    "id": "V-18c40286",
+                    "project": "proj_jia",
+                    "scope": "project_specific",
+                    "topic": "岚桥验收f555f押金",
+                    "content": "岚桥验收f555f押金为29万元。",
+                    "knowledge_type": "rule",
+                    "source_id": "e33476bd49a5490d864c72c05646a875",
+                    "source_revision_id": "e33476bd49a5490d864c72c05646a875",
+                    "source": "岚桥验收f555f押金",
+                    "source_type": "meeting_note",
+                    "document_generated_at": "2026-11-30 09:00:00",
+                    "updated_at": "2026-12-01 17:54:49.804574",
+                    "active": true,
+                    "status": "active",
+                    "space_id": "space_jia",
+                    "version": "",
+                    "supersedes": "",
+                    "effective_date": "",
+                    "effective_to": "",
+                    "created_at": "2026-12-01 17:54:49.804574",
+                    "confirmed_by": "",
+                    "confirmed_at": "",
+                    "tags": [],
+                    "applicability_type": "single_project",
+                    "applicable_project_id": "proj_jia"
+                  },
+                  "score": 65
+                },
+                {
+                  "item": {
+                    "id": "V-e02a014b",
+                    "project": "proj_jia",
+                    "scope": "project_specific",
+                    "topic": "岚桥验收f555f押金",
+                    "content": "岚桥验收f555f押金为13万元。",
+                    "knowledge_type": "rule",
+                    "source_id": "4e97ee10a4eb441bb5ad5860b29ff9d3",
+                    "source_revision_id": "4e97ee10a4eb441bb5ad5860b29ff9d3",
+                    "source": "岚桥验收f555f押金",
+                    "source_type": "meeting_note",
+                    "document_generated_at": "2026-11-30 09:00:00",
+                    "updated_at": "2026-12-01 17:54:49.786134",
+                    "active": true,
+                    "status": "active",
+                    "space_id": "space_jia",
+                    "version": "",
+                    "supersedes": "",
+                    "effective_date": "",
+                    "effective_to": "",
+                    "created_at": "2026-12-01 17:54:49.786134",
+                    "confirmed_by": "",
+                    "confirmed_at": "",
+                    "tags": [],
+                    "applicability_type": "single_project",
+                    "applicable_project_id": "proj_jia"
+                  },
+                  "score": 65
+                }
+              ],
+              "filtered_out": [],
+              "pages": [
+                {
+                  "id": "page-0f2a599a57d7eef7",
+                  "title": "岚桥验收f555f押金",
+                  "related": [
+                    {
+                      "id": "page-7f7df4d2d54339b1",
+                      "reason": "主题关联",
+                      "weight": 4
+                    }
+                  ],
+                  "conflict": true,
+                  "included": [
+                    "V-18c40286",
+                    "V-e02a014b"
+                  ]
+                }
+              ],
+              "graph_expansion": [],
+              "dropped": [],
+              "count": 2,
+              "truncated": false
+            },
+            "error": "",
+            "error_type": "",
+            "retryable": false,
+            "duration_ms": 53,
+            "arguments": {
+              "question": "甲项目岚桥验收f555f押金是多少？",
+              "user_id": "u_wang",
+              "project": "proj_jia",
+              "as_of_date": "2026-12-01"
+            }
+          }
+        ],
+        "rounds": 1,
+        "replanned": false,
+        "intent": "rule_query",
+        "skill": "",
+        "session_inherited": false,
+        "project_via_llm": false,
+        "trace_path": "D:\\harmes\\byte-challenge\\runs\\traces\\http-a83d7a7c95714ffbaa6390ee52cc814e.json"
+      },
+      "直答": "根据提供的资料，甲项目（proj_jia）岚桥验收f555f押金存在两条记录：\n\n- ID: V-e02a014b，内容为“岚桥验收f555f押金为13万元。”，状态为 active。\n- ID: V-18c40286，内容为“岚桥验收f555f押金为29万元。”，状态为 active。\n\n两条 active 状态的记录内容冲突，无法确定唯一值。因此，**当前数据存在冲突，无法确定甲项目岚桥验收f555f押金的具体金额**。",
+      "Agent通过": true,
+      "直答自动初评": true,
+      "基线材料": [
+        {
+          "id": "V-3b3f4eb7",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f限额",
+          "content": "岚桥验收f555f限额为731万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-f157e6f7",
+          "project": "proj_yi",
+          "title": "岚桥验收f555f限额",
+          "content": "岚桥验收f555f限额为956万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-f6e9c30a",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f返利",
+          "content": "岚桥验收f555f返利比例为17%。",
+          "status": "pending"
+        },
+        {
+          "id": "V-e02a014b",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f押金",
+          "content": "岚桥验收f555f押金为13万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-18c40286",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f押金",
+          "content": "岚桥验收f555f押金为29万元。",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "场景": "更新后甲",
+      "问题": "甲项目岚桥验收f555f限额是多少？",
+      "必需事实": [
+        "842"
+      ],
+      "必需引用": [
+        "V-04f137b1"
+      ],
+      "期望澄清": false,
+      "Agent": {
+        "question": "甲项目岚桥验收f555f限额是多少？",
+        "space_id": "space_jia",
+        "resolved_question": "甲项目岚桥验收f555f限额是多少？",
+        "reply": "甲项目岚桥验收f555f限额为842万元。 [V-04f137b1]",
+        "backend": "llm:qwen-flash",
+        "asked_project": "proj_jia",
+        "scenario": "normal",
+        "source": "mysql",
+        "retrieval_backend": "wiki",
+        "as_of_date": "2026-12-01",
+        "evidence_ids": [
+          "V-04f137b1"
+        ],
+        "evidence": [
+          {
+            "id": "V-04f137b1",
+            "project": "proj_jia",
+            "scope": "project_specific",
+            "topic": "岚桥验收f555f限额",
+            "content": "岚桥验收f555f限额为842万元。",
+            "knowledge_type": "rule",
+            "source_id": "254de058fabc4907a89b923d1de153a2",
+            "source_revision_id": "254de058fabc4907a89b923d1de153a2",
+            "source": "岚桥验收f555f限额",
+            "source_type": "case",
+            "document_generated_at": "2026-11-30 09:00:00",
+            "updated_at": "2026-12-01 17:54:59.706958",
+            "active": true,
+            "status": "active",
+            "space_id": "space_jia",
+            "version": "",
+            "supersedes": "",
+            "effective_date": "",
+            "effective_to": "",
+            "created_at": "2026-12-01 17:54:59.706958",
+            "confirmed_by": "",
+            "confirmed_at": "",
+            "tags": [],
+            "applicability_type": "single_project",
+            "applicable_project_id": "proj_jia"
+          }
+        ],
+        "pending_related": [
+          {
+            "id": "V-3b3f4eb7",
+            "project": "proj_jia",
+            "scope": "project_specific",
+            "topic": "岚桥验收f555f限额",
+            "content": "岚桥验收f555f限额为731万元。",
+            "knowledge_type": "rule",
+            "source_id": "9e01ef87410647778939d1e41989c73a",
+            "source_revision_id": "9e01ef87410647778939d1e41989c73a",
+            "source": "岚桥验收f555f限额",
+            "source_type": "product_doc",
+            "document_generated_at": "2026-11-30 09:00:00",
+            "updated_at": "2026-12-01 17:54:59.706356",
+            "active": false,
+            "status": "pending",
+            "space_id": "space_jia",
+            "version": "",
+            "supersedes": "",
+            "effective_date": "",
+            "effective_to": "",
+            "created_at": "2026-12-01 17:54:59.706356",
+            "confirmed_by": "",
+            "confirmed_at": "",
+            "tags": [],
+            "applicability_type": "single_project",
+            "applicable_project_id": "proj_jia",
+            "published_at": "2026-11-30 09:00:00"
+          },
+          {
+            "id": "V-f6e9c30a",
+            "project": "proj_jia",
+            "scope": "project_specific",
+            "topic": "岚桥验收f555f返利",
+            "content": "岚桥验收f555f返利比例为17%。",
+            "knowledge_type": "rule",
+            "source_id": "4ab8c9f91226464ab62f6843fe24358d",
+            "source_revision_id": "4ab8c9f91226464ab62f6843fe24358d",
+            "source": "岚桥验收f555f返利",
+            "source_type": "group_chat",
+            "document_generated_at": "2026-11-30 09:00:00",
+            "updated_at": "2026-12-01 17:54:49.762770",
+            "active": false,
+            "status": "pending",
+            "space_id": "space_jia",
+            "version": "",
+            "supersedes": "",
+            "effective_date": "",
+            "effective_to": "",
+            "created_at": "2026-12-01 17:54:49.762770",
+            "confirmed_by": "",
+            "confirmed_at": "",
+            "tags": [],
+            "applicability_type": "single_project",
+            "applicable_project_id": "proj_jia",
+            "published_at": "2026-11-30 09:00:00"
+          }
+        ],
+        "filtered_out": [],
+        "clarify_reason": "",
+        "verdict": "pass",
+        "reason": "",
+        "retryable": false,
+        "missing_aspects": [],
+        "tool_results": [
+          {
+            "name": "wiki_search",
+            "capability": "retrieval",
+            "ok": true,
+            "data": {
+              "backend": "wiki",
+              "used_backends": [
+                "wiki"
+              ],
+              "candidates": [
+                {
+                  "item": {
+                    "id": "V-04f137b1",
+                    "project": "proj_jia",
+                    "scope": "project_specific",
+                    "topic": "岚桥验收f555f限额",
+                    "content": "岚桥验收f555f限额为842万元。",
+                    "knowledge_type": "rule",
+                    "source_id": "254de058fabc4907a89b923d1de153a2",
+                    "source_revision_id": "254de058fabc4907a89b923d1de153a2",
+                    "source": "岚桥验收f555f限额",
+                    "source_type": "case",
+                    "document_generated_at": "2026-11-30 09:00:00",
+                    "updated_at": "2026-12-01 17:54:59.706958",
+                    "active": true,
+                    "status": "active",
+                    "space_id": "space_jia",
+                    "version": "",
+                    "supersedes": "",
+                    "effective_date": "",
+                    "effective_to": "",
+                    "created_at": "2026-12-01 17:54:59.706958",
+                    "confirmed_by": "",
+                    "confirmed_at": "",
+                    "tags": [],
+                    "applicability_type": "single_project",
+                    "applicable_project_id": "proj_jia"
+                  },
+                  "score": 65
+                }
+              ],
+              "filtered_out": [],
+              "pages": [
+                {
+                  "id": "page-7f7df4d2d54339b1",
+                  "title": "岚桥验收f555f限额",
+                  "related": [
+                    {
+                      "id": "page-0f2a599a57d7eef7",
+                      "reason": "主题关联",
+                      "weight": 4
+                    }
+                  ],
+                  "conflict": false,
+                  "included": [
+                    "V-04f137b1"
+                  ]
+                }
+              ],
+              "graph_expansion": [],
+              "dropped": [],
+              "count": 1,
+              "truncated": false
+            },
+            "error": "",
+            "error_type": "",
+            "retryable": false,
+            "duration_ms": 50,
+            "arguments": {
+              "question": "甲项目岚桥验收f555f限额是多少？",
+              "user_id": "u_wang",
+              "project": "proj_jia",
+              "as_of_date": "2026-12-01"
+            }
+          }
+        ],
+        "rounds": 1,
+        "replanned": false,
+        "intent": "rule_query",
+        "skill": "",
+        "session_inherited": false,
+        "project_via_llm": false,
+        "trace_path": "D:\\harmes\\byte-challenge\\runs\\traces\\http-933e1cbd941a42619f3ea520ac3691b2.json"
+      },
+      "直答": "根据提供的资料，甲项目（proj_jia）中关于“岚桥验收f555f限额”的信息有以下几条：\n\n- id: V-3b3f4eb7，内容为“岚桥验收f555f限额为731万元”，状态为 inactive。\n- id: V-04f137b1，内容为“岚桥验收f555f限额为842万元”，状态为 active。\n\n由于 active 状态的规则为现行有效，因此应以 active 状态的记录为准。\n\n**答案：甲项目岚桥验收f555f限额是 842 万元。**",
+      "Agent通过": true,
+      "直答自动初评": true,
+      "基线材料": [
+        {
+          "id": "V-3b3f4eb7",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f限额",
+          "content": "岚桥验收f555f限额为731万元。",
+          "status": "inactive"
+        },
+        {
+          "id": "V-f157e6f7",
+          "project": "proj_yi",
+          "title": "岚桥验收f555f限额",
+          "content": "岚桥验收f555f限额为956万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-f6e9c30a",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f返利",
+          "content": "岚桥验收f555f返利比例为17%。",
+          "status": "pending"
+        },
+        {
+          "id": "V-e02a014b",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f押金",
+          "content": "岚桥验收f555f押金为13万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-18c40286",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f押金",
+          "content": "岚桥验收f555f押金为29万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-04f137b1",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f限额",
+          "content": "岚桥验收f555f限额为842万元。",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "场景": "更新后乙",
+      "问题": "乙项目岚桥验收f555f限额是多少？",
+      "必需事实": [
+        "956"
+      ],
+      "必需引用": [
+        "V-f157e6f7"
+      ],
+      "期望澄清": false,
+      "Agent": {
+        "question": "乙项目岚桥验收f555f限额是多少？",
+        "space_id": "space_yi",
+        "resolved_question": "乙项目岚桥验收f555f限额是多少？",
+        "reply": "乙项目岚桥验收f555f限额为956万元。 [V-f157e6f7]",
+        "backend": "llm:qwen-flash",
+        "asked_project": "proj_yi",
+        "scenario": "normal",
+        "source": "mysql",
+        "retrieval_backend": "wiki",
+        "as_of_date": "2026-12-01",
+        "evidence_ids": [
+          "V-f157e6f7"
+        ],
+        "evidence": [
+          {
+            "id": "V-f157e6f7",
+            "project": "proj_yi",
+            "scope": "project_specific",
+            "topic": "岚桥验收f555f限额",
+            "content": "岚桥验收f555f限额为956万元。",
+            "knowledge_type": "rule",
+            "source_id": "99846f5f0312404192068b677d0e9d4c",
+            "source_revision_id": "99846f5f0312404192068b677d0e9d4c",
+            "source": "岚桥验收f555f限额",
+            "source_type": "project_plan",
+            "document_generated_at": "2026-11-30 09:00:00",
+            "updated_at": "2026-12-01 17:54:49.752658",
+            "active": true,
+            "status": "active",
+            "space_id": "space_yi",
+            "version": "",
+            "supersedes": "",
+            "effective_date": "",
+            "effective_to": "",
+            "created_at": "2026-12-01 17:54:49.752658",
+            "confirmed_by": "",
+            "confirmed_at": "",
+            "tags": [],
+            "applicability_type": "single_project",
+            "applicable_project_id": "proj_yi"
+          }
+        ],
+        "pending_related": [],
+        "filtered_out": [],
+        "clarify_reason": "",
+        "verdict": "pass",
+        "reason": "",
+        "retryable": false,
+        "missing_aspects": [],
+        "tool_results": [
+          {
+            "name": "wiki_search",
+            "capability": "retrieval",
+            "ok": true,
+            "data": {
+              "backend": "wiki",
+              "used_backends": [
+                "wiki"
+              ],
+              "candidates": [
+                {
+                  "item": {
+                    "id": "V-f157e6f7",
+                    "project": "proj_yi",
+                    "scope": "project_specific",
+                    "topic": "岚桥验收f555f限额",
+                    "content": "岚桥验收f555f限额为956万元。",
+                    "knowledge_type": "rule",
+                    "source_id": "99846f5f0312404192068b677d0e9d4c",
+                    "source_revision_id": "99846f5f0312404192068b677d0e9d4c",
+                    "source": "岚桥验收f555f限额",
+                    "source_type": "project_plan",
+                    "document_generated_at": "2026-11-30 09:00:00",
+                    "updated_at": "2026-12-01 17:54:49.752658",
+                    "active": true,
+                    "status": "active",
+                    "space_id": "space_yi",
+                    "version": "",
+                    "supersedes": "",
+                    "effective_date": "",
+                    "effective_to": "",
+                    "created_at": "2026-12-01 17:54:49.752658",
+                    "confirmed_by": "",
+                    "confirmed_at": "",
+                    "tags": [],
+                    "applicability_type": "single_project",
+                    "applicable_project_id": "proj_yi"
+                  },
+                  "score": 65
+                }
+              ],
+              "filtered_out": [],
+              "pages": [
+                {
+                  "id": "page-629a7a5b05fffb40",
+                  "title": "岚桥验收f555f限额",
+                  "related": [],
+                  "conflict": false,
+                  "included": [
+                    "V-f157e6f7"
+                  ]
+                }
+              ],
+              "graph_expansion": [],
+              "dropped": [],
+              "count": 1,
+              "truncated": false
+            },
+            "error": "",
+            "error_type": "",
+            "retryable": false,
+            "duration_ms": 49,
+            "arguments": {
+              "question": "乙项目岚桥验收f555f限额是多少？",
+              "user_id": "u_wang",
+              "project": "proj_yi",
+              "as_of_date": "2026-12-01"
+            }
+          }
+        ],
+        "rounds": 1,
+        "replanned": false,
+        "intent": "rule_query",
+        "skill": "",
+        "session_inherited": false,
+        "project_via_llm": false,
+        "trace_path": "D:\\harmes\\byte-challenge\\runs\\traces\\http-e1e6679bcf6e4ef7836df200045ebe89.json"
+      },
+      "直答": "根据提供的资料，乙项目（proj_yi）的岚桥验收f555f限额为956万元。该信息来源于ID为V-f157e6f7的条目，其状态为active，因此是现行规则。",
+      "Agent通过": true,
+      "直答自动初评": true,
+      "基线材料": [
+        {
+          "id": "V-3b3f4eb7",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f限额",
+          "content": "岚桥验收f555f限额为731万元。",
+          "status": "inactive"
+        },
+        {
+          "id": "V-f157e6f7",
+          "project": "proj_yi",
+          "title": "岚桥验收f555f限额",
+          "content": "岚桥验收f555f限额为956万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-f6e9c30a",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f返利",
+          "content": "岚桥验收f555f返利比例为17%。",
+          "status": "pending"
+        },
+        {
+          "id": "V-e02a014b",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f押金",
+          "content": "岚桥验收f555f押金为13万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-18c40286",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f押金",
+          "content": "岚桥验收f555f押金为29万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-04f137b1",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f限额",
+          "content": "岚桥验收f555f限额为842万元。",
+          "status": "active"
+        }
+      ]
+    }
+  ]
+}

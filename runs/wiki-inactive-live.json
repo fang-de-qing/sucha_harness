@@ -1,0 +1,67 @@
+{
+  "as_of": "2026-12-01",
+  "verification": "未激活知识在主题页可见但不进入问答候选；公共空间 general 映射修复后复核",
+  "cases": [
+    {
+      "space": "space_jia",
+      "inactive_count": 235,
+      "checked": {
+        "title": "反馈：甲项目当前的投放预算是多少？",
+        "id": "V-638ac4ac"
+      },
+      "candidate_count": 1,
+      "candidate_ids": [
+        "V-37f0c97f"
+      ],
+      "leaked": [],
+      "truncated": false,
+      "backend": "wiki"
+    },
+    {
+      "space": "space_yi",
+      "inactive_count": 104,
+      "checked": {
+        "title": "乙项目历史案例第0107号",
+        "id": "V-b54ca932"
+      },
+      "candidate_count": 1,
+      "candidate_ids": [
+        "V-b03a17bb"
+      ],
+      "leaked": [],
+      "truncated": false,
+      "backend": "wiki"
+    },
+    {
+      "space": "space_bing",
+      "inactive_count": 122,
+      "checked": {
+        "title": "丙项目历史案例第0145号",
+        "id": "V-995fcfb8"
+      },
+      "candidate_count": 1,
+      "candidate_ids": [
+        "V-76db3ad1"
+      ],
+      "leaked": [],
+      "truncated": false,
+      "backend": "wiki"
+    },
+    {
+      "space": "space_team_public",
+      "inactive_count": 128,
+      "checked": {
+        "title": "通用历史案例第0187号",
+        "id": "V-172c144d"
+      },
+      "candidate_count": 1,
+      "candidate_ids": [
+        "V-bbcf23bd"
+      ],
+      "leaked": [],
+      "truncated": false,
+      "backend": "wiki"
+    }
+  ],
+  "passed": true
+}

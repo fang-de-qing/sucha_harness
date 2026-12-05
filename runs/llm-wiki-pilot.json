@@ -1,0 +1,175 @@
+{
+  "通过": true,
+  "检查": [
+    {
+      "检查": "跨文档预算归并",
+      "通过": true
+    },
+    {
+      "检查": "预算与操作主题分离",
+      "通过": true
+    },
+    {
+      "检查": "明确关系生成可追溯页面链接",
+      "通过": true
+    },
+    {
+      "检查": "空间隔离",
+      "通过": true
+    },
+    {
+      "检查": "增量来源变化后重编译",
+      "通过": true
+    },
+    {
+      "检查": "撤回旧证据",
+      "通过": true
+    },
+    {
+      "检查": "持久化",
+      "通过": true
+    }
+  ],
+  "初次": {
+    "space_id": "space_jia",
+    "fingerprint": "ff181f4231cfb75f98d5fc204d59a9db94e641b0d4d7aed8fd261d2a4da97bef",
+    "pages": [
+      {
+        "title": "预算管理",
+        "claims": [
+          {
+            "text": "星港试点投放预算为731万元。",
+            "evidence_ids": [
+              "V-budget"
+            ]
+          },
+          {
+            "text": "星港试点投放预算按季度复核。",
+            "evidence_ids": [
+              "V-review"
+            ]
+          },
+          {
+            "text": "星港试点预算调整须经李四批准。",
+            "evidence_ids": [
+              "V-approval"
+            ]
+          }
+        ],
+        "links": []
+      },
+      {
+        "title": "申请流程",
+        "claims": [
+          {
+            "text": "申请流程：提交申请表后交李四审核。",
+            "evidence_ids": [
+              "V-process"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "target": "预算管理",
+            "evidence_id": "V-approval",
+            "quote": "预算调整使用申请流程。"
+          }
+        ]
+      }
+    ],
+    "status": "试验草稿，未发布"
+  },
+  "更新": {
+    "space_id": "space_jia",
+    "fingerprint": "a8a9f9a6f0ea4e06fb59c661a12ac80eb5910f480e769003f01416a6d063b5fb",
+    "pages": [
+      {
+        "title": "预算额度及复核",
+        "claims": [
+          {
+            "text": "星港试点投放预算调整为842万元。",
+            "evidence_ids": [
+              "V-budget-new"
+            ]
+          },
+          {
+            "text": "星港试点投放预算按季度复核。",
+            "evidence_ids": [
+              "V-review"
+            ]
+          }
+        ],
+        "links": []
+      },
+      {
+        "title": "申请流程",
+        "claims": [
+          {
+            "text": "申请流程：提交申请表后交李四审核。",
+            "evidence_ids": [
+              "V-process"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "target": "预算额度及复核",
+            "evidence_id": "V-approval",
+            "quote": "预算调整使用申请流程。"
+          }
+        ]
+      },
+      {
+        "title": "审批权限",
+        "claims": [
+          {
+            "text": "星港试点预算调整须经李四批准。",
+            "evidence_ids": [
+              "V-approval"
+            ]
+          }
+        ],
+        "links": []
+      }
+    ],
+    "status": "试验草稿，未发布"
+  },
+  "撤回": {
+    "space_id": "space_jia",
+    "fingerprint": "6b37f3fad28b3827522d160c7c38dc1f305b20ceeed5624ac37c551ab0295a4d",
+    "pages": [
+      {
+        "title": "预算额度及复核",
+        "claims": [
+          {
+            "text": "星港试点投放预算调整为842万元。",
+            "evidence_ids": [
+              "V-budget-new"
+            ]
+          },
+          {
+            "text": "星港试点投放预算按季度复核。",
+            "evidence_ids": [
+              "V-review"
+            ]
+          }
+        ],
+        "links": []
+      },
+      {
+        "title": "申请操作步骤",
+        "claims": [
+          {
+            "text": "申请流程：提交申请表后交李四审核。",
+            "evidence_ids": [
+              "V-process"
+            ]
+          }
+        ],
+        "links": []
+      }
+    ],
+    "status": "试验草稿，未发布"
+  },
+  "边界": "真实模型，合成证据；重编译尚非局部增量更新；无人工发布、无正式问答接入。"
+}

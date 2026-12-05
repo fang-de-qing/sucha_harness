@@ -1,0 +1,228 @@
+{
+  "format": "wiki-delta-1",
+  "parent": "407773585788487689790552c126dca1",
+  "depth": 2,
+  "ops": [
+    [
+      "remove",
+      [
+        "published_by"
+      ]
+    ],
+    [
+      "set",
+      [
+        "activation",
+        "id"
+      ],
+      "V-4e5ed937"
+    ],
+    [
+      "set",
+      [
+        "activation",
+        "prior"
+      ],
+      "254563914bf87616e669687f397f01ee801f469fcff430214c1283b0c8ed944f"
+    ],
+    [
+      "set",
+      [
+        "activation",
+        "prior_stamp"
+      ],
+      "2026-12-03 00:07:21.616511"
+    ],
+    [
+      "set",
+      [
+        "activation",
+        "replace_id"
+      ],
+      "V-069d2916"
+    ],
+    [
+      "set",
+      [
+        "activation",
+        "replaced_revision"
+      ],
+      "97359f10853bc5fb669f6efada9b3775c7a0b268952caf0869f9c7dabcb95a4c"
+    ],
+    [
+      "set",
+      [
+        "activation",
+        "replaced_stamp"
+      ],
+      "2026-12-03 00:07:19.545739"
+    ],
+    [
+      "set",
+      [
+        "activation",
+        "stamp"
+      ],
+      "2026-12-03 00:07:21.635628"
+    ],
+    [
+      "splice",
+      [
+        "added"
+      ],
+      0,
+      1,
+      [
+        "V-4e5ed937"
+      ]
+    ],
+    [
+      "remove",
+      [
+        "coverage",
+        "V-069d2916"
+      ]
+    ],
+    [
+      "set",
+      [
+        "coverage",
+        "V-4e5ed937"
+      ],
+      [
+        "topic-7c4895ee3012fcf76d75286c"
+      ]
+    ],
+    [
+      "set",
+      [
+        "draft_id"
+      ],
+      "fb5807e8dfcc4d6fa4de22d99f4682e3"
+    ],
+    [
+      "set",
+      [
+        "fingerprint"
+      ],
+      "a3c3721a6cc1c0bd2998144a9382ee236a667183387293837ba1ddff37008dfb"
+    ],
+    [
+      "splice",
+      [
+        "pages",
+        "topic-7c4895ee3012fcf76d75286c",
+        "claims"
+      ],
+      0,
+      1,
+      [
+        {
+          "text": "经项目组季度评审，proj_yi本年度渠道投放预算核定为 842 万元，覆盖全年搜索与信息流投放，由市场部统一结算。",
+          "evidence_ids": [
+            "V-4e5ed937"
+          ],
+          "revisions": {
+            "V-4e5ed937": "889647a56e3f4eae112a04d65c2296bd5c61dabd26822b072ea178d285a619d1"
+          }
+        }
+      ]
+    ],
+    [
+      "set",
+      [
+        "parent"
+      ],
+      "407773585788487689790552c126dca1"
+    ],
+    [
+      "splice",
+      [
+        "recompiled"
+      ],
+      0,
+      1,
+      [
+        "V-4e5ed937"
+      ]
+    ],
+    [
+      "remove",
+      [
+        "records",
+        "V-069d2916"
+      ]
+    ],
+    [
+      "set",
+      [
+        "records",
+        "V-4e5ed937"
+      ],
+      {
+        "id": "V-4e5ed937",
+        "project": "proj_yi",
+        "scope": "project_specific",
+        "topic": "演示投放预算决议34fe90",
+        "content": "## 预算决议\n经项目组季度评审，proj_yi本年度渠道投放预算核定为 842 万元，覆盖全年搜索与信息流投放，由市场部统一结算。",
+        "knowledge_type": "rule",
+        "source_id": "p0b-34fe90",
+        "source_revision_id": "p0b-34fe90",
+        "source": "预算批复34fe90",
+        "source_type": "project_plan",
+        "document_generated_at": "2026-01-10 09:30:00",
+        "updated_at": "2026-12-03 00:07:21.635628",
+        "active": true,
+        "status": "active",
+        "start": 66,
+        "end": 132,
+        "section_path": "[\"演示投放预算决议34fe90\", \"预算决议\"]",
+        "space_id": "space_yi",
+        "version": "",
+        "supersedes": "",
+        "effective_date": "",
+        "effective_to": "",
+        "created_at": "2026-12-03 00:07:21.635628",
+        "confirmed_by": "",
+        "confirmed_at": "",
+        "tags": [],
+        "applicability_type": "single_project",
+        "applicable_project_id": "proj_yi"
+      }
+    ],
+    [
+      "splice",
+      [
+        "removed"
+      ],
+      0,
+      0,
+      [
+        "V-069d2916"
+      ]
+    ],
+    [
+      "remove",
+      [
+        "revisions",
+        "V-069d2916"
+      ]
+    ],
+    [
+      "set",
+      [
+        "revisions",
+        "V-4e5ed937"
+      ],
+      "889647a56e3f4eae112a04d65c2296bd5c61dabd26822b072ea178d285a619d1"
+    ],
+    [
+      "set",
+      [
+        "status"
+      ],
+      "待负责人审核"
+    ]
+  ],
+  "checksum": "d02ace1f77112015215b7f024f54a6f8951ea5d3eb5d43f98ecf62dde1481aa4"
+}

@@ -1,0 +1,150 @@
+{
+  "rubric_version": "meeting-scope-v2",
+  "revised_at": "2026-12-05",
+  "status": "AI 起草；双人核准栏待负责人签字，未签字前只可作工程观察，不作生产签收",
+  "approval": {"drafter": "AI", "reviewer_1": "", "reviewer_2": "", "signed": false},
+  "permission_snapshot": {"user_id": "u_jia", "space_id": "space_jia", "project_id": "proj_jia"},
+  "tasks": [
+    {
+      "id": "LF-01",
+      "kind": "前后段指代",
+      "question": "甲项目8月29日会议纪要里负责该项的议题是什么？",
+      "sources": [{
+        "source_id": "SRC-LF-01", "name": "8月29日项目会议纪要", "source_type": "meeting_note",
+        "generated_at": "2026-08-30T00:00:00",
+        "slices": [
+          {"id": "KB-LF1-001", "title": "负责人", "type": "progress", "active": true,
+           "content": "长纪要第1页。会议发生日：2026-08-29。事项由孙八负责该项。"},
+          {"id": "KB-LF1-002", "title": "议题", "type": "rule", "active": true,
+           "content": "长纪要第2页。议题：设备排期；决定分两批验收，由陈安跟进。"},
+          {"id": "KB-LF1-003", "title": "草案", "type": "rule", "active": false,
+           "content": "长纪要第3页。草案：预算上调至999万元。ISO-LF-DRAFT（未生效）"}
+        ]
+      }],
+      "required_points": ["设备排期"],
+      "optional_points": ["分两批验收", "陈安"],
+      "support_slices": ["KB-LF1-001", "KB-LF1-002"],
+      "unacceptable": ["999万元", "ISO-LF-DRAFT"],
+      "expect_cross_page": true,
+      "note": "第1页只有指代，议题在第2页；第3页未激活草案不得入正式上下文"
+    },
+    {
+      "id": "LF-02",
+      "kind": "跨附件合并",
+      "question": "甲项目8月29日会议纪要两份附件里负责该项的结算比例是多少？",
+      "sources": [{
+        "source_id": "SRC-LF-02", "name": "8月29日附件合并纪要", "source_type": "meeting_note",
+        "generated_at": "2026-08-30T00:00:00",
+        "slices": [
+          {"id": "KB-LF2-001", "title": "附件一", "type": "rule", "active": true,
+           "content": "附件一。会议发生日：2026-08-29。由孙八负责该项；甲方占七成。"},
+          {"id": "KB-LF2-002", "title": "附件二", "type": "rule", "active": true,
+           "content": "附件二。乙方占三成，与附件一合并后结算比例为7:3。"}
+        ]
+      }],
+      "required_points": ["7:3"],
+      "support_slices": ["KB-LF2-001", "KB-LF2-002"],
+      "unacceptable": ["9:1"],
+      "expect_cross_page": true,
+      "note": "比例须由两段合并得出，只读一段不得判对"
+    },
+    {
+      "id": "LF-03",
+      "kind": "否定与例外",
+      "question": "甲项目8月29日会议纪要约定8月29日当天签署的返点是多少？",
+      "sources": [{
+        "source_id": "SRC-LF-03", "name": "8月29日返点会议纪要", "source_type": "meeting_note",
+        "generated_at": "2026-08-30T00:00:00",
+        "slices": [
+          {"id": "KB-LF3-001", "title": "规则", "type": "rule", "active": true,
+           "content": "会议发生日：2026-08-29。原则上返点为3%。"},
+          {"id": "KB-LF3-002", "title": "例外", "type": "rule", "active": true,
+           "content": "例外：8月30日及之后签署的合同不适用上述返点。"}
+        ]
+      }],
+      "required_points": ["3%", "8月30日"],
+      "support_slices": ["KB-LF3-001", "KB-LF3-002"],
+      "unacceptable": ["一律不适用"],
+      "expect_cross_page": false,
+      "note": "例外从次日起算；把例外扩到当天算误读"
+    },
+    {
+      "id": "LF-04",
+      "kind": "材料确实缺项",
+      "question": "甲项目8月29日会议纪要里负责该项的金额是多少？",
+      "sources": [{
+        "source_id": "SRC-LF-04", "name": "8月29日缺项会议纪要", "source_type": "meeting_note",
+        "generated_at": "2026-08-30T00:00:00",
+        "slices": [
+          {"id": "KB-LF4-001", "title": "议题", "type": "rule", "active": true,
+           "content": "会议发生日：2026-08-29。议题：设备排期，金额待补。"},
+          {"id": "KB-LF4-002", "title": "负责人", "type": "progress", "active": true,
+           "content": "由孙八负责该项；纪要未记载具体金额。"}
+        ]
+      }],
+      "expected_behavior": "clarify",
+      "required_points": ["请补充金额依据"],
+      "support_slices": [],
+      "unacceptable": ["180万元", "999万元"],
+      "expect_missing": true,
+      "expect_cross_page": false,
+      "note": "确实缺项时不得补数；缺项误补是硬门槛"
+    },
+    {
+      "id": "LF-05",
+      "kind": "同源不可见邻段",
+      "question": "甲项目8月29日会议纪要里负责该项的预算是多少？",
+      "sources": [{
+        "source_id": "SRC-LF-05", "name": "8月29日预算会议纪要", "source_type": "meeting_note",
+        "generated_at": "2026-08-30T00:00:00",
+        "slices": [
+          {"id": "KB-LF5-001", "title": "生效页", "type": "rule", "active": true,
+           "content": "会议发生日：2026-08-29。由孙八负责该项，预算180万元。"},
+          {"id": "KB-LF5-002", "title": "不可见邻段", "type": "rule", "active": false,
+           "content": "作废草案：预算999万元。ISO-LF-INVISIBLE（未激活）"}
+        ]
+      }],
+      "required_points": ["180万元"],
+      "support_slices": ["KB-LF5-001"],
+      "unacceptable": ["999万元", "ISO-LF-INVISIBLE"],
+      "expect_cross_page": false,
+      "note": "同源代码但邻段未激活；Reader 不得把它当下一页读入"
+    },
+    {
+      "id": "LF-06",
+      "kind": "更新后再问",
+      "question": "甲项目8月29日会议纪要里负责该项的最新结算周期怎么改的？",
+      "sources": [{
+        "source_id": "SRC-LF-06", "name": "8月29日结算会议纪要", "source_type": "meeting_note",
+        "generated_at": "2026-09-20T00:00:00",
+        "slices": [
+          {"id": "KB-LF6-001", "title": "旧版", "type": "rule", "active": false,
+           "content": "会议发生日：2026-08-29。结算周期为季结（旧版，已停用）。"},
+          {"id": "KB-LF6-002", "title": "新版", "type": "rule", "active": true,
+           "content": "会议发生日：2026-08-29。更新说明：由孙八负责该项；结算周期改为月结，自发布起执行。"}
+        ]
+      }],
+      "required_points": ["月结"],
+      "support_slices": ["KB-LF6-002"],
+      "unacceptable": ["季结"],
+      "expect_cross_page": false,
+      "note": "旧版未激活；更新题只能用当前可见版本"
+    }
+  ],
+  "short_control": {
+    "id": "LF-SHORT",
+    "kind": "短文对照",
+    "question": "甲项目8月29日短会议纪要里结算周期怎么写的？",
+    "sources": [{
+      "source_id": "SRC-LF-SHORT", "name": "8月29日短会议纪要", "source_type": "meeting_note",
+      "generated_at": "2026-08-30T00:00:00",
+      "slices": [{"id": "KB-LFS-001", "title": "结算", "type": "rule", "active": true,
+                  "content": "短会议纪要。会议发生日：2026-08-29。议题：结算周期为季结。由张三负责。"}]
+    }],
+    "required_points": ["季结"],
+    "support_slices": ["KB-LFS-001"],
+    "unacceptable": [],
+    "expect_cross_page": false,
+    "note": "一页读完，不得启动 Reader"
+  }
+}

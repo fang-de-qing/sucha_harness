@@ -1,0 +1,12 @@
+**
+!Dockerfile
+!deploy/
+!deploy/requirements-linux.lock
+!app/
+!app/**/*.py
+!app/**/
+!app/**/*.md
+!knowledge/
+!knowledge/**
+!config/
+!config/bootstrap.json

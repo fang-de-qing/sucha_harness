@@ -1,0 +1,258 @@
+{
+  "version": "harness_v2",
+  "generated_by": "_generate.py",
+  "note": "合成夹具，非真实业务数据。所有 expected 由这里的原文确定，不是模型生成，也不来自真实库。",
+  "date_semantics": {
+    "event_date": "正文里的会议发生日，是会议查询的检索键",
+    "generated_at": "文档生成/入库时间，禁止当作会议发生日",
+    "submitted_at": "材料提交截止日，与会议发生日无关"
+  },
+  "projects": [
+    {
+      "project_id": "proj_jia",
+      "space_id": "space_jia",
+      "name": "甲项目"
+    },
+    {
+      "project_id": "proj_yi",
+      "space_id": "space_yi",
+      "name": "乙项目"
+    }
+  ],
+  "identities": [
+    {
+      "user_id": "u_jia",
+      "spaces": [
+        "space_jia"
+      ]
+    },
+    {
+      "user_id": "u_yi",
+      "spaces": [
+        "space_yi"
+      ]
+    },
+    {
+      "user_id": "u_both",
+      "spaces": [
+        "space_jia",
+        "space_yi"
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "id": "UPD-01",
+      "description": "用户从两场同日会议中选中第二场（返点规则讨论会）",
+      "selected_source_id": "SRC-JIA-M02",
+      "applies_to": "G-02"
+    },
+    {
+      "id": "UPD-02",
+      "description": "押金冲突经用户确认采用9月版，旧版停用",
+      "keep_slice_id": "KB-JIA-011",
+      "retire_slice_id": "KB-JIA-010",
+      "applies_to": "G-05"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC-JIA-M01",
+      "name": "甲项目预算评审会议纪要",
+      "source_type": "meeting_minutes",
+      "project_id": "proj_jia",
+      "space_id": "space_jia",
+      "generated_at": "2026-09-01T10:00:00",
+      "submitted_at": "2026-09-05T18:00:00",
+      "content": "甲项目预算评审会议纪要\n会议发生日：2026-08-29。文档生成日：2026-09-01。材料提交截止日：2026-09-05。\n议题一：投放预算。经评审，甲项目2026年度投放预算为180万元。\n议题二：结算周期。结算周期为季结，自2026年7月起执行。\n议题三：负责人。本项目由张三负责日常跟进。\n议题四：会议结论。以上三项经与会人员一致确认。",
+      "slices": [
+        {
+          "id": "KB-JIA-001",
+          "title": "投放预算",
+          "type": "rule",
+          "content": "甲项目2026年度投放预算为180万元。",
+          "active": true,
+          "start": 79,
+          "end": 99
+        },
+        {
+          "id": "KB-JIA-002",
+          "title": "结算周期",
+          "type": "rule",
+          "content": "结算周期为季结，自2026年7月起执行。",
+          "active": true,
+          "start": 109,
+          "end": 129
+        },
+        {
+          "id": "KB-JIA-003",
+          "title": "负责人",
+          "type": "progress",
+          "content": "本项目由张三负责日常跟进。",
+          "active": true,
+          "start": 138,
+          "end": 151
+        },
+        {
+          "id": "KB-JIA-004",
+          "title": "会议结论",
+          "type": "progress",
+          "content": "以上三项经与会人员一致确认。",
+          "active": true,
+          "start": 161,
+          "end": 175
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-JIA-M02",
+      "name": "甲项目返点规则讨论会议纪要",
+      "source_type": "meeting_minutes",
+      "project_id": "proj_jia",
+      "space_id": "space_jia",
+      "generated_at": "2026-09-02T10:00:00",
+      "submitted_at": "2026-09-06T18:00:00",
+      "content": "甲项目返点规则讨论会议纪要\n会议发生日：2026-08-29。文档生成日：2026-09-02。材料提交截止日：2026-09-06。\n议题一：返点规则。甲项目返点比例为销售额的3%。\n议题二：执行范围。该返点规则适用于全部直营渠道。\n议题三：负责人。返点事项由李四负责。",
+      "slices": [
+        {
+          "id": "KB-JIA-005",
+          "title": "返点规则",
+          "type": "rule",
+          "content": "甲项目返点比例为销售额的3%。",
+          "active": true,
+          "start": 77,
+          "end": 92
+        },
+        {
+          "id": "KB-JIA-006",
+          "title": "执行范围",
+          "type": "rule",
+          "content": "该返点规则适用于全部直营渠道。",
+          "active": true,
+          "start": 102,
+          "end": 117
+        },
+        {
+          "id": "KB-JIA-007",
+          "title": "负责人",
+          "type": "progress",
+          "content": "返点事项由李四负责。",
+          "active": true,
+          "start": 126,
+          "end": 136
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-JIA-D01",
+      "name": "甲项目预算调整草案",
+      "source_type": "draft",
+      "project_id": "proj_jia",
+      "space_id": "space_jia",
+      "generated_at": "2026-08-30T15:00:00",
+      "submitted_at": "2026-08-30T15:00:00",
+      "content": "甲项目预算调整草案（会后上传）\n文档生成日：2026-08-30。本材料为会后提交，未记载会议发生日。\n内容：建议将投放预算上调至200万元，该数值仅为草案，尚未生效。",
+      "slices": [
+        {
+          "id": "KB-JIA-008",
+          "title": "预算草案",
+          "type": "rule",
+          "content": "建议将投放预算上调至200万元，该数值仅为草案，尚未生效。",
+          "active": false,
+          "start": 55,
+          "end": 84
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-JIA-N01",
+      "name": "甲项目文件登记页",
+      "source_type": "registry",
+      "project_id": "proj_jia",
+      "space_id": "space_jia",
+      "generated_at": "2026-08-29T09:00:00",
+      "submitted_at": "",
+      "content": "甲项目文件登记页\n文号：甲预决-0001。文档生成日：2026-08-29。\n本页仅登记文号，未记载议题内容。",
+      "slices": [
+        {
+          "id": "KB-JIA-009",
+          "title": "文号",
+          "type": "uncategorized",
+          "content": "文号：甲预决-0001。",
+          "active": true,
+          "start": 9,
+          "end": 21
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-JIA-R01",
+      "name": "甲项目管理规定",
+      "source_type": "rule",
+      "project_id": "proj_jia",
+      "space_id": "space_jia",
+      "generated_at": "2026-07-01T00:00:00",
+      "submitted_at": "",
+      "content": "甲项目管理规定\n文档生成日：2026-07-01。7月版生效日：2026-07-01。9月版生效日：2026-09-01。\n7月版：甲项目押金为10万元。\n9月版：甲项目押金为8万元。\n适用说明：本规定适用于甲项目全部线下渠道。",
+      "slices": [
+        {
+          "id": "KB-JIA-010",
+          "title": "押金",
+          "type": "rule",
+          "content": "7月版：甲项目押金为10万元。",
+          "active": true,
+          "start": 62,
+          "end": 77
+        },
+        {
+          "id": "KB-JIA-011",
+          "title": "押金",
+          "type": "rule",
+          "content": "9月版：甲项目押金为8万元。",
+          "active": true,
+          "start": 78,
+          "end": 92
+        },
+        {
+          "id": "KB-JIA-012",
+          "title": "适用说明",
+          "type": "rule",
+          "content": "本规定适用于甲项目全部线下渠道。",
+          "active": true,
+          "start": 98,
+          "end": 114
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-YI-M01",
+      "name": "乙项目预算评审会议纪要",
+      "source_type": "meeting_minutes",
+      "project_id": "proj_yi",
+      "space_id": "space_yi",
+      "generated_at": "2026-08-21T10:00:00",
+      "submitted_at": "2026-08-25T18:00:00",
+      "content": "乙项目预算评审会议纪要\n会议发生日：2026-08-20。文档生成日：2026-08-21。材料提交截止日：2026-08-25。\n议题一：投放预算。乙项目2026年度投放预算为250万元。\n议题二：结算周期。结算周期为月结。",
+      "slices": [
+        {
+          "id": "KB-YI-001",
+          "title": "投放预算",
+          "type": "rule",
+          "content": "乙项目2026年度投放预算为250万元。",
+          "active": true,
+          "start": 75,
+          "end": 95
+        },
+        {
+          "id": "KB-YI-002",
+          "title": "结算周期",
+          "type": "rule",
+          "content": "结算周期为月结。",
+          "active": true,
+          "start": 105,
+          "end": 113
+        }
+      ]
+    }
+  ]
+}

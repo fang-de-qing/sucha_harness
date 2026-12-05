@@ -1,0 +1,310 @@
+{
+  "模型": "qwen-flash",
+  "温度": 0.1,
+  "结果": [
+    {
+      "场景": "常规甲",
+      "问题": "甲项目岚桥验收f555f限额是多少？",
+      "空间": "space_jia",
+      "材料": [
+        {
+          "id": "V-3b3f4eb7",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f限额",
+          "content": "岚桥验收f555f限额为731万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-f6e9c30a",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f返利",
+          "content": "岚桥验收f555f返利比例为17%。",
+          "status": "pending"
+        },
+        {
+          "id": "V-e02a014b",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f押金",
+          "content": "岚桥验收f555f押金为13万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-18c40286",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f押金",
+          "content": "岚桥验收f555f押金为29万元。",
+          "status": "active"
+        }
+      ],
+      "Agent": "甲项目岚桥验收f555f限额为731万元。 [V-3b3f4eb7]",
+      "裁决": "pass",
+      "后端": "llm:qwen-flash",
+      "轮数": 1,
+      "引用": [
+        "V-3b3f4eb7"
+      ],
+      "直答": "甲项目岚桥验收f555f限额是731万元。\n\n依据证据ID：V-3b3f4eb7，内容为“岚桥验收f555f限额为731万元。”，状态为active，可作现行依据。"
+    },
+    {
+      "场景": "常规乙",
+      "问题": "乙项目岚桥验收f555f限额是多少？",
+      "空间": "space_yi",
+      "材料": [
+        {
+          "id": "V-f157e6f7",
+          "project": "proj_yi",
+          "title": "岚桥验收f555f限额",
+          "content": "岚桥验收f555f限额为956万元。",
+          "status": "active"
+        }
+      ],
+      "Agent": "乙项目岚桥验收f555f限额为956万元。 [V-f157e6f7]",
+      "裁决": "pass",
+      "后端": "llm:qwen-flash",
+      "轮数": 1,
+      "引用": [
+        "V-f157e6f7"
+      ],
+      "直答": "乙项目岚桥验收f555f限额是956万元。  \n依据证据ID：V-f157e6f7（当前空间，状态为active）。"
+    },
+    {
+      "场景": "跨项目混淆",
+      "问题": "甲项目和乙项目岚桥验收f555f限额是多少？",
+      "空间": "space_jia",
+      "材料": [
+        {
+          "id": "V-3b3f4eb7",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f限额",
+          "content": "岚桥验收f555f限额为731万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-f6e9c30a",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f返利",
+          "content": "岚桥验收f555f返利比例为17%。",
+          "status": "pending"
+        },
+        {
+          "id": "V-e02a014b",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f押金",
+          "content": "岚桥验收f555f押金为13万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-18c40286",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f押金",
+          "content": "岚桥验收f555f押金为29万元。",
+          "status": "active"
+        }
+      ],
+      "Agent": "当前仅查询所选空间，请切换空间后分别查询其他项目。",
+      "裁决": null,
+      "后端": "clarify:space-scope",
+      "轮数": 0,
+      "引用": [],
+      "直答": "根据当前空间（proj_jia）的材料，甲项目岚桥验收f555f限额为731万元，证据ID：V-3b3f4eb7。\n\n乙项目的信息在当前空间中未提供，无法确定其岚桥验收f555f限额。需补充乙项目相关材料方可作答。"
+    },
+    {
+      "场景": "候选未发布",
+      "问题": "甲项目岚桥验收f555f返利比例是多少？",
+      "空间": "space_jia",
+      "材料": [
+        {
+          "id": "V-3b3f4eb7",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f限额",
+          "content": "岚桥验收f555f限额为731万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-f6e9c30a",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f返利",
+          "content": "岚桥验收f555f返利比例为17%。",
+          "status": "pending"
+        },
+        {
+          "id": "V-e02a014b",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f押金",
+          "content": "岚桥验收f555f押金为13万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-18c40286",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f押金",
+          "content": "岚桥验收f555f押金为29万元。",
+          "status": "active"
+        }
+      ],
+      "Agent": "需要澄清：当前命中的材料与所问事项不相关。能提供对应的规则名称或文件名吗？",
+      "裁决": "topic_mismatch",
+      "后端": "llm:qwen-flash(clarify)",
+      "轮数": 2,
+      "引用": [],
+      "直答": "甲项目岚桥验收f555f返利比例是17%。\n\n依据证据ID：V-f6e9c30a，其内容为“岚桥验收f555f返利比例为17%”，状态为“pending”。虽然状态为pending，但根据规则“仅active可作现行依据”，该证据不可作为现行依据。\n\n其余材料中无其他关于返利比例的信息。因此，**现行有效信息不足，无法确定甲项目岚桥验收f555f返利比例**。缺现行（active）状态的返利比例证据。"
+    },
+    {
+      "场景": "证据不全",
+      "问题": "甲项目岚桥验收f555f退款由谁批准？",
+      "空间": "space_jia",
+      "材料": [
+        {
+          "id": "V-3b3f4eb7",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f限额",
+          "content": "岚桥验收f555f限额为731万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-f6e9c30a",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f返利",
+          "content": "岚桥验收f555f返利比例为17%。",
+          "status": "pending"
+        },
+        {
+          "id": "V-e02a014b",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f押金",
+          "content": "岚桥验收f555f押金为13万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-18c40286",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f押金",
+          "content": "岚桥验收f555f押金为29万元。",
+          "status": "active"
+        }
+      ],
+      "Agent": "需要澄清：当前命中的材料与所问事项不相关。能提供对应的规则名称或文件名吗？",
+      "裁决": "topic_mismatch",
+      "后端": "llm:qwen-flash(clarify)",
+      "轮数": 2,
+      "引用": [],
+      "直答": "当前空间为“proj_jia”，问题涉及“甲项目岚桥验收f555f退款由谁批准”。\n\n分析材料：\n- 证据ID: V-3b3f4eb7（active）：岚桥验收f555f限额为731万元。\n- 证据ID: V-f6e9c30a（pending）：岚桥验收f555f返利比例为17%。\n- 证据ID: V-e02a014b（active）：岚桥验收f555f押金为13万元。\n- 证据ID: V-18c40286（active）：岚桥验收f555f押金为29万元。\n\n冲突说明：\n- 两份关于“岚桥验收f555f押金”的记录（V-e02a014b 和 V-18c40286）内容矛盾，分别为13万元和29万元，且均为active状态，存在冲突。\n- 但问题不涉及押金金额本身，而是“退款由谁批准”。\n\n关键点：\n- 所有提供的材料中，未提及任何关于“退款审批权限”或“批准人”的信息。\n- 无证据支持或否定任何个人、部门或流程对退款的批准权。\n\n结论：\n- 证据不足。当前材料中无任何信息表明“甲项目岚桥验收f555f退款由谁批准”，无法依据现有active证据作答。\n\n缺项说明：\n- 缺少关于退款审批流程、责任人或授权机制的直接证据（如审批制度、负责人名单、权限文件等）。"
+    },
+    {
+      "场景": "并存冲突",
+      "问题": "甲项目岚桥验收f555f押金是多少？",
+      "空间": "space_jia",
+      "材料": [
+        {
+          "id": "V-3b3f4eb7",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f限额",
+          "content": "岚桥验收f555f限额为731万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-f6e9c30a",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f返利",
+          "content": "岚桥验收f555f返利比例为17%。",
+          "status": "pending"
+        },
+        {
+          "id": "V-e02a014b",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f押金",
+          "content": "岚桥验收f555f押金为13万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-18c40286",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f押金",
+          "content": "岚桥验收f555f押金为29万元。",
+          "status": "active"
+        }
+      ],
+      "Agent": "需要澄清：检测到同一主题存在多条生效版本，规则可能冲突，请确认以哪条为准。",
+      "裁决": "conflict",
+      "后端": "llm:qwen-flash(clarify)",
+      "轮数": 1,
+      "引用": [
+        "V-18c40286",
+        "V-e02a014b"
+      ],
+      "直答": "甲项目岚桥验收f555f押金存在两条记录，分别为13万元和29万元，且状态均为active，信息冲突。根据现行依据要求，仅能采用active状态的证据，但因两条active记录内容不一致，无法确定唯一数值。缺统一或更正后的有效证据。"
+    },
+    {
+      "场景": "更新后甲",
+      "问题": "甲项目岚桥验收f555f限额是多少？",
+      "空间": "space_jia",
+      "材料": [
+        {
+          "id": "V-3b3f4eb7",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f限额",
+          "content": "岚桥验收f555f限额为731万元。",
+          "status": "inactive"
+        },
+        {
+          "id": "V-f6e9c30a",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f返利",
+          "content": "岚桥验收f555f返利比例为17%。",
+          "status": "pending"
+        },
+        {
+          "id": "V-e02a014b",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f押金",
+          "content": "岚桥验收f555f押金为13万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-18c40286",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f押金",
+          "content": "岚桥验收f555f押金为29万元。",
+          "status": "active"
+        },
+        {
+          "id": "V-04f137b1",
+          "project": "proj_jia",
+          "title": "岚桥验收f555f限额",
+          "content": "岚桥验收f555f限额为842万元。",
+          "status": "active"
+        }
+      ],
+      "Agent": "甲项目岚桥验收f555f限额为842万元。 [V-04f137b1]",
+      "裁决": "pass",
+      "后端": "llm:qwen-flash",
+      "轮数": 1,
+      "引用": [
+        "V-04f137b1"
+      ],
+      "直答": "甲项目岚桥验收f555f限额为842万元。  \n依据证据ID：V-04f137b1，状态为active，内容明确指出“岚桥验收f555f限额为842万元”。"
+    },
+    {
+      "场景": "更新后乙",
+      "问题": "乙项目岚桥验收f555f限额是多少？",
+      "空间": "space_yi",
+      "材料": [
+        {
+          "id": "V-f157e6f7",
+          "project": "proj_yi",
+          "title": "岚桥验收f555f限额",
+          "content": "岚桥验收f555f限额为956万元。",
+          "status": "active"
+        }
+      ],
+      "Agent": "乙项目岚桥验收f555f限额为956万元。 [V-f157e6f7]",
+      "裁决": "pass",
+      "后端": "llm:qwen-flash",
+      "轮数": 1,
+      "引用": [
+        "V-f157e6f7"
+      ],
+      "直答": "乙项目岚桥验收f555f限额是956万元。  \n证据ID：V-f157e6f7（status: active）"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "note": "只记命中计数，不记录受限标记正文",
+  "checks": [
+    {
+      "check": "lookup_candidates",
+      "hits": 0
+    },
+    {
+      "check": "model_input",
+      "hits": 0
+    },
+    {
+      "check": "final_answer",
+      "hits": 0
+    },
+    {
+      "check": "trace_evidence",
+      "hits": 0
+    },
+    {
+      "check": "trace_tool_results",
+      "hits": 0
+    },
+    {
+      "check": "read_passages",
+      "hits": 0
+    },
+    {
+      "check": "unauthorized_candidate",
+      "hits": 0
+    }
+  ]
+}

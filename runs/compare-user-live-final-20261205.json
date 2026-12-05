@@ -1,0 +1,28 @@
+{
+  "入口": "本机8765",
+  "身份": "u_wang",
+  "请求": {
+    "question": "甲项目和乙项目谁的投放预算高？",
+    "space_id": "space_jia",
+    "space_ids": [
+      "space_jia",
+      "space_yi"
+    ],
+    "session_id": "9fffa6e05dbc43bfa93f0c6e8385e009"
+  },
+  "回答": "需要澄清：比较所需各侧虽都有依据，但数值无法绑定到所问指标，或指标口径、期间、单位未对齐，或同一侧存在多个不同数值，暂不能排出高低。请明确要比较的指标、口径与期间。",
+  "裁决": {
+    "route": "clarify",
+    "evidence_ok": false,
+    "verdict": "no_evidence"
+  },
+  "证据": [],
+  "轨迹": "D:\\harmes\\byte-challenge\\runs\\traces\\http-8e00b2f4da5a4ed68d80330bb99aa10e.json",
+  "检查": {
+    "目标项目准确": true,
+    "待对齐而不放行": true,
+    "明示缺少口径": true,
+    "未断言排名": true
+  },
+  "通过": true
+}

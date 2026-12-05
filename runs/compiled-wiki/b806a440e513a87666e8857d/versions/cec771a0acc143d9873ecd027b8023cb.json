@@ -1,0 +1,184 @@
+{
+  "format": "wiki-delta-1",
+  "parent": "689ca8a79e194cf8aee1bef9bd1b5a99",
+  "depth": 1,
+  "ops": [
+    [
+      "remove",
+      [
+        "origin"
+      ]
+    ],
+    [
+      "set",
+      [
+        "activation"
+      ],
+      {
+        "id": "V-57db54b5",
+        "project": "proj_yi",
+        "topic": "演示投放预算决议8b0e8c",
+        "knowledge_type": "rule",
+        "active": true,
+        "replace_id": "",
+        "prior": "7b04d577a459437763768b70742847f09c1c42f50b77b15d3ae1204a1e6db107",
+        "replaced_revision": null,
+        "stamp": "2026-12-03 00:05:22.433591",
+        "prior_stamp": "2026-12-03 00:05:21.637193",
+        "replaced_stamp": null
+      }
+    ],
+    [
+      "set",
+      [
+        "added"
+      ],
+      [
+        "V-57db54b5"
+      ]
+    ],
+    [
+      "set",
+      [
+        "changed"
+      ],
+      []
+    ],
+    [
+      "set",
+      [
+        "compile_cost"
+      ],
+      {
+        "model_calls": 1,
+        "model_input_rows": 1,
+        "cache_hits": 0
+      }
+    ],
+    [
+      "set",
+      [
+        "coverage",
+        "V-57db54b5"
+      ],
+      [
+        "topic-563d1f0bc4771c410fb74c85"
+      ]
+    ],
+    [
+      "set",
+      [
+        "draft_id"
+      ],
+      "cec771a0acc143d9873ecd027b8023cb"
+    ],
+    [
+      "set",
+      [
+        "fingerprint"
+      ],
+      "43a290675fdbd4ac5241f13e1e94714f97efdfa2199801afe911f6345ad6657d"
+    ],
+    [
+      "splice",
+      [
+        "page_order"
+      ],
+      26,
+      0,
+      [
+        "topic-563d1f0bc4771c410fb74c85"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pages",
+        "topic-563d1f0bc4771c410fb74c85"
+      ],
+      {
+        "id": "topic-563d1f0bc4771c410fb74c85",
+        "title": "演示投放预算决议8b0e8c",
+        "aliases": [
+          "演示投放预算决议8b0e8c"
+        ],
+        "claims": [
+          {
+            "text": "经项目组季度评审，proj_yi本年度渠道投放预算核定为 731 万元，覆盖全年搜索与信息流投放，由市场部统一结算。",
+            "evidence_ids": [
+              "V-57db54b5"
+            ],
+            "revisions": {
+              "V-57db54b5": "c61028e50df370ed998a08332ad3f42e29e1c41b10c06440fe8982ad0e051368"
+            }
+          }
+        ],
+        "links": []
+      }
+    ],
+    [
+      "set",
+      [
+        "parent"
+      ],
+      "689ca8a79e194cf8aee1bef9bd1b5a99"
+    ],
+    [
+      "splice",
+      [
+        "recompiled"
+      ],
+      0,
+      44,
+      [
+        "V-57db54b5"
+      ]
+    ],
+    [
+      "set",
+      [
+        "records",
+        "V-57db54b5"
+      ],
+      {
+        "id": "V-57db54b5",
+        "project": "proj_yi",
+        "scope": "project_specific",
+        "topic": "演示投放预算决议8b0e8c",
+        "content": "## 预算决议\n经项目组季度评审，proj_yi本年度渠道投放预算核定为 731 万元，覆盖全年搜索与信息流投放，由市场部统一结算。",
+        "knowledge_type": "rule",
+        "source_id": "p0a-8b0e8c",
+        "source_revision_id": "p0a-8b0e8c",
+        "source": "预算批复8b0e8c",
+        "source_type": "project_plan",
+        "document_generated_at": "2026-01-10 09:30:00",
+        "updated_at": "2026-12-03 00:05:22.433591",
+        "active": true,
+        "status": "active",
+        "start": 66,
+        "end": 132,
+        "section_path": "[\"演示投放预算决议8b0e8c\", \"预算决议\"]",
+        "space_id": "space_yi",
+        "version": "",
+        "supersedes": "",
+        "effective_date": "",
+        "effective_to": "",
+        "created_at": "2026-12-03 00:05:22.433591",
+        "confirmed_by": "",
+        "confirmed_at": "",
+        "tags": [],
+        "applicability_type": "single_project",
+        "applicable_project_id": "proj_yi"
+      }
+    ],
+    [
+      "set",
+      [
+        "revisions",
+        "V-57db54b5"
+      ],
+      "c61028e50df370ed998a08332ad3f42e29e1c41b10c06440fe8982ad0e051368"
+    ]
+  ],
+  "checksum": "1ddfcff3de393fad14b357b65e68c1dbfbfd2b8b9148cda931d85541718f4539"
+}

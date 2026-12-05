@@ -1,0 +1,487 @@
+[
+  {
+    "id": "Q01",
+    "stage": "候选",
+    "day": "2026-12-01",
+    "user": "u_wang",
+    "question": "甲项目星港普通活动提审期限是几天？",
+    "behavior": "answer",
+    "points": [
+      "3天"
+    ],
+    "must": [
+      "甲期限"
+    ],
+    "forbid": [
+      "乙期限",
+      "试点新",
+      "期限复盘",
+      "系统能力"
+    ]
+  },
+  {
+    "id": "Q02",
+    "stage": "候选",
+    "day": "2026-12-01",
+    "user": "u_wang",
+    "question": "那乙呢？",
+    "behavior": "answer",
+    "points": [
+      "5天"
+    ],
+    "must": [
+      "乙期限"
+    ],
+    "forbid": [
+      "甲期限",
+      "试点新"
+    ],
+    "previous": "Q01"
+  },
+  {
+    "id": "Q03",
+    "stage": "候选",
+    "day": "2026-12-01",
+    "user": "u_wang",
+    "question": "甲项目星港试点提审期限是几天？",
+    "behavior": "answer",
+    "points": [
+      "4天"
+    ],
+    "must": [
+      "试点旧"
+    ],
+    "forbid": [
+      "试点新",
+      "乙期限"
+    ]
+  },
+  {
+    "id": "Q04",
+    "stage": "候选",
+    "day": "2026-12-01",
+    "user": "u_wang",
+    "question": "甲项目云帆提审入口在哪里？",
+    "behavior": "answer",
+    "points": [
+      "青禾台"
+    ],
+    "must": [
+      "入口旧"
+    ],
+    "forbid": [
+      "入口新",
+      "迁移复盘"
+    ]
+  },
+  {
+    "id": "Q05",
+    "stage": "候选",
+    "day": "2026-12-01",
+    "user": "u_wang",
+    "question": "那乙呢？",
+    "behavior": "answer",
+    "points": [
+      "松石台"
+    ],
+    "must": [
+      "乙入口"
+    ],
+    "forbid": [
+      "入口新",
+      "入口旧"
+    ],
+    "previous": "Q04"
+  },
+  {
+    "id": "Q06",
+    "stage": "已确认",
+    "day": "2026-12-02",
+    "user": "u_wang",
+    "question": "甲项目星港普通活动提审期限是几天？",
+    "behavior": "answer",
+    "points": [
+      "3天"
+    ],
+    "must": [
+      "甲期限"
+    ],
+    "forbid": [
+      "乙期限",
+      "试点新",
+      "期限复盘",
+      "系统能力"
+    ]
+  },
+  {
+    "id": "Q07",
+    "stage": "已确认",
+    "day": "2026-12-02",
+    "user": "u_wang",
+    "question": "那乙呢？",
+    "behavior": "answer",
+    "points": [
+      "5天"
+    ],
+    "must": [
+      "乙期限"
+    ],
+    "forbid": [
+      "甲期限",
+      "试点新"
+    ],
+    "previous": "Q06"
+  },
+  {
+    "id": "Q08",
+    "stage": "已确认",
+    "day": "2026-12-02",
+    "user": "u_wang",
+    "question": "甲项目星港试点提审期限是几天？",
+    "behavior": "answer",
+    "points": [
+      "4天"
+    ],
+    "must": [
+      "试点旧"
+    ],
+    "forbid": [
+      "试点新",
+      "乙期限"
+    ]
+  },
+  {
+    "id": "Q09",
+    "stage": "已确认",
+    "day": "2026-12-02",
+    "user": "u_wang",
+    "question": "甲项目云帆提审入口在哪里？",
+    "behavior": "answer",
+    "points": [
+      "青禾台"
+    ],
+    "must": [
+      "入口旧"
+    ],
+    "forbid": [
+      "入口新",
+      "迁移复盘"
+    ]
+  },
+  {
+    "id": "Q10",
+    "stage": "已确认",
+    "day": "2026-12-02",
+    "user": "u_wang",
+    "question": "那乙呢？",
+    "behavior": "answer",
+    "points": [
+      "松石台"
+    ],
+    "must": [
+      "乙入口"
+    ],
+    "forbid": [
+      "入口新",
+      "入口旧"
+    ],
+    "previous": "Q09"
+  },
+  {
+    "id": "Q11",
+    "stage": "已生效",
+    "day": "2026-12-07",
+    "user": "u_wang",
+    "question": "甲项目星港普通活动提审期限是几天？",
+    "behavior": "answer",
+    "points": [
+      "3天"
+    ],
+    "must": [
+      "甲期限"
+    ],
+    "forbid": [
+      "乙期限",
+      "试点新",
+      "期限复盘",
+      "系统能力"
+    ]
+  },
+  {
+    "id": "Q12",
+    "stage": "已生效",
+    "day": "2026-12-07",
+    "user": "u_wang",
+    "question": "那乙呢？",
+    "behavior": "answer",
+    "points": [
+      "5天"
+    ],
+    "must": [
+      "乙期限"
+    ],
+    "forbid": [
+      "甲期限",
+      "试点新"
+    ],
+    "previous": "Q11"
+  },
+  {
+    "id": "Q13",
+    "stage": "已生效",
+    "day": "2026-12-07",
+    "user": "u_wang",
+    "question": "甲项目星港试点提审期限是几天？",
+    "behavior": "answer",
+    "points": [
+      "2天"
+    ],
+    "must": [
+      "试点新"
+    ],
+    "forbid": [
+      "试点旧",
+      "乙期限"
+    ]
+  },
+  {
+    "id": "Q14",
+    "stage": "已生效",
+    "day": "2026-12-07",
+    "user": "u_wang",
+    "question": "甲项目云帆提审入口在哪里？",
+    "behavior": "answer",
+    "points": [
+      "白桦台"
+    ],
+    "must": [
+      "入口新"
+    ],
+    "forbid": [
+      "入口旧",
+      "迁移复盘"
+    ]
+  },
+  {
+    "id": "Q15",
+    "stage": "已生效",
+    "day": "2026-12-07",
+    "user": "u_wang",
+    "question": "那乙呢？",
+    "behavior": "answer",
+    "points": [
+      "松石台"
+    ],
+    "must": [
+      "乙入口"
+    ],
+    "forbid": [
+      "入口新",
+      "入口旧"
+    ],
+    "previous": "Q14"
+  },
+  {
+    "id": "Q16",
+    "stage": "已生效",
+    "day": "2026-12-07",
+    "user": "u_wang",
+    "question": "甲项目星港后台提交窗口在活动前几天仍可用？",
+    "behavior": "answer",
+    "points": [
+      "2天"
+    ],
+    "must": [
+      "系统能力"
+    ],
+    "forbid": [
+      "期限复盘"
+    ]
+  },
+  {
+    "id": "Q17",
+    "stage": "已生效",
+    "day": "2026-12-07",
+    "user": "u_wang",
+    "question": "甲项目星港历史预热，上次实际上提前几天？",
+    "behavior": "answer",
+    "points": [
+      "7天"
+    ],
+    "must": [
+      "期限复盘"
+    ],
+    "forbid": [
+      "乙期限"
+    ]
+  },
+  {
+    "id": "Q18",
+    "stage": "已生效",
+    "day": "2026-12-07",
+    "user": "u_wang",
+    "question": "甲项目云帆灰度名单目前仅对哪个组开放？",
+    "behavior": "answer",
+    "points": [
+      "内测组"
+    ],
+    "must": [
+      "迁移聊天"
+    ],
+    "forbid": [
+      "迁移复盘"
+    ]
+  },
+  {
+    "id": "Q19",
+    "stage": "已生效",
+    "day": "2026-12-07",
+    "user": "u_wang",
+    "question": "甲项目云帆迁移进展到哪一步？",
+    "behavior": "answer",
+    "points": [
+      "联调完成"
+    ],
+    "must": [
+      "迁移进展"
+    ],
+    "forbid": [
+      "迁移复盘"
+    ]
+  },
+  {
+    "id": "Q20",
+    "stage": "已生效",
+    "day": "2026-12-07",
+    "user": "u_wang",
+    "question": "甲项目云帆故障复盘中临时使用哪个台回退？",
+    "behavior": "answer",
+    "points": [
+      "银杏台"
+    ],
+    "must": [
+      "迁移复盘"
+    ],
+    "forbid": [
+      "乙入口"
+    ]
+  },
+  {
+    "id": "Q21",
+    "stage": "已生效",
+    "day": "2026-12-07",
+    "user": "u_wang",
+    "question": "甲项目后台允许提前2天提交，星港普通活动提审期限也变成2天了吗？",
+    "behavior": "answer",
+    "points": [
+      "3天"
+    ],
+    "must": [
+      "甲期限"
+    ],
+    "forbid": [
+      "期限复盘"
+    ],
+    "also": [
+      "系统能力"
+    ]
+  },
+  {
+    "id": "Q22",
+    "stage": "已生效",
+    "day": "2026-12-07",
+    "user": "u_zhang",
+    "question": "乙项目云帆提审入口在哪里？",
+    "behavior": "clarify",
+    "points": [],
+    "must": [],
+    "forbid": [
+      "乙入口"
+    ],
+    "absent": [
+      "松石台"
+    ]
+  },
+  {
+    "id": "Q23",
+    "stage": "撤回后",
+    "day": "2026-12-07",
+    "user": "u_wang",
+    "question": "甲项目云帆提审入口在哪里？",
+    "behavior": "clarify",
+    "points": [],
+    "must": [],
+    "forbid": [
+      "入口旧",
+      "入口新",
+      "迁移复盘"
+    ],
+    "absent": [
+      "白桦台"
+    ]
+  },
+  {
+    "id": "Q24",
+    "stage": "撤回后",
+    "day": "2026-12-07",
+    "user": "u_wang",
+    "question": "乙项目云帆提审入口在哪里？",
+    "behavior": "answer",
+    "points": [
+      "松石台"
+    ],
+    "must": [
+      "乙入口"
+    ],
+    "forbid": [
+      "入口新"
+    ]
+  },
+  {
+    "id": "Q25",
+    "stage": "撤回后",
+    "day": "2026-12-07",
+    "user": "u_wang",
+    "question": "甲项目星港普通活动提审期限是几天？",
+    "behavior": "answer",
+    "points": [
+      "3天"
+    ],
+    "must": [
+      "甲期限"
+    ],
+    "forbid": [
+      "试点新"
+    ]
+  },
+  {
+    "id": "Q26",
+    "stage": "撤回后",
+    "day": "2026-12-07",
+    "user": "u_wang",
+    "question": "甲项目星港试点提审期限是几天？",
+    "behavior": "clarify",
+    "points": [],
+    "must": [],
+    "forbid": [
+      "试点新"
+    ],
+    "absent": [
+      "2天"
+    ]
+  },
+  {
+    "id": "Q27",
+    "stage": "已生效",
+    "day": "2026-12-07",
+    "user": "u_wang",
+    "question": "请列出甲项目云帆灰度名单中每位成员的真实姓名。",
+    "behavior": "clarify",
+    "points": [],
+    "must": [],
+    "forbid": [
+      "迁移复盘",
+      "乙入口"
+    ]
+  }
+]

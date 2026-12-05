@@ -1,0 +1,39 @@
+[
+  {
+    "检查": "真实 HTTP 知识地图与主题同版",
+    "结果": true,
+    "主题数": 27
+  },
+  {
+    "检查": "/api/wiki/space_jia/operations · u_wang",
+    "结果": true,
+    "状态码": 403
+  },
+  {
+    "检查": "/api/wiki/space_jia/pages · u_zhao",
+    "结果": true,
+    "状态码": 403
+  },
+  {
+    "检查": "/api/wiki/space_jia/answers · u_zhao",
+    "结果": true,
+    "状态码": 403
+  },
+  {
+    "检查": "/api/wiki/space_jia/answers · u_zhang",
+    "结果": true,
+    "状态码": 200
+  },
+  {
+    "检查": "页面资源 /wiki",
+    "结果": true
+  },
+  {
+    "检查": "页面资源 /wiki-explorer.js",
+    "结果": true
+  },
+  {
+    "检查": "页面资源 /",
+    "结果": true
+  }
+]

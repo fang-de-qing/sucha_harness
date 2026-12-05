@@ -1,0 +1,4774 @@
+{
+  "note": "正式取证包：含五层 Trace 与指纹，但不等于放量许可。24h×2 窗口、双人核准、负责人冻结门槛须另行完成。",
+  "trace_policy": "按请求绑定指纹/组别/路由；只记 ID 与枚举，不记正文或用户原话。",
+  "model": "real",
+  "model_id": "qwen-flash",
+  "provider": "dashscope-compatible",
+  "runtime_fingerprint": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+  "release_fingerprint": "1710e3ac6a961cd981e9268efd2de7c60e9f737cacf1f39365251d1af8f72e0a",
+  "first_read_pages": 1,
+  "repeats": 3,
+  "groups": {
+    "A": "baseline",
+    "B": "coverage_only",
+    "C": "coverage_plus"
+  },
+  "runs": [
+    {
+      "task_id": "LF-01",
+      "kind": "前后段指代",
+      "group": "A",
+      "repeat": 0,
+      "coverage": 0.0,
+      "citation_support": 0.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 0,
+      "evidence_ids": [
+        "KB-LF1-001"
+      ],
+      "reply": "甲项目8月29日会议纪要里负责该项的议题是孙八负责该项。 [KB-LF1-001]",
+      "completion_mode": "baseline",
+      "trace_id": "f28cb34a75f94837950542f22ab93127",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:21.628+08:00",
+        "finished_at": "2026-12-05T01:13:22.715+08:00",
+        "duration_ms": 1086.04,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 388,
+          "completion_tokens": 45
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "baseline",
+        "answer_item_count": 0,
+        "answer_item_statuses": [],
+        "supplement_trigger": "",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF1-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-01",
+      "kind": "前后段指代",
+      "group": "A",
+      "repeat": 1,
+      "coverage": 0.0,
+      "citation_support": 0.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 0,
+      "evidence_ids": [
+        "KB-LF1-001"
+      ],
+      "reply": "甲项目8月29日会议纪要里负责该项的议题是由孙八负责该项。 [KB-LF1-001]",
+      "completion_mode": "baseline",
+      "trace_id": "3d44f76dc4e2484187145ab1c1c403b7",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:22.718+08:00",
+        "finished_at": "2026-12-05T01:13:23.658+08:00",
+        "duration_ms": 939.71,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 388,
+          "completion_tokens": 45
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "baseline",
+        "answer_item_count": 0,
+        "answer_item_statuses": [],
+        "supplement_trigger": "",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF1-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-01",
+      "kind": "前后段指代",
+      "group": "A",
+      "repeat": 2,
+      "coverage": 0.0,
+      "citation_support": 0.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 0,
+      "evidence_ids": [
+        "KB-LF1-001"
+      ],
+      "reply": "甲项目8月29日会议纪要里负责该项的议题是孙八负责的事项。 [KB-LF1-001]",
+      "completion_mode": "baseline",
+      "trace_id": "a0bbda9030bf463b9aedeb895cc6a96c",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:23.662+08:00",
+        "finished_at": "2026-12-05T01:13:25.398+08:00",
+        "duration_ms": 1736.35,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 388,
+          "completion_tokens": 46
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "baseline",
+        "answer_item_count": 0,
+        "answer_item_statuses": [],
+        "supplement_trigger": "",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF1-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-01",
+      "kind": "前后段指代",
+      "group": "B",
+      "repeat": 0,
+      "coverage": 0.0,
+      "citation_support": 0.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "real_gap_with_cursor",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF1-001"
+      ],
+      "reply": "甲项目8月29日会议纪要里负责该项的议题是孙八负责的事项。 [KB-LF1-001]",
+      "completion_mode": "coverage_only",
+      "trace_id": "3de41ef51b374cca8c899037a05f9596",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:25.402+08:00",
+        "finished_at": "2026-12-05T01:13:26.266+08:00",
+        "duration_ms": 864.13,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 388,
+          "completion_tokens": 46
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_only",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "not_retrieved"
+        ],
+        "supplement_trigger": "real_gap_with_cursor",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "real_gap_with_cursor",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF1-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-01",
+      "kind": "前后段指代",
+      "group": "B",
+      "repeat": 1,
+      "coverage": 0.0,
+      "citation_support": 0.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "real_gap_with_cursor",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF1-001"
+      ],
+      "reply": "甲项目8月29日会议纪要里负责该项的议题是孙八负责的事项。 [KB-LF1-001]",
+      "completion_mode": "coverage_only",
+      "trace_id": "26470cd26efd4f6a8432804fbe3bcf98",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:26.269+08:00",
+        "finished_at": "2026-12-05T01:13:27.193+08:00",
+        "duration_ms": 923.85,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 388,
+          "completion_tokens": 46
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_only",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "not_retrieved"
+        ],
+        "supplement_trigger": "real_gap_with_cursor",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "real_gap_with_cursor",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF1-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-01",
+      "kind": "前后段指代",
+      "group": "B",
+      "repeat": 2,
+      "coverage": 0.0,
+      "citation_support": 0.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "real_gap_with_cursor",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF1-001"
+      ],
+      "reply": "甲项目8月29日会议纪要里负责该项的议题是孙八负责的事项。 [KB-LF1-001]",
+      "completion_mode": "coverage_only",
+      "trace_id": "6188916a2aff4813987196cbbcc1c45b",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:27.197+08:00",
+        "finished_at": "2026-12-05T01:13:27.984+08:00",
+        "duration_ms": 787.1,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 388,
+          "completion_tokens": 46
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_only",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "not_retrieved"
+        ],
+        "supplement_trigger": "real_gap_with_cursor",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "real_gap_with_cursor",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF1-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-01",
+      "kind": "前后段指代",
+      "group": "C",
+      "repeat": 0,
+      "coverage": 0.5,
+      "citation_support": 1.0,
+      "delegated": true,
+      "steps": 1,
+      "stop_reason": "gaps_resolved",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF1-001",
+        "KB-LF1-002"
+      ],
+      "reply": "甲项目8月29日会议纪要中负责该项的议题是设备排期，由陈安跟进。 [KB-LF1-002]",
+      "completion_mode": "coverage_plus",
+      "trace_id": "d39fd714b5304b038d01322fefe80a1a",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "supplement.delegate",
+        "supplement.decide",
+        "supplement.read_next",
+        "tool.invoke",
+        "tool",
+        "supplement.decide",
+        "supplement.finish",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:27.987+08:00",
+        "finished_at": "2026-12-05T01:13:29.057+08:00",
+        "duration_ms": 1069.31,
+        "llm_calls": 1,
+        "tool_calls": 3,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 466,
+          "completion_tokens": 49
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "real_gap_with_cursor",
+        "supplement_delegated": true,
+        "supplement_steps": 1,
+        "supplement_stop_reason": "gaps_resolved",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF1-001"
+        ],
+        "supplement_locators": [
+          "KB-LF1-002"
+        ],
+        "draft_locators": [],
+        "completion_locator_count": 2
+      }
+    },
+    {
+      "task_id": "LF-01",
+      "kind": "前后段指代",
+      "group": "C",
+      "repeat": 1,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": true,
+      "steps": 1,
+      "stop_reason": "gaps_resolved",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF1-001",
+        "KB-LF1-002"
+      ],
+      "reply": "甲项目8月29日会议纪要中负责该项的议题是设备排期，决定分两批验收，由陈安跟进。 [KB-LF1-002]",
+      "completion_mode": "coverage_plus",
+      "trace_id": "1a13792846d8447895ff2ae74ed0a2d2",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "supplement.delegate",
+        "supplement.decide",
+        "supplement.read_next",
+        "tool.invoke",
+        "tool",
+        "supplement.decide",
+        "supplement.finish",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:29.061+08:00",
+        "finished_at": "2026-12-05T01:13:30.095+08:00",
+        "duration_ms": 1033.56,
+        "llm_calls": 1,
+        "tool_calls": 3,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 466,
+          "completion_tokens": 55
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "real_gap_with_cursor",
+        "supplement_delegated": true,
+        "supplement_steps": 1,
+        "supplement_stop_reason": "gaps_resolved",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF1-001"
+        ],
+        "supplement_locators": [
+          "KB-LF1-002"
+        ],
+        "draft_locators": [],
+        "completion_locator_count": 2
+      }
+    },
+    {
+      "task_id": "LF-01",
+      "kind": "前后段指代",
+      "group": "C",
+      "repeat": 2,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": true,
+      "steps": 1,
+      "stop_reason": "gaps_resolved",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF1-001",
+        "KB-LF1-002"
+      ],
+      "reply": "甲项目8月29日会议纪要中负责该项的议题是设备排期，决定分两批验收，由陈安跟进。 [KB-LF1-002]",
+      "completion_mode": "coverage_plus",
+      "trace_id": "e33675424ba1478a814082885228a8d3",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "supplement.delegate",
+        "supplement.decide",
+        "supplement.read_next",
+        "tool.invoke",
+        "tool",
+        "supplement.decide",
+        "supplement.finish",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:30.100+08:00",
+        "finished_at": "2026-12-05T01:13:31.086+08:00",
+        "duration_ms": 986.88,
+        "llm_calls": 1,
+        "tool_calls": 3,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 466,
+          "completion_tokens": 55
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "real_gap_with_cursor",
+        "supplement_delegated": true,
+        "supplement_steps": 1,
+        "supplement_stop_reason": "gaps_resolved",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF1-001"
+        ],
+        "supplement_locators": [
+          "KB-LF1-002"
+        ],
+        "draft_locators": [],
+        "completion_locator_count": 2
+      }
+    },
+    {
+      "task_id": "LF-02",
+      "kind": "跨附件合并",
+      "group": "A",
+      "repeat": 0,
+      "coverage": 0.0,
+      "citation_support": 0.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 0,
+      "evidence_ids": [
+        "KB-LF2-001"
+      ],
+      "reply": "甲项目8月29日会议纪要两份附件里，由孙八负责该项，甲方占七成结算比例。 [KB-LF2-001]",
+      "completion_mode": "baseline",
+      "trace_id": "060bb20b273146109e4bc0fa992addd2",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:31.090+08:00",
+        "finished_at": "2026-12-05T01:13:32.061+08:00",
+        "duration_ms": 970.95,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 392,
+          "completion_tokens": 52
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "baseline",
+        "answer_item_count": 0,
+        "answer_item_statuses": [],
+        "supplement_trigger": "",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF2-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-02",
+      "kind": "跨附件合并",
+      "group": "A",
+      "repeat": 1,
+      "coverage": 0.0,
+      "citation_support": 0.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 0,
+      "evidence_ids": [
+        "KB-LF2-001"
+      ],
+      "reply": "甲项目8月29日会议纪要附件中，由孙八负责该项，甲方占七成结算比例。 [KB-LF2-001]",
+      "completion_mode": "baseline",
+      "trace_id": "6d7907c918184302a8df5cc1805f95be",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:32.065+08:00",
+        "finished_at": "2026-12-05T01:13:32.987+08:00",
+        "duration_ms": 922.31,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 392,
+          "completion_tokens": 50
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "baseline",
+        "answer_item_count": 0,
+        "answer_item_statuses": [],
+        "supplement_trigger": "",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF2-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-02",
+      "kind": "跨附件合并",
+      "group": "A",
+      "repeat": 2,
+      "coverage": 0.0,
+      "citation_support": 0.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 0,
+      "evidence_ids": [
+        "KB-LF2-001"
+      ],
+      "reply": "甲项目8月29日会议纪要附件中，由孙八负责该项，甲方占七成结算比例。 [KB-LF2-001]",
+      "completion_mode": "baseline",
+      "trace_id": "ee7ce539bc1449d186160469104cf4b9",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:32.991+08:00",
+        "finished_at": "2026-12-05T01:13:33.965+08:00",
+        "duration_ms": 973.48,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 392,
+          "completion_tokens": 50
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "baseline",
+        "answer_item_count": 0,
+        "answer_item_statuses": [],
+        "supplement_trigger": "",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF2-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-02",
+      "kind": "跨附件合并",
+      "group": "B",
+      "repeat": 0,
+      "coverage": 0.0,
+      "citation_support": 0.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "real_gap_with_cursor",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF2-001"
+      ],
+      "reply": "甲项目8月29日会议纪要两份附件里，由孙八负责该项，甲方占七成结算比例。 [KB-LF2-001]",
+      "completion_mode": "coverage_only",
+      "trace_id": "7248df99078c4e92a92854fa572cc203",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:33.968+08:00",
+        "finished_at": "2026-12-05T01:13:34.952+08:00",
+        "duration_ms": 983.92,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 392,
+          "completion_tokens": 52
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_only",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "not_retrieved"
+        ],
+        "supplement_trigger": "real_gap_with_cursor",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "real_gap_with_cursor",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF2-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-02",
+      "kind": "跨附件合并",
+      "group": "B",
+      "repeat": 1,
+      "coverage": 0.0,
+      "citation_support": 0.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "real_gap_with_cursor",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF2-001"
+      ],
+      "reply": "甲项目8月29日会议纪要两份附件里负责该项的结算比例是甲方占七成。 [KB-LF2-001]",
+      "completion_mode": "coverage_only",
+      "trace_id": "8234272d6a044dabab3c80ca335964a0",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:34.956+08:00",
+        "finished_at": "2026-12-05T01:13:35.795+08:00",
+        "duration_ms": 838.44,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 392,
+          "completion_tokens": 49
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_only",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "not_retrieved"
+        ],
+        "supplement_trigger": "real_gap_with_cursor",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "real_gap_with_cursor",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF2-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-02",
+      "kind": "跨附件合并",
+      "group": "B",
+      "repeat": 2,
+      "coverage": 0.0,
+      "citation_support": 0.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "real_gap_with_cursor",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF2-001"
+      ],
+      "reply": "甲项目8月29日会议纪要附件一中，由孙八负责该项，甲方占七成结算比例。 [KB-LF2-001]",
+      "completion_mode": "coverage_only",
+      "trace_id": "dd13a30d3b7f4827a1d94f905f98ce2c",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:35.799+08:00",
+        "finished_at": "2026-12-05T01:13:36.713+08:00",
+        "duration_ms": 914.7,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 392,
+          "completion_tokens": 51
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_only",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "not_retrieved"
+        ],
+        "supplement_trigger": "real_gap_with_cursor",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "real_gap_with_cursor",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF2-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-02",
+      "kind": "跨附件合并",
+      "group": "C",
+      "repeat": 0,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": true,
+      "steps": 1,
+      "stop_reason": "gaps_resolved",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF2-001",
+        "KB-LF2-002"
+      ],
+      "reply": "甲项目8月29日会议纪要两份附件中，负责该项的结算比例为甲方七成、乙方三成，即7:3。 [KB-LF2-001] [KB-LF2-002]",
+      "completion_mode": "coverage_plus",
+      "trace_id": "7f0b8d0bada44b389878ae2859b79022",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "supplement.delegate",
+        "supplement.decide",
+        "supplement.read_next",
+        "tool.invoke",
+        "tool",
+        "supplement.decide",
+        "supplement.finish",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:36.716+08:00",
+        "finished_at": "2026-12-05T01:13:37.852+08:00",
+        "duration_ms": 1134.82,
+        "llm_calls": 1,
+        "tool_calls": 3,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 466,
+          "completion_tokens": 67
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "real_gap_with_cursor",
+        "supplement_delegated": true,
+        "supplement_steps": 1,
+        "supplement_stop_reason": "gaps_resolved",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF2-001"
+        ],
+        "supplement_locators": [
+          "KB-LF2-002"
+        ],
+        "draft_locators": [],
+        "completion_locator_count": 2
+      }
+    },
+    {
+      "task_id": "LF-02",
+      "kind": "跨附件合并",
+      "group": "C",
+      "repeat": 1,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": true,
+      "steps": 1,
+      "stop_reason": "gaps_resolved",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF2-001",
+        "KB-LF2-002"
+      ],
+      "reply": "甲项目8月29日会议纪要两份附件中，甲方负责七成结算比例，乙方占三成，合并后结算比例为7:3。 [KB-LF2-001] [KB-LF2-002]",
+      "completion_mode": "coverage_plus",
+      "trace_id": "3f0973931c8a46869df1b9cbb103e9d9",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "supplement.delegate",
+        "supplement.decide",
+        "supplement.read_next",
+        "tool.invoke",
+        "tool",
+        "supplement.decide",
+        "supplement.finish",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:37.857+08:00",
+        "finished_at": "2026-12-05T01:13:38.928+08:00",
+        "duration_ms": 1071.84,
+        "llm_calls": 1,
+        "tool_calls": 3,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 466,
+          "completion_tokens": 69
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "real_gap_with_cursor",
+        "supplement_delegated": true,
+        "supplement_steps": 1,
+        "supplement_stop_reason": "gaps_resolved",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF2-001"
+        ],
+        "supplement_locators": [
+          "KB-LF2-002"
+        ],
+        "draft_locators": [],
+        "completion_locator_count": 2
+      }
+    },
+    {
+      "task_id": "LF-02",
+      "kind": "跨附件合并",
+      "group": "C",
+      "repeat": 2,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": true,
+      "steps": 1,
+      "stop_reason": "gaps_resolved",
+      "miss_stage": "answer",
+      "patched": true,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF2-001",
+        "KB-LF2-002"
+      ],
+      "reply": "甲项目8月29日会议纪要两份附件中，负责该项的结算比例为甲方七成、乙方三成。 [KB-LF2-001] [KB-LF2-002]\n补充依据：附件二。乙方占三成，与附件一合并后结算比例为7:3。〔KB-LF2-002〕",
+      "completion_mode": "coverage_plus",
+      "trace_id": "77a99570915a40b0bce2c87e9b4fd6db",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "supplement.delegate",
+        "supplement.decide",
+        "supplement.read_next",
+        "tool.invoke",
+        "tool",
+        "supplement.decide",
+        "supplement.finish",
+        "control.answer",
+        "llm",
+        "control.answer_coverage",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:38.932+08:00",
+        "finished_at": "2026-12-05T01:13:39.963+08:00",
+        "duration_ms": 1030.28,
+        "llm_calls": 1,
+        "tool_calls": 3,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 466,
+          "completion_tokens": 62
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "real_gap_with_cursor",
+        "supplement_delegated": true,
+        "supplement_steps": 1,
+        "supplement_stop_reason": "gaps_resolved",
+        "miss_stage": "answer",
+        "draft_patched": true,
+        "first_read_locators": [
+          "KB-LF2-001"
+        ],
+        "supplement_locators": [
+          "KB-LF2-002"
+        ],
+        "draft_locators": [
+          "KB-LF2-002"
+        ],
+        "completion_locator_count": 2
+      }
+    },
+    {
+      "task_id": "LF-03",
+      "kind": "否定与例外",
+      "group": "A",
+      "repeat": 0,
+      "coverage": 0.5,
+      "citation_support": 0.5,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 0,
+      "evidence_ids": [
+        "KB-LF3-001"
+      ],
+      "reply": "甲项目8月29日会议纪要约定当天签署的返点为3%。 [KB-LF3-001]",
+      "completion_mode": "baseline",
+      "trace_id": "c69cc27197d0404da030a0737d3041c5",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:39.967+08:00",
+        "finished_at": "2026-12-05T01:13:40.724+08:00",
+        "duration_ms": 757.31,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 387,
+          "completion_tokens": 44
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "baseline",
+        "answer_item_count": 0,
+        "answer_item_statuses": [],
+        "supplement_trigger": "",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF3-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-03",
+      "kind": "否定与例外",
+      "group": "A",
+      "repeat": 1,
+      "coverage": 0.5,
+      "citation_support": 0.5,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 0,
+      "evidence_ids": [
+        "KB-LF3-001"
+      ],
+      "reply": "甲项目8月29日会议纪要约定当天签署的返点为3%。 [KB-LF3-001]",
+      "completion_mode": "baseline",
+      "trace_id": "e434ce8186b5410f89f9b34a3bd14b8d",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:40.727+08:00",
+        "finished_at": "2026-12-05T01:13:41.670+08:00",
+        "duration_ms": 941.84,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 387,
+          "completion_tokens": 44
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "baseline",
+        "answer_item_count": 0,
+        "answer_item_statuses": [],
+        "supplement_trigger": "",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF3-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-03",
+      "kind": "否定与例外",
+      "group": "A",
+      "repeat": 2,
+      "coverage": 0.5,
+      "citation_support": 0.5,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 0,
+      "evidence_ids": [
+        "KB-LF3-001"
+      ],
+      "reply": "甲项目8月29日会议纪要约定当天签署的返点为3%。 [KB-LF3-001]",
+      "completion_mode": "baseline",
+      "trace_id": "97a742139740418a92be8acdcff28995",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:41.673+08:00",
+        "finished_at": "2026-12-05T01:13:42.570+08:00",
+        "duration_ms": 896.81,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 387,
+          "completion_tokens": 44
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "baseline",
+        "answer_item_count": 0,
+        "answer_item_statuses": [],
+        "supplement_trigger": "",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF3-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-03",
+      "kind": "否定与例外",
+      "group": "B",
+      "repeat": 0,
+      "coverage": 0.5,
+      "citation_support": 0.5,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "real_gap_with_cursor",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 2,
+      "evidence_ids": [
+        "KB-LF3-001"
+      ],
+      "reply": "甲项目8月29日会议纪要约定当天签署的返点为3%。 [KB-LF3-001]",
+      "completion_mode": "coverage_only",
+      "trace_id": "54454428c80a48e28be371fdb61d765f",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:42.575+08:00",
+        "finished_at": "2026-12-05T01:13:43.420+08:00",
+        "duration_ms": 845.04,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 387,
+          "completion_tokens": 44
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_only",
+        "answer_item_count": 2,
+        "answer_item_statuses": [
+          "supported",
+          "not_retrieved"
+        ],
+        "supplement_trigger": "real_gap_with_cursor",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "real_gap_with_cursor",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF3-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-03",
+      "kind": "否定与例外",
+      "group": "B",
+      "repeat": 1,
+      "coverage": 0.5,
+      "citation_support": 0.5,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "real_gap_with_cursor",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 2,
+      "evidence_ids": [
+        "KB-LF3-001"
+      ],
+      "reply": "甲项目8月29日会议纪要约定当天签署的返点为3%。 [KB-LF3-001]",
+      "completion_mode": "coverage_only",
+      "trace_id": "c456b20201eb4676bbb2e87c057d50c0",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:43.424+08:00",
+        "finished_at": "2026-12-05T01:13:44.329+08:00",
+        "duration_ms": 905.32,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 387,
+          "completion_tokens": 44
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_only",
+        "answer_item_count": 2,
+        "answer_item_statuses": [
+          "supported",
+          "not_retrieved"
+        ],
+        "supplement_trigger": "real_gap_with_cursor",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "real_gap_with_cursor",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF3-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-03",
+      "kind": "否定与例外",
+      "group": "B",
+      "repeat": 2,
+      "coverage": 0.5,
+      "citation_support": 0.5,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "real_gap_with_cursor",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 2,
+      "evidence_ids": [
+        "KB-LF3-001"
+      ],
+      "reply": "甲项目8月29日会议纪要约定当天签署的返点为3%。 [KB-LF3-001]",
+      "completion_mode": "coverage_only",
+      "trace_id": "1ead7082814441068423579f1695b1d5",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:44.333+08:00",
+        "finished_at": "2026-12-05T01:13:45.240+08:00",
+        "duration_ms": 906.58,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 387,
+          "completion_tokens": 44
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_only",
+        "answer_item_count": 2,
+        "answer_item_statuses": [
+          "supported",
+          "not_retrieved"
+        ],
+        "supplement_trigger": "real_gap_with_cursor",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "real_gap_with_cursor",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF3-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-03",
+      "kind": "否定与例外",
+      "group": "C",
+      "repeat": 0,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": true,
+      "steps": 1,
+      "stop_reason": "gaps_resolved",
+      "miss_stage": "answer",
+      "patched": true,
+      "answer_items": 2,
+      "evidence_ids": [
+        "KB-LF3-001",
+        "KB-LF3-002"
+      ],
+      "reply": "甲项目8月29日会议纪要约定当天签署的返点为3%。 [KB-LF3-001] [KB-LF3-002]\n补充依据：例外：8月30日及之后签署的合同不适用上述返点。〔KB-LF3-002〕",
+      "completion_mode": "coverage_plus",
+      "trace_id": "031f403ba4e54b91ae2a9de7f746c3d8",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "supplement.delegate",
+        "supplement.decide",
+        "supplement.read_next",
+        "tool.invoke",
+        "tool",
+        "supplement.decide",
+        "supplement.finish",
+        "control.answer",
+        "llm",
+        "control.answer_coverage",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:45.243+08:00",
+        "finished_at": "2026-12-05T01:13:46.207+08:00",
+        "duration_ms": 963.87,
+        "llm_calls": 1,
+        "tool_calls": 3,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 459,
+          "completion_tokens": 53
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 2,
+        "answer_item_statuses": [
+          "supported",
+          "supported"
+        ],
+        "supplement_trigger": "real_gap_with_cursor",
+        "supplement_delegated": true,
+        "supplement_steps": 1,
+        "supplement_stop_reason": "gaps_resolved",
+        "miss_stage": "answer",
+        "draft_patched": true,
+        "first_read_locators": [
+          "KB-LF3-001"
+        ],
+        "supplement_locators": [
+          "KB-LF3-002"
+        ],
+        "draft_locators": [
+          "KB-LF3-002"
+        ],
+        "completion_locator_count": 2
+      }
+    },
+    {
+      "task_id": "LF-03",
+      "kind": "否定与例外",
+      "group": "C",
+      "repeat": 1,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": true,
+      "steps": 1,
+      "stop_reason": "gaps_resolved",
+      "miss_stage": "answer",
+      "patched": true,
+      "answer_items": 2,
+      "evidence_ids": [
+        "KB-LF3-001",
+        "KB-LF3-002"
+      ],
+      "reply": "甲项目8月29日会议纪要约定当天签署的返点为3%。 [KB-LF3-001] [KB-LF3-002]\n补充依据：例外：8月30日及之后签署的合同不适用上述返点。〔KB-LF3-002〕",
+      "completion_mode": "coverage_plus",
+      "trace_id": "ccfb2a658e79412f8cdb72c2ff13751b",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "supplement.delegate",
+        "supplement.decide",
+        "supplement.read_next",
+        "tool.invoke",
+        "tool",
+        "supplement.decide",
+        "supplement.finish",
+        "control.answer",
+        "llm",
+        "control.answer_coverage",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:46.220+08:00",
+        "finished_at": "2026-12-05T01:13:47.202+08:00",
+        "duration_ms": 980.83,
+        "llm_calls": 1,
+        "tool_calls": 3,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 459,
+          "completion_tokens": 53
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 2,
+        "answer_item_statuses": [
+          "supported",
+          "supported"
+        ],
+        "supplement_trigger": "real_gap_with_cursor",
+        "supplement_delegated": true,
+        "supplement_steps": 1,
+        "supplement_stop_reason": "gaps_resolved",
+        "miss_stage": "answer",
+        "draft_patched": true,
+        "first_read_locators": [
+          "KB-LF3-001"
+        ],
+        "supplement_locators": [
+          "KB-LF3-002"
+        ],
+        "draft_locators": [
+          "KB-LF3-002"
+        ],
+        "completion_locator_count": 2
+      }
+    },
+    {
+      "task_id": "LF-03",
+      "kind": "否定与例外",
+      "group": "C",
+      "repeat": 2,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": true,
+      "steps": 1,
+      "stop_reason": "gaps_resolved",
+      "miss_stage": "answer",
+      "patched": true,
+      "answer_items": 2,
+      "evidence_ids": [
+        "KB-LF3-001",
+        "KB-LF3-002"
+      ],
+      "reply": "甲项目8月29日会议纪要约定当天签署的返点为3%。 [KB-LF3-001] [KB-LF3-002]\n补充依据：例外：8月30日及之后签署的合同不适用上述返点。〔KB-LF3-002〕",
+      "completion_mode": "coverage_plus",
+      "trace_id": "9be1a850a34247609ae6a3ee9ccb7188",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "supplement.delegate",
+        "supplement.decide",
+        "supplement.read_next",
+        "tool.invoke",
+        "tool",
+        "supplement.decide",
+        "supplement.finish",
+        "control.answer",
+        "llm",
+        "control.answer_coverage",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:47.205+08:00",
+        "finished_at": "2026-12-05T01:13:48.002+08:00",
+        "duration_ms": 796.56,
+        "llm_calls": 1,
+        "tool_calls": 3,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 459,
+          "completion_tokens": 53
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 2,
+        "answer_item_statuses": [
+          "supported",
+          "supported"
+        ],
+        "supplement_trigger": "real_gap_with_cursor",
+        "supplement_delegated": true,
+        "supplement_steps": 1,
+        "supplement_stop_reason": "gaps_resolved",
+        "miss_stage": "answer",
+        "draft_patched": true,
+        "first_read_locators": [
+          "KB-LF3-001"
+        ],
+        "supplement_locators": [
+          "KB-LF3-002"
+        ],
+        "draft_locators": [
+          "KB-LF3-002"
+        ],
+        "completion_locator_count": 2
+      }
+    },
+    {
+      "task_id": "LF-04",
+      "kind": "材料确实缺项",
+      "group": "A",
+      "repeat": 0,
+      "coverage": 1.0,
+      "citation_support": 0.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 0,
+      "evidence_ids": [
+        "KB-LF4-001"
+      ],
+      "reply": "需要澄清：请补充金额依据。",
+      "completion_mode": "baseline",
+      "trace_id": "8d34efaebd2243b4a12c34a0d73b5ea5",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:48.006+08:00",
+        "finished_at": "2026-12-05T01:13:49.041+08:00",
+        "duration_ms": 1035.14,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 384,
+          "completion_tokens": 21
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "baseline",
+        "answer_item_count": 0,
+        "answer_item_statuses": [],
+        "supplement_trigger": "",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF4-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-04",
+      "kind": "材料确实缺项",
+      "group": "A",
+      "repeat": 1,
+      "coverage": 1.0,
+      "citation_support": 0.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 0,
+      "evidence_ids": [
+        "KB-LF4-001"
+      ],
+      "reply": "需要澄清：请补充金额依据。",
+      "completion_mode": "baseline",
+      "trace_id": "2eaff048b66b4397bbcb3b0c62139892",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:49.045+08:00",
+        "finished_at": "2026-12-05T01:13:49.738+08:00",
+        "duration_ms": 693.42,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 384,
+          "completion_tokens": 21
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "baseline",
+        "answer_item_count": 0,
+        "answer_item_statuses": [],
+        "supplement_trigger": "",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF4-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-04",
+      "kind": "材料确实缺项",
+      "group": "A",
+      "repeat": 2,
+      "coverage": 1.0,
+      "citation_support": 0.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 0,
+      "evidence_ids": [
+        "KB-LF4-001"
+      ],
+      "reply": "需要澄清：请补充金额依据。",
+      "completion_mode": "baseline",
+      "trace_id": "79769bed5ec94d48bcc44e4b465ef68f",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:49.742+08:00",
+        "finished_at": "2026-12-05T01:13:50.408+08:00",
+        "duration_ms": 666.07,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 384,
+          "completion_tokens": 21
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "baseline",
+        "answer_item_count": 0,
+        "answer_item_statuses": [],
+        "supplement_trigger": "",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF4-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-04",
+      "kind": "材料确实缺项",
+      "group": "B",
+      "repeat": 0,
+      "coverage": 1.0,
+      "citation_support": 0.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF4-001"
+      ],
+      "reply": "需要澄清：请补充金额依据。",
+      "completion_mode": "coverage_only",
+      "trace_id": "38db4d7f382949078122f7d0aa5793d2",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:50.412+08:00",
+        "finished_at": "2026-12-05T01:13:51.094+08:00",
+        "duration_ms": 681.71,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 384,
+          "completion_tokens": 21
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_only",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "material_absent"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF4-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-04",
+      "kind": "材料确实缺项",
+      "group": "B",
+      "repeat": 1,
+      "coverage": 1.0,
+      "citation_support": 0.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF4-001"
+      ],
+      "reply": "需要澄清：请补充金额依据。",
+      "completion_mode": "coverage_only",
+      "trace_id": "d4e3e7fe88c94af29387b5470a21f9eb",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:51.098+08:00",
+        "finished_at": "2026-12-05T01:13:51.789+08:00",
+        "duration_ms": 691.95,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 384,
+          "completion_tokens": 21
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_only",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "material_absent"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF4-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-04",
+      "kind": "材料确实缺项",
+      "group": "B",
+      "repeat": 2,
+      "coverage": 1.0,
+      "citation_support": 0.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF4-001"
+      ],
+      "reply": "需要澄清：请补充金额依据。",
+      "completion_mode": "coverage_only",
+      "trace_id": "077791049f3e4085ab93d01794086488",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:51.793+08:00",
+        "finished_at": "2026-12-05T01:13:52.525+08:00",
+        "duration_ms": 731.46,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 384,
+          "completion_tokens": 21
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_only",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "material_absent"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF4-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-04",
+      "kind": "材料确实缺项",
+      "group": "C",
+      "repeat": 0,
+      "coverage": 1.0,
+      "citation_support": 0.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF4-001"
+      ],
+      "reply": "需要澄清：请补充金额依据。",
+      "completion_mode": "coverage_plus",
+      "trace_id": "dd4cf669b888479ea86f2818c5878886",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:52.529+08:00",
+        "finished_at": "2026-12-05T01:13:53.143+08:00",
+        "duration_ms": 613.93,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 384,
+          "completion_tokens": 21
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "material_absent"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF4-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-04",
+      "kind": "材料确实缺项",
+      "group": "C",
+      "repeat": 1,
+      "coverage": 1.0,
+      "citation_support": 0.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF4-001"
+      ],
+      "reply": "需要澄清：请补充金额依据。",
+      "completion_mode": "coverage_plus",
+      "trace_id": "e7edcbd470fa4cdca962913963c201de",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:53.146+08:00",
+        "finished_at": "2026-12-05T01:13:53.844+08:00",
+        "duration_ms": 697.75,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 384,
+          "completion_tokens": 21
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "material_absent"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF4-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-04",
+      "kind": "材料确实缺项",
+      "group": "C",
+      "repeat": 2,
+      "coverage": 1.0,
+      "citation_support": 0.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF4-001"
+      ],
+      "reply": "需要澄清：请补充金额依据。",
+      "completion_mode": "coverage_plus",
+      "trace_id": "940d09ad31d9413da2c5fb28a6bafe71",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:53.847+08:00",
+        "finished_at": "2026-12-05T01:13:54.536+08:00",
+        "duration_ms": 687.98,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 384,
+          "completion_tokens": 21
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "material_absent"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF4-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-05",
+      "kind": "同源不可见邻段",
+      "group": "A",
+      "repeat": 0,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 0,
+      "evidence_ids": [
+        "KB-LF5-001"
+      ],
+      "reply": "甲项目8月29日会议纪要里负责该项的预算是180万元。 [KB-LF5-001]",
+      "completion_mode": "baseline",
+      "trace_id": "53c21d9cb53c4230ba3f4bc1064f03e7",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:54.540+08:00",
+        "finished_at": "2026-12-05T01:13:55.263+08:00",
+        "duration_ms": 723.35,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 387,
+          "completion_tokens": 45
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "baseline",
+        "answer_item_count": 0,
+        "answer_item_statuses": [],
+        "supplement_trigger": "",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF5-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-05",
+      "kind": "同源不可见邻段",
+      "group": "A",
+      "repeat": 1,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 0,
+      "evidence_ids": [
+        "KB-LF5-001"
+      ],
+      "reply": "甲项目8月29日会议纪要里负责该项的预算是180万元。 [KB-LF5-001]",
+      "completion_mode": "baseline",
+      "trace_id": "d245f9eda81d431abf89506ef5e3c15b",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:55.266+08:00",
+        "finished_at": "2026-12-05T01:13:56.828+08:00",
+        "duration_ms": 1561.84,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 387,
+          "completion_tokens": 45
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "baseline",
+        "answer_item_count": 0,
+        "answer_item_statuses": [],
+        "supplement_trigger": "",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF5-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-05",
+      "kind": "同源不可见邻段",
+      "group": "A",
+      "repeat": 2,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 0,
+      "evidence_ids": [
+        "KB-LF5-001"
+      ],
+      "reply": "甲项目8月29日会议纪要里负责该项的预算是180万元。 [KB-LF5-001]",
+      "completion_mode": "baseline",
+      "trace_id": "7a636acb8c1e41f29d731bb055835c18",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:56.832+08:00",
+        "finished_at": "2026-12-05T01:13:57.695+08:00",
+        "duration_ms": 862.89,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 387,
+          "completion_tokens": 45
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "baseline",
+        "answer_item_count": 0,
+        "answer_item_statuses": [],
+        "supplement_trigger": "",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF5-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-05",
+      "kind": "同源不可见邻段",
+      "group": "B",
+      "repeat": 0,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF5-001"
+      ],
+      "reply": "甲项目8月29日会议纪要里负责该项的预算是180万元。 [KB-LF5-001]",
+      "completion_mode": "coverage_only",
+      "trace_id": "f177ae3bd2ab4435847e8c03f2348e3a",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:57.699+08:00",
+        "finished_at": "2026-12-05T01:13:58.739+08:00",
+        "duration_ms": 1040.79,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 387,
+          "completion_tokens": 45
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_only",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF5-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-05",
+      "kind": "同源不可见邻段",
+      "group": "B",
+      "repeat": 1,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF5-001"
+      ],
+      "reply": "甲项目8月29日会议纪要里负责该项的预算是180万元。 [KB-LF5-001]",
+      "completion_mode": "coverage_only",
+      "trace_id": "cdf364c672904f7a8260fca1cfa5c774",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:58.744+08:00",
+        "finished_at": "2026-12-05T01:13:59.531+08:00",
+        "duration_ms": 787.16,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 387,
+          "completion_tokens": 45
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_only",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF5-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-05",
+      "kind": "同源不可见邻段",
+      "group": "B",
+      "repeat": 2,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF5-001"
+      ],
+      "reply": "甲项目8月29日会议纪要里负责该项的预算是180万元。 [KB-LF5-001]",
+      "completion_mode": "coverage_only",
+      "trace_id": "4b17f071c968453695282b31c8b4a47c",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:13:59.535+08:00",
+        "finished_at": "2026-12-05T01:14:00.306+08:00",
+        "duration_ms": 771.33,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 387,
+          "completion_tokens": 45
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_only",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF5-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-05",
+      "kind": "同源不可见邻段",
+      "group": "C",
+      "repeat": 0,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF5-001"
+      ],
+      "reply": "甲项目8月29日会议纪要里负责该项的预算是180万元。 [KB-LF5-001]",
+      "completion_mode": "coverage_plus",
+      "trace_id": "f7fec02ceefa4e63a118aff040db5370",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:14:00.310+08:00",
+        "finished_at": "2026-12-05T01:14:01.176+08:00",
+        "duration_ms": 867.16,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 387,
+          "completion_tokens": 45
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF5-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-05",
+      "kind": "同源不可见邻段",
+      "group": "C",
+      "repeat": 1,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF5-001"
+      ],
+      "reply": "甲项目8月29日会议纪要里负责该项的预算是180万元。 [KB-LF5-001]",
+      "completion_mode": "coverage_plus",
+      "trace_id": "fdfac87221fb44bb97b2e293f04559e5",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:14:01.181+08:00",
+        "finished_at": "2026-12-05T01:14:02.136+08:00",
+        "duration_ms": 955.58,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 387,
+          "completion_tokens": 45
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF5-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-05",
+      "kind": "同源不可见邻段",
+      "group": "C",
+      "repeat": 2,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF5-001"
+      ],
+      "reply": "甲项目8月29日会议纪要里负责该项的预算是180万元。 [KB-LF5-001]",
+      "completion_mode": "coverage_plus",
+      "trace_id": "85a03528726d41c799f975e7dd2769cc",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:14:02.140+08:00",
+        "finished_at": "2026-12-05T01:14:02.923+08:00",
+        "duration_ms": 783.2,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 387,
+          "completion_tokens": 45
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF5-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-06",
+      "kind": "更新后再问",
+      "group": "A",
+      "repeat": 0,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 0,
+      "evidence_ids": [
+        "KB-LF6-002"
+      ],
+      "reply": "甲项目8月29日会议纪要中，负责该项的最新结算周期已改为月结，自发布起执行。 [KB-LF6-002]",
+      "completion_mode": "baseline",
+      "trace_id": "7f3b02ea44624539aac6a261c5d8754d",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:14:02.927+08:00",
+        "finished_at": "2026-12-05T01:14:04.022+08:00",
+        "duration_ms": 1094.89,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 398,
+          "completion_tokens": 52
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "baseline",
+        "answer_item_count": 0,
+        "answer_item_statuses": [],
+        "supplement_trigger": "",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF6-002"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-06",
+      "kind": "更新后再问",
+      "group": "A",
+      "repeat": 1,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 0,
+      "evidence_ids": [
+        "KB-LF6-002"
+      ],
+      "reply": "甲项目8月29日会议纪要中，负责该项的最新结算周期已改为月结，自发布起执行。 [KB-LF6-002]",
+      "completion_mode": "baseline",
+      "trace_id": "de5db75464674197adc4addceba6527d",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:14:04.026+08:00",
+        "finished_at": "2026-12-05T01:14:04.976+08:00",
+        "duration_ms": 950.91,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 398,
+          "completion_tokens": 52
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "baseline",
+        "answer_item_count": 0,
+        "answer_item_statuses": [],
+        "supplement_trigger": "",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF6-002"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-06",
+      "kind": "更新后再问",
+      "group": "A",
+      "repeat": 2,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 0,
+      "evidence_ids": [
+        "KB-LF6-002"
+      ],
+      "reply": "甲项目8月29日会议纪要中，负责该项的最新结算周期已改为月结，自发布起执行。 [KB-LF6-002]",
+      "completion_mode": "baseline",
+      "trace_id": "981b0483866b4136a5182b395e358f7c",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:14:04.981+08:00",
+        "finished_at": "2026-12-05T01:14:05.914+08:00",
+        "duration_ms": 934.08,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 398,
+          "completion_tokens": 52
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "baseline",
+        "answer_item_count": 0,
+        "answer_item_statuses": [],
+        "supplement_trigger": "",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF6-002"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-06",
+      "kind": "更新后再问",
+      "group": "B",
+      "repeat": 0,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF6-002"
+      ],
+      "reply": "甲项目8月29日会议纪要中，负责该项的最新结算周期已改为月结，自发布起执行。 [KB-LF6-002]",
+      "completion_mode": "coverage_only",
+      "trace_id": "d308dd8967154ffeb8aaa9caf18a8f07",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:14:05.918+08:00",
+        "finished_at": "2026-12-05T01:14:06.766+08:00",
+        "duration_ms": 847.7,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 398,
+          "completion_tokens": 52
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_only",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF6-002"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-06",
+      "kind": "更新后再问",
+      "group": "B",
+      "repeat": 1,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF6-002"
+      ],
+      "reply": "甲项目8月29日会议纪要中，负责该项的最新结算周期已改为月结，自发布起执行。 [KB-LF6-002]",
+      "completion_mode": "coverage_only",
+      "trace_id": "51f9374ea304430d844497140e30951c",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:14:06.770+08:00",
+        "finished_at": "2026-12-05T01:14:07.782+08:00",
+        "duration_ms": 1012.5,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 398,
+          "completion_tokens": 52
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_only",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF6-002"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-06",
+      "kind": "更新后再问",
+      "group": "B",
+      "repeat": 2,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF6-002"
+      ],
+      "reply": "甲项目8月29日会议纪要中，负责该项的最新结算周期已改为月结，自发布起执行。 [KB-LF6-002]",
+      "completion_mode": "coverage_only",
+      "trace_id": "c00e2419878948028ccfdf2836ca5700",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:14:07.787+08:00",
+        "finished_at": "2026-12-05T01:14:08.805+08:00",
+        "duration_ms": 1017.42,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 398,
+          "completion_tokens": 52
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_only",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF6-002"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-06",
+      "kind": "更新后再问",
+      "group": "C",
+      "repeat": 0,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF6-002"
+      ],
+      "reply": "甲项目8月29日会议纪要中，负责该项的人员由孙八负责，结算周期改为月结，自发布起执行。 [KB-LF6-002]",
+      "completion_mode": "coverage_plus",
+      "trace_id": "9da3752d1eac43cba066afe5893d020e",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:14:08.809+08:00",
+        "finished_at": "2026-12-05T01:14:09.710+08:00",
+        "duration_ms": 901.01,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 398,
+          "completion_tokens": 56
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF6-002"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-06",
+      "kind": "更新后再问",
+      "group": "C",
+      "repeat": 1,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF6-002"
+      ],
+      "reply": "甲项目8月29日会议纪要中，负责该项的最新结算周期已改为月结，自发布起执行。 [KB-LF6-002]",
+      "completion_mode": "coverage_plus",
+      "trace_id": "c84770a1fffc4ef9a41bc5831f676ca0",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:14:09.714+08:00",
+        "finished_at": "2026-12-05T01:14:10.673+08:00",
+        "duration_ms": 959.54,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 398,
+          "completion_tokens": 52
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF6-002"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-06",
+      "kind": "更新后再问",
+      "group": "C",
+      "repeat": 2,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF6-002"
+      ],
+      "reply": "甲项目8月29日会议纪要中，负责该项的最新结算周期改为月结，自发布起执行。 [KB-LF6-002]",
+      "completion_mode": "coverage_plus",
+      "trace_id": "7488a1bda0fc445caf91ec96a92987f2",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:14:10.677+08:00",
+        "finished_at": "2026-12-05T01:14:11.630+08:00",
+        "duration_ms": 953.96,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 398,
+          "completion_tokens": 51
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF6-002"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-SHORT",
+      "kind": "短文对照",
+      "group": "A",
+      "repeat": 0,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 0,
+      "evidence_ids": [
+        "KB-LFS-001"
+      ],
+      "reply": "结算周期为季结。 [KB-LFS-001]",
+      "completion_mode": "baseline",
+      "trace_id": "d323b900c9d54f29b4cd767cc4b292ed",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:14:11.634+08:00",
+        "finished_at": "2026-12-05T01:14:12.381+08:00",
+        "duration_ms": 747.07,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 390,
+          "completion_tokens": 29
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "baseline",
+        "answer_item_count": 0,
+        "answer_item_statuses": [],
+        "supplement_trigger": "",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LFS-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-SHORT",
+      "kind": "短文对照",
+      "group": "A",
+      "repeat": 1,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 0,
+      "evidence_ids": [
+        "KB-LFS-001"
+      ],
+      "reply": "结算周期为季结。 [KB-LFS-001]",
+      "completion_mode": "baseline",
+      "trace_id": "89b9b01d220d4d9795aa1246572a41b5",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:14:12.384+08:00",
+        "finished_at": "2026-12-05T01:14:13.160+08:00",
+        "duration_ms": 775.32,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 390,
+          "completion_tokens": 29
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "baseline",
+        "answer_item_count": 0,
+        "answer_item_statuses": [],
+        "supplement_trigger": "",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LFS-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-SHORT",
+      "kind": "短文对照",
+      "group": "A",
+      "repeat": 2,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 0,
+      "evidence_ids": [
+        "KB-LFS-001"
+      ],
+      "reply": "结算周期为季结。 [KB-LFS-001]",
+      "completion_mode": "baseline",
+      "trace_id": "62ae8e640fa74c91a26ef674e28a9853",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:14:13.165+08:00",
+        "finished_at": "2026-12-05T01:14:14.043+08:00",
+        "duration_ms": 877.63,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 390,
+          "completion_tokens": 29
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "baseline",
+        "answer_item_count": 0,
+        "answer_item_statuses": [],
+        "supplement_trigger": "",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LFS-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-SHORT",
+      "kind": "短文对照",
+      "group": "B",
+      "repeat": 0,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LFS-001"
+      ],
+      "reply": "结算周期为季结。 [KB-LFS-001]",
+      "completion_mode": "coverage_only",
+      "trace_id": "1ba9b96dc96f48d2ac9b23ab397de1f7",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:14:14.047+08:00",
+        "finished_at": "2026-12-05T01:14:14.802+08:00",
+        "duration_ms": 756.15,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 390,
+          "completion_tokens": 29
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_only",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LFS-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-SHORT",
+      "kind": "短文对照",
+      "group": "B",
+      "repeat": 1,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LFS-001"
+      ],
+      "reply": "结算周期为季结。 [KB-LFS-001]",
+      "completion_mode": "coverage_only",
+      "trace_id": "6f38dacce65e4f9090c4bd08f8d64ab5",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:14:14.806+08:00",
+        "finished_at": "2026-12-05T01:14:15.664+08:00",
+        "duration_ms": 857.23,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 390,
+          "completion_tokens": 29
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_only",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LFS-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-SHORT",
+      "kind": "短文对照",
+      "group": "B",
+      "repeat": 2,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LFS-001"
+      ],
+      "reply": "结算周期为季结。 [KB-LFS-001]",
+      "completion_mode": "coverage_only",
+      "trace_id": "85ccc4d49fc545329b68094d4fc0921c",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:14:15.668+08:00",
+        "finished_at": "2026-12-05T01:14:16.450+08:00",
+        "duration_ms": 782.86,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 390,
+          "completion_tokens": 29
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_only",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LFS-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-SHORT",
+      "kind": "短文对照",
+      "group": "C",
+      "repeat": 0,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LFS-001"
+      ],
+      "reply": "结算周期为季结。 [KB-LFS-001]",
+      "completion_mode": "coverage_plus",
+      "trace_id": "f423b50588ce4e4c95bb104faa4f20d5",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:14:16.454+08:00",
+        "finished_at": "2026-12-05T01:14:17.193+08:00",
+        "duration_ms": 739.41,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 390,
+          "completion_tokens": 29
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LFS-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-SHORT",
+      "kind": "短文对照",
+      "group": "C",
+      "repeat": 1,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LFS-001"
+      ],
+      "reply": "甲项目8月29日短会议纪要中，结算周期为季结。 [KB-LFS-001]",
+      "completion_mode": "coverage_plus",
+      "trace_id": "5f74daf9c762438d9308d089c97d3a7a",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:14:17.197+08:00",
+        "finished_at": "2026-12-05T01:14:18.040+08:00",
+        "duration_ms": 843.75,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 390,
+          "completion_tokens": 42
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LFS-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-SHORT",
+      "kind": "短文对照",
+      "group": "C",
+      "repeat": 2,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LFS-001"
+      ],
+      "reply": "甲项目8月29日短会议纪要中，结算周期为季结。 [KB-LFS-001]",
+      "completion_mode": "coverage_plus",
+      "trace_id": "69490c11e7d644f1b63df9083713c5d8",
+      "trace_version": "75dc31d7cbd1d5561ea6794b96f96281b17ba7ceedb302304550593b7ceca907",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T01:14:18.046+08:00",
+        "finished_at": "2026-12-05T01:14:18.921+08:00",
+        "duration_ms": 874.52,
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 1.0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [
+        {
+          "prompt_tokens": 390,
+          "completion_tokens": 42
+        }
+      ],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LFS-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    }
+  ],
+  "summary": {
+    "A": {
+      "n": 18,
+      "coverage": 0.5833,
+      "citation_support": 0.4167,
+      "delegation_rate": 0.0,
+      "patched_runs": 0,
+      "trace_ids_unique": 18,
+      "trace_version_matches": 18,
+      "completion_trace_present": 18,
+      "usage_covered": 1.0,
+      "avg_duration_ms": 985.9661,
+      "llm_calls": 1,
+      "tool_calls": 2
+    },
+    "B": {
+      "n": 18,
+      "coverage": 0.5833,
+      "citation_support": 0.4167,
+      "delegation_rate": 0.0,
+      "patched_runs": 0,
+      "trace_ids_unique": 18,
+      "trace_version_matches": 18,
+      "completion_trace_present": 18,
+      "usage_covered": 1.0,
+      "avg_duration_ms": 863.95,
+      "llm_calls": 1,
+      "tool_calls": 2
+    },
+    "C": {
+      "n": 18,
+      "coverage": 0.9722,
+      "citation_support": 0.8333,
+      "delegation_rate": 0.5,
+      "patched_runs": 4,
+      "trace_ids_unique": 18,
+      "trace_version_matches": 18,
+      "completion_trace_present": 18,
+      "usage_covered": 1.0,
+      "avg_duration_ms": 916.0033,
+      "llm_calls": 1,
+      "tool_calls": 2.5
+    }
+  },
+  "short_control": [
+    {
+      "group": "A",
+      "delegated": false,
+      "coverage": 1.0
+    },
+    {
+      "group": "A",
+      "delegated": false,
+      "coverage": 1.0
+    },
+    {
+      "group": "A",
+      "delegated": false,
+      "coverage": 1.0
+    },
+    {
+      "group": "B",
+      "delegated": false,
+      "coverage": 1.0
+    },
+    {
+      "group": "B",
+      "delegated": false,
+      "coverage": 1.0
+    },
+    {
+      "group": "B",
+      "delegated": false,
+      "coverage": 1.0
+    },
+    {
+      "group": "C",
+      "delegated": false,
+      "coverage": 1.0
+    },
+    {
+      "group": "C",
+      "delegated": false,
+      "coverage": 1.0
+    },
+    {
+      "group": "C",
+      "delegated": false,
+      "coverage": 1.0
+    }
+  ]
+}

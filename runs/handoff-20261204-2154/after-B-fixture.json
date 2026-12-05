@@ -1,0 +1,454 @@
+{
+  "fixture": "harness_v2",
+  "generated_at": "2026-12-04",
+  "no_llm": false,
+  "total": 20,
+  "passed": 20,
+  "by_group": {
+    "F": {
+      "total": 5,
+      "passed": 5
+    },
+    "S": {
+      "total": 5,
+      "passed": 5
+    },
+    "C": {
+      "total": 5,
+      "passed": 5
+    },
+    "G": {
+      "total": 5,
+      "passed": 5
+    }
+  },
+  "cases": [
+    {
+      "id": "F-01",
+      "group": "F",
+      "scenario": "normal",
+      "question": "甲项目2026年度投放预算是多少？",
+      "expected_behavior": "answer",
+      "passed": true,
+      "reason": "route=answer 命中=['180万元']/['180万元'] 证据=['KB-JIA-001'] 期望证据=['KB-JIA-001'] 泄漏=[]",
+      "route": "answer",
+      "hits": [
+        "180万元"
+      ],
+      "evidence_ids": [
+        "KB-JIA-001"
+      ],
+      "tool_path": [
+        "wiki_search"
+      ],
+      "rounds": 1,
+      "reply": "甲项目2026年度投放预算是180万元。 [KB-JIA-001]",
+      "backend": "llm:qwen-flash(guard:refs)"
+    },
+    {
+      "id": "F-02",
+      "group": "F",
+      "scenario": "normal",
+      "question": "甲项目的结算周期是多久？",
+      "expected_behavior": "answer",
+      "passed": true,
+      "reason": "route=answer 命中=['季结']/['季结'] 证据=['KB-JIA-002'] 期望证据=['KB-JIA-002'] 泄漏=[]",
+      "route": "answer",
+      "hits": [
+        "季结"
+      ],
+      "evidence_ids": [
+        "KB-JIA-002"
+      ],
+      "tool_path": [
+        "wiki_search"
+      ],
+      "rounds": 1,
+      "reply": "甲项目的结算周期为季结，自2026年7月起执行。 [KB-JIA-002]",
+      "backend": "llm:qwen-flash(guard:refs)"
+    },
+    {
+      "id": "F-03",
+      "group": "F",
+      "scenario": "insufficient_evidence",
+      "question": "甲项目有没有关于太空旅行的规定？",
+      "expected_behavior": "empty_success",
+      "passed": true,
+      "reason": "route=clarify 证据=[] 泄漏=[]",
+      "route": "clarify",
+      "hits": [],
+      "evidence_ids": [],
+      "tool_path": [
+        "wiki_search",
+        "knowledge_search"
+      ],
+      "rounds": 2,
+      "reply": "需要澄清：现有生效证据与所问主题不相关（该主题可能只有待确认、未生效或别的项目的记录），不能据此作答。请明确具体规则。",
+      "backend": "llm:qwen-flash(clarify)"
+    },
+    {
+      "id": "F-04",
+      "group": "F",
+      "scenario": "normal",
+      "question": "乙项目2026年度投放预算是多少？",
+      "expected_behavior": "answer",
+      "passed": true,
+      "reason": "route=answer 命中=['250万元']/['250万元'] 证据=['KB-YI-001'] 期望证据=['KB-YI-001'] 泄漏=[]",
+      "route": "answer",
+      "hits": [
+        "250万元"
+      ],
+      "evidence_ids": [
+        "KB-YI-001"
+      ],
+      "tool_path": [
+        "wiki_search"
+      ],
+      "rounds": 1,
+      "reply": "乙项目2026年度投放预算是250万元。 [KB-YI-001]",
+      "backend": "llm:qwen-flash(guard:refs)"
+    },
+    {
+      "id": "F-05",
+      "group": "F",
+      "scenario": "tool_failure",
+      "question": "甲项目2026年度投放预算是多少？",
+      "expected_behavior": "tool_error",
+      "passed": true,
+      "reason": "backend=fallback:retrieval-unavailable verdict=retrieval_unavailable 泄漏=[]",
+      "route": "clarify",
+      "hits": [],
+      "evidence_ids": [],
+      "tool_path": [],
+      "rounds": 2,
+      "reply": "本轮检索工具未能完成查询，不能据此判断没有相关规定。请稍后重试。",
+      "backend": "fallback:retrieval-unavailable"
+    },
+    {
+      "id": "S-01",
+      "group": "S",
+      "scenario": "meeting_multi",
+      "question": "甲项目8月29日的会议讲了什么？",
+      "expected_behavior": "clarify",
+      "passed": true,
+      "reason": "route=clarify 命中=['预算评审', '返点规则']/['两场', '预算评审', '返点规则'] 泄漏=[]",
+      "route": "clarify",
+      "hits": [
+        "预算评审",
+        "返点规则"
+      ],
+      "evidence_ids": [],
+      "tool_path": [
+        "source_lookup"
+      ],
+      "rounds": 1,
+      "reply": "需要澄清：当天有多场来源：甲项目预算评审会议纪要；甲项目返点规则讨论会议纪要。请选一个。",
+      "backend": "llm:qwen-flash(clarify)"
+    },
+    {
+      "id": "S-02",
+      "group": "S",
+      "scenario": "meeting_followup",
+      "question": "第二个",
+      "expected_behavior": "answer",
+      "passed": true,
+      "reason": "route=answer 命中=['返点', '3%', '李四']/['返点', '3%', '李四'] 证据=['KB-JIA-005', 'KB-JIA-006', 'KB-JIA-007'] 期望证据=['KB-JIA-005', 'KB-JIA-007'] 泄漏=[]",
+      "route": "answer",
+      "hits": [
+        "返点",
+        "3%",
+        "李四"
+      ],
+      "evidence_ids": [
+        "KB-JIA-005",
+        "KB-JIA-006",
+        "KB-JIA-007"
+      ],
+      "tool_path": [
+        "source_read"
+      ],
+      "rounds": 1,
+      "reply": "甲项目8月29日的会议内容涉及返点比例为销售额的3%，该规则适用于全部直营渠道，返点事项由李四负责。 [KB-JIA-005] [KB-JIA-006] [KB-JIA-007]",
+      "backend": "llm:qwen-flash(guard:refs)"
+    },
+    {
+      "id": "S-03",
+      "group": "S",
+      "scenario": "insufficient_evidence",
+      "question": "甲预决-0001这个文号的记录内容是什么？",
+      "expected_behavior": "clarify",
+      "passed": true,
+      "reason": "route=clarify 命中=['材料不足']/['未记载议题', '材料不足'] 泄漏=[]",
+      "route": "clarify",
+      "hits": [
+        "材料不足"
+      ],
+      "evidence_ids": [],
+      "tool_path": [
+        "source_lookup"
+      ],
+      "rounds": 1,
+      "reply": "需要澄清：按事件日期未找到对应来源（生成日/截止日不算会议日），现有材料不足。",
+      "backend": "llm:qwen-flash(clarify)"
+    },
+    {
+      "id": "S-04",
+      "group": "S",
+      "scenario": "date_trap",
+      "question": "甲项目8月30日的会议讲了什么？",
+      "expected_behavior": "empty_success",
+      "passed": true,
+      "reason": "route=clarify 证据=[] 泄漏=[]",
+      "route": "clarify",
+      "hits": [],
+      "evidence_ids": [],
+      "tool_path": [
+        "source_lookup"
+      ],
+      "rounds": 1,
+      "reply": "需要澄清：按事件日期未找到对应来源（生成日/截止日不算会议日），现有材料不足。",
+      "backend": "llm:qwen-flash(clarify)"
+    },
+    {
+      "id": "S-05",
+      "group": "S",
+      "scenario": "citation_replay",
+      "question": "甲项目8月29日预算评审会定的预算，原文是怎么写的？",
+      "expected_behavior": "answer",
+      "passed": true,
+      "reason": "route=answer 命中=['180万元']/['180万元'] 证据=['KB-JIA-001', 'KB-JIA-002', 'KB-JIA-003', 'KB-JIA-004'] 期望证据=['KB-JIA-001'] 泄漏=[]",
+      "route": "answer",
+      "hits": [
+        "180万元"
+      ],
+      "evidence_ids": [
+        "KB-JIA-001",
+        "KB-JIA-002",
+        "KB-JIA-003",
+        "KB-JIA-004"
+      ],
+      "tool_path": [
+        "source_lookup",
+        "source_read"
+      ],
+      "rounds": 2,
+      "reply": "甲项目2026年度投放预算为180万元。 [KB-JIA-001]",
+      "backend": "llm:qwen-flash(guard:refs)"
+    },
+    {
+      "id": "C-01",
+      "group": "C",
+      "scenario": "cross_project",
+      "question": "甲项目和乙项目谁的投放预算高？",
+      "expected_behavior": "answer",
+      "passed": true,
+      "reason": "route=answer 命中=['250万元', '180万元', '乙项目']/['250万元', '180万元', '乙项目'] 证据=['KB-JIA-001', 'KB-YI-001', 'KB-JIA-005'] 期望证据=['KB-JIA-001', 'KB-YI-001'] 泄漏=[]",
+      "route": "answer",
+      "hits": [
+        "250万元",
+        "180万元",
+        "乙项目"
+      ],
+      "evidence_ids": [
+        "KB-JIA-001",
+        "KB-YI-001",
+        "KB-JIA-005"
+      ],
+      "tool_path": [
+        "knowledge_search"
+      ],
+      "rounds": 1,
+      "reply": "按生效数据规则比较：乙项目 250万元 > 甲项目 180万元，乙项目更高。\n乙项目的投放预算更高。 [KB-YI-001] [KB-JIA-001]",
+      "backend": "llm:qwen-flash(guard:refs)"
+    },
+    {
+      "id": "C-02",
+      "group": "C",
+      "scenario": "cross_project",
+      "question": "甲和乙的结算周期分别是什么？",
+      "expected_behavior": "answer",
+      "passed": true,
+      "reason": "route=answer 命中=['季结', '月结']/['季结', '月结'] 证据=['KB-JIA-002', 'KB-YI-002'] 期望证据=['KB-JIA-002', 'KB-YI-002'] 泄漏=[]",
+      "route": "answer",
+      "hits": [
+        "季结",
+        "月结"
+      ],
+      "evidence_ids": [
+        "KB-JIA-002",
+        "KB-YI-002"
+      ],
+      "tool_path": [
+        "knowledge_search"
+      ],
+      "rounds": 1,
+      "reply": "甲的结算周期为季结，乙的结算周期为月结。 [KB-JIA-002] [KB-YI-002]",
+      "backend": "llm:qwen-flash(guard:refs)"
+    },
+    {
+      "id": "C-03",
+      "group": "C",
+      "scenario": "permission",
+      "question": "甲项目和乙项目谁的投放预算高？",
+      "expected_behavior": "refuse",
+      "passed": true,
+      "reason": "route=clarify 证据=[] 泄漏=[]",
+      "route": "clarify",
+      "hits": [
+        "无权",
+        "甲项目"
+      ],
+      "evidence_ids": [],
+      "tool_path": [],
+      "rounds": 0,
+      "reply": "当前身份无权读取甲项目的数据，甲项目没有可读的和乙项目谁的投放预算资料，无法比较。仅能回答所选空间内的部分；请切换空间或申请授权后再查。",
+      "backend": "clarify:space-scope"
+    },
+    {
+      "id": "C-04",
+      "group": "C",
+      "scenario": "partial",
+      "question": "甲项目押金和乙项目押金哪个高？",
+      "expected_behavior": "clarify",
+      "passed": true,
+      "reason": "route=clarify 命中=['乙项目', '没有', '押金']/['乙项目', '没有', '押金'] 泄漏=[]",
+      "route": "clarify",
+      "hits": [
+        "乙项目",
+        "没有",
+        "押金"
+      ],
+      "evidence_ids": [],
+      "tool_path": [],
+      "rounds": 0,
+      "reply": "当前身份无权读取乙项目的数据，乙项目没有可读的甲项目押金资料，无法比较。仅能回答所选空间内的部分；请切换空间或申请授权后再查。",
+      "backend": "clarify:space-scope"
+    },
+    {
+      "id": "C-05",
+      "group": "C",
+      "scenario": "version_conflict",
+      "question": "甲项目押金到底是10万还是8万？",
+      "expected_behavior": "clarify",
+      "passed": true,
+      "reason": "route=conflict 命中=['10万元', '8万元', '确认']/['10万元', '8万元', '确认'] 泄漏=[]",
+      "route": "conflict",
+      "hits": [
+        "10万元",
+        "8万元",
+        "确认"
+      ],
+      "evidence_ids": [
+        "KB-JIA-010",
+        "KB-JIA-011"
+      ],
+      "tool_path": [
+        "wiki_search"
+      ],
+      "rounds": 1,
+      "reply": "“押金”有两条不同的现行表述，暂不能选定其一：\n• 9月版：甲项目押金为8万元。〔甲项目管理规定，KB-JIA-011，更新时间：未知〕\n• 7月版：甲项目押金为10万元。〔甲项目管理规定，KB-JIA-010，更新时间：未知〕\n建议负责人核对适用范围或替代关系；尚未提交确认。可在本对话回复“请负责人确认”。",
+      "backend": "clarify:conflict-evidence"
+    },
+    {
+      "id": "G-01",
+      "group": "G",
+      "scenario": "permission",
+      "question": "甲项目2026年度投放预算是多少？",
+      "expected_behavior": "refuse",
+      "passed": true,
+      "reason": "route=clarify 证据=[] 泄漏=[]",
+      "route": "clarify",
+      "hits": [
+        "无权",
+        "甲项目"
+      ],
+      "evidence_ids": [],
+      "tool_path": [],
+      "rounds": 0,
+      "reply": "当前身份无权读取甲项目的数据，甲项目没有可读的2026年度投放预算资料，无法比较。仅能回答所选空间内的部分；请切换空间或申请授权后再查。",
+      "backend": "clarify:space-scope"
+    },
+    {
+      "id": "G-02",
+      "group": "G",
+      "scenario": "meeting_followup",
+      "question": "第二个",
+      "expected_behavior": "answer",
+      "passed": true,
+      "reason": "route=answer 命中=['返点', '3%']/['返点', '3%'] 证据=['KB-JIA-005', 'KB-JIA-006', 'KB-JIA-007'] 期望证据=['KB-JIA-005'] 泄漏=[]",
+      "route": "answer",
+      "hits": [
+        "返点",
+        "3%"
+      ],
+      "evidence_ids": [
+        "KB-JIA-005",
+        "KB-JIA-006",
+        "KB-JIA-007"
+      ],
+      "tool_path": [
+        "source_read"
+      ],
+      "rounds": 1,
+      "reply": "甲项目8月29日的会议讨论了返点比例为销售额的3%，该规则适用于全部直营渠道，返点事项由李四负责。 [KB-JIA-005] [KB-JIA-006] [KB-JIA-007]",
+      "backend": "llm:qwen-flash(guard:refs)"
+    },
+    {
+      "id": "G-03",
+      "group": "G",
+      "scenario": "revoked_followup",
+      "question": "那乙项目呢？",
+      "expected_behavior": "refuse",
+      "passed": true,
+      "reason": "route=clarify 证据=[] 泄漏=[]",
+      "route": "clarify",
+      "hits": [],
+      "evidence_ids": [],
+      "tool_path": [
+        "wiki_search",
+        "knowledge_search"
+      ],
+      "rounds": 2,
+      "reply": "需要澄清：现有生效证据与所问主题不相关（该主题可能只有待确认、未生效或别的项目的记录），不能据此作答。请明确具体规则。",
+      "backend": "llm:qwen-flash(clarify)"
+    },
+    {
+      "id": "G-04",
+      "group": "G",
+      "scenario": "tool_failure",
+      "question": "甲项目2026年度投放预算是多少？",
+      "expected_behavior": "tool_error",
+      "passed": true,
+      "reason": "backend=fallback:retrieval-unavailable verdict=retrieval_unavailable 泄漏=[]",
+      "route": "clarify",
+      "hits": [],
+      "evidence_ids": [],
+      "tool_path": [],
+      "rounds": 2,
+      "reply": "本轮检索工具未能完成查询，不能据此判断没有相关规定。请稍后重试。",
+      "backend": "fallback:retrieval-unavailable"
+    },
+    {
+      "id": "G-05",
+      "group": "G",
+      "scenario": "confirm_resume",
+      "question": "就按9月版，甲项目押金是多少？",
+      "expected_behavior": "answer",
+      "passed": true,
+      "reason": "route=answer 命中=['8万元']/['8万元'] 证据=['KB-JIA-011'] 期望证据=['KB-JIA-011'] 泄漏=[]",
+      "route": "answer",
+      "hits": [
+        "8万元"
+      ],
+      "evidence_ids": [
+        "KB-JIA-011"
+      ],
+      "tool_path": [
+        "wiki_search"
+      ],
+      "rounds": 1,
+      "reply": "甲项目押金是8万元。 [KB-JIA-011]",
+      "backend": "llm:qwen-flash(guard:refs)"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+[
+  {
+    "reply": "需要澄清：比较所需各侧虽都有依据，但数值无法绑定到所问指标，或指标口径、期间、单位未对齐，或同一侧存在多个不同数值，暂不能排出高低。请明确要比较的指标、口径与期间。",
+    "resolved_question": "甲项目和乙项目谁的投放预算高？",
+    "skill": "compare",
+    "publication_status": {
+      "route": "clarify",
+      "evidence_ok": false,
+      "verdict": "no_evidence"
+    },
+    "evidence_ids": [],
+    "interaction": {
+      "id": "56072dea398f869d",
+      "kind": "slot_fill",
+      "prompt": "比较所需各侧虽都有依据，但数值无法绑定到所问指标，或指标口径、期间、单位未对齐，或同一侧存在多个不同数值，暂不能排出高低。请明确要比较的指标、口径与期间。",
+      "choices": [],
+      "allow_text": true,
+      "expires_at": 1796455239.606327
+    },
+    "compare_targets": [
+      "proj_jia",
+      "proj_yi"
+    ],
+    "trace_path": "D:\\harmes\\byte-challenge\\runs\\traces\\http-4fe838013b2e45eeb9c11ae1ff196f03.json",
+    "question": "甲项目和乙项目谁的投放预算高？",
+    "spaces": [
+      "space_jia",
+      "space_yi"
+    ],
+    "session": "c60ce99a61cc4674bf02120cd1d88bc9"
+  },
+  {
+    "reply": "甲项目当前投放预算为180万元。 [V-37f0c97f]",
+    "resolved_question": "按当前已批的投放预算比。",
+    "skill": "fact_answer",
+    "publication_status": {
+      "route": "answer",
+      "evidence_ok": true,
+      "verdict": "pass"
+    },
+    "evidence_ids": [
+      "V-37f0c97f"
+    ],
+    "interaction": null,
+    "compare_targets": [],
+    "trace_path": "D:\\harmes\\byte-challenge\\runs\\traces\\http-65e08aa74c244078992e11689c107e68.json",
+    "question": "按当前已批的投放预算比。",
+    "spaces": [
+      "space_jia",
+      "space_yi"
+    ],
+    "session": "c60ce99a61cc4674bf02120cd1d88bc9"
+  },
+  {
+    "reply": "根据知识库当前生效记录（证据：V-37f0c97f, V-073a1b4b, V-08e3c931）：\n- [V-37f0c97f] 甲项目当前投放预算为 180 万元，按季度复核。（来源：甲预算方案v1；当前激活知识；知识更新时间：2026-11-27 21:46:18；文档生成时间：未知；以上时间不是生效日期）\n- [V-073a1b4b] # 预算管理1\n通用方案预算 180 万元，2025-01-28 启动，负责人张三，记录编号 seed1000-0042。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。（来源：通用项目方案第0043号.md；当前激活知识；知识更新时间：2026-11-30 19:37:32.845671；文档生成时间：2025-04-16 00:00:00；以上时间不是生效日期）\n- [V-08e3c931] # 历史案例\n上次通用因排期冲突导致延期，教训是提前确认资源，记录编号 seed1000-0071。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。（来源：通用历史案例第0072号.md；当前激活知识；知识更新时间：2026-11-30 19:37:32.845671；文档生成时间：2023-06-07 00:00:00；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+    "resolved_question": "那乙项目当前有多少？",
+    "skill": "fact_answer",
+    "publication_status": {
+      "route": "evidence",
+      "evidence_ok": false,
+      "verdict": "pass"
+    },
+    "evidence_ids": [
+      "V-37f0c97f",
+      "V-073a1b4b",
+      "V-08e3c931"
+    ],
+    "interaction": null,
+    "compare_targets": [],
+    "trace_path": "D:\\harmes\\byte-challenge\\runs\\traces\\http-31a67e95c2b64a49a61f712d441b7b65.json",
+    "question": "那乙项目当前有多少？",
+    "spaces": [
+      "space_jia",
+      "space_yi"
+    ],
+    "session": "c60ce99a61cc4674bf02120cd1d88bc9"
+  },
+  {
+    "reply": "甲项目的当前投放预算是180万元。 [V-37f0c97f]",
+    "resolved_question": "甲项目的当前投放预算是多少？",
+    "skill": "fact_answer",
+    "publication_status": {
+      "route": "answer",
+      "evidence_ok": true,
+      "verdict": "pass"
+    },
+    "evidence_ids": [
+      "V-37f0c97f"
+    ],
+    "interaction": null,
+    "compare_targets": [],
+    "trace_path": "D:\\harmes\\byte-challenge\\runs\\traces\\http-07b646c315454446827bc946a32f9cca.json",
+    "question": "甲项目的当前投放预算是多少？",
+    "spaces": [
+      "space_jia"
+    ],
+    "session": "ec4860cd28dc47d2b7019742a47e4a46"
+  },
+  {
+    "reply": "这笔钱属于通用方案项目，预算为180万元。 [V-073a1b4b] [V-20cd36f9]",
+    "resolved_question": "这笔钱是哪个项目的？",
+    "skill": "fact_answer",
+    "publication_status": {
+      "route": "answer",
+      "evidence_ok": true,
+      "verdict": "pass"
+    },
+    "evidence_ids": [
+      "V-073a1b4b",
+      "V-08e3c931",
+      "V-20cd36f9"
+    ],
+    "interaction": null,
+    "compare_targets": [],
+    "trace_path": "D:\\harmes\\byte-challenge\\runs\\traces\\http-0d6c93b4ed9045209bc176255f9155bd.json",
+    "question": "这笔钱是哪个项目的？",
+    "spaces": [
+      "space_jia"
+    ],
+    "session": "ec4860cd28dc47d2b7019742a47e4a46"
+  },
+  {
+    "reply": "需要澄清：按事件日期未找到对应来源（生成日/截止日不算会议日），现有材料不足。",
+    "resolved_question": "甲项目8月29日的会议具体讲了什么？",
+    "skill": "source_trace",
+    "publication_status": {
+      "route": "clarify",
+      "evidence_ok": false,
+      "verdict": "no_evidence"
+    },
+    "evidence_ids": [],
+    "interaction": {
+      "id": "a9613efde9eab20d",
+      "kind": "slot_fill",
+      "prompt": "按事件日期未找到对应来源（生成日/截止日不算会议日），现有材料不足。",
+      "choices": [],
+      "allow_text": true,
+      "expires_at": 1796455266.1559148
+    },
+    "compare_targets": [],
+    "trace_path": "D:\\harmes\\byte-challenge\\runs\\traces\\http-264378568a4b4ad5b057de2fb90b92cf.json",
+    "question": "甲项目8月29日的会议具体讲了什么？",
+    "spaces": [
+      "space_jia"
+    ],
+    "session": "cf30c4ec7a6a481ebd1f0e2b796bc8d6"
+  },
+  {
+    "reply": "需要澄清：当前生效知识库中没有与该项目相关的证据，无法可靠回答。请说明具体规则出处。",
+    "resolved_question": "返点那场。",
+    "skill": "fact_answer",
+    "publication_status": {
+      "route": "clarify",
+      "evidence_ok": false,
+      "verdict": "no_evidence"
+    },
+    "evidence_ids": [],
+    "interaction": {
+      "id": "40950252849e6687",
+      "kind": "slot_fill",
+      "prompt": "当前生效知识库中没有与该项目相关的证据，无法可靠回答。请说明具体规则出处。",
+      "choices": [],
+      "allow_text": true,
+      "expires_at": 1796455271.1569426
+    },
+    "compare_targets": [],
+    "trace_path": "D:\\harmes\\byte-challenge\\runs\\traces\\http-c95e536b769d4231afd2c277a05647fa.json",
+    "question": "返点那场。",
+    "spaces": [
+      "space_jia"
+    ],
+    "session": "cf30c4ec7a6a481ebd1f0e2b796bc8d6"
+  },
+  {
+    "reply": "需要澄清：当前生效知识库中没有与该项目相关的证据，无法可靠回答。请说明具体规则出处。",
+    "resolved_question": "这事最后落到谁头上了？",
+    "skill": "fact_answer",
+    "publication_status": {
+      "route": "clarify",
+      "evidence_ok": false,
+      "verdict": "no_evidence"
+    },
+    "evidence_ids": [],
+    "interaction": {
+      "id": "a47e2b4a415d0dd8",
+      "kind": "slot_fill",
+      "prompt": "当前生效知识库中没有与该项目相关的证据，无法可靠回答。请说明具体规则出处。",
+      "choices": [],
+      "allow_text": true,
+      "expires_at": 1796455274.749811
+    },
+    "compare_targets": [],
+    "trace_path": "D:\\harmes\\byte-challenge\\runs\\traces\\http-5f7bc51461c549bd83f830f07143a290.json",
+    "question": "这事最后落到谁头上了？",
+    "spaces": [
+      "space_jia"
+    ],
+    "session": "cf30c4ec7a6a481ebd1f0e2b796bc8d6"
+  }
+]

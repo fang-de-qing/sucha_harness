@@ -1,0 +1,15 @@
+D:\harmes\byte-challenge\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+���� wiki_search ʧ�ܣ�RuntimeError: ����ҳ������
+���� knowledge_search ʧ�ܣ�RuntimeError: �����
+�ƻ������δע�Ṥ�� '_t_missing'������
+���� _t_ok ����У��ʧ�ܣ�������{'type': 'int_parsing', 'loc': ('x',), 'msg': 'Input should be a valid integer, unable to parse string as an integer', 'input': 'bad', 'url': 'https://errors.pydantic.dev/2.14/v/int_parsing'}
+���� _t_boom ʧ�ܣ�RuntimeError: �����ڲ�ը��
+Executing <Task pending name='Task-316' coro=<Boundaries.test_�����ڼ�ɾ��Ŀ�겻��ת����һ��Ԥ��() running at D:\harmes\byte-challenge\tests\test_harness_edges.py:25> wait_for=<Future pending cb=[_chain_future.<locals>._call_check_cancel() at C:\Users\frh\AppData\Local\Programs\Python\Python312\Lib\asyncio\futures.py:389, Task.task_wakeup()] created at C:\Users\frh\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py:448> cb=[_run_until_complete_cb() at C:\Users\frh\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py:181] created at C:\Users\frh\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py:100> took 0.110 seconds
+���������޳� test_retrieval �� 1 ����ѡ���ѳ���/ԽȨ/�ǵ��ڣ�
+���������޳� dirty_plugin �� 1 ����ѡ���ѳ���/ԽȨ/�ǵ��ڣ�
+Executing <Task finished name='Task-589' coro=<FactDeltaTests.test_checkpoint_and_integrity() done, defined at D:\harmes\byte-challenge\tests\test_wiki_fact_delta.py:53> result=None created at C:\Users\frh\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py:100> took 0.140 seconds
+----------------------------------------------------------------------
+Ran 201 tests in 69.103s
+
+OK

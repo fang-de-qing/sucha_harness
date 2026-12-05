@@ -1,0 +1,934 @@
+D:\harmes\byte-challenge\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+工具 knowledge_search 失败：ProgrammingError: (1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+工具 knowledge_search 失败：ProgrammingError: (1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+宿主复核失败，剔除 wiki_search 的全部候选：(1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+工具 knowledge_search 失败：ProgrammingError: (1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+工具 wiki_search 失败：ProgrammingError: (1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+工具 knowledge_search 失败：ProgrammingError: (1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+工具 wiki_search 失败：ProgrammingError: (1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+工具 knowledge_search 失败：ProgrammingError: (1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+工具 wiki_search 失败：ProgrammingError: (1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+工具 knowledge_search 失败：ProgrammingError: (1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+工具 wiki_search 失败：ProgrammingError: (1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+工具 knowledge_search 失败：ProgrammingError: (1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+工具 wiki_search 失败：RuntimeError: 主题页不可用
+工具 knowledge_search 失败：RuntimeError: 库挂了
+工具 knowledge_search 失败：ProgrammingError: (1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+工具 knowledge_search 失败：ProgrammingError: (1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+工具 knowledge_search 失败：ProgrammingError: (1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+工具 knowledge_search 失败：ProgrammingError: (1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+工具 wiki_search 失败：ProgrammingError: (1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+工具 knowledge_search 失败：ProgrammingError: (1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+计划里出现未注册工具 '_t_missing'，丢弃
+工具 _t_ok 参数校验失败，丢弃：{'type': 'int_parsing', 'loc': ('x',), 'msg': 'Input should be a valid integer, unable to parse string as an integer', 'input': 'bad', 'url': 'https://errors.pydantic.dev/2.14/v/int_parsing'}
+工具 _t_boom 失败：RuntimeError: 工具内部炸了
+宿主复核剔除 test_retrieval 的 1 条候选（已撤回/越权/非当期）
+工具 wiki_search 失败：ProgrammingError: (1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+工具 knowledge_search 失败：ProgrammingError: (1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+工具 wiki_search 失败：ProgrammingError: (1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+工具 knowledge_search 失败：ProgrammingError: (1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\fastapi\telemetry\_asgi.py", line 151, in __call__
+    await self.app(scope, receive, send)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\middleware\base.py", line 203, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\controller\server.py", line 547, in reject_obsolete_date_options
+    return await call_next(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\middleware\base.py", line 179, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\middleware\base.py", line 149, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\fastapi\routing.py", line 2811, in app
+    await route.handle(scope, receive, send)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\fastapi\routing.py", line 1330, in handle
+    await super().handle(scope, receive, send)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\routing.py", line 289, in handle
+    await self.app(scope, receive, send)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\fastapi\routing.py", line 166, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\fastapi\routing.py", line 152, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\fastapi\routing.py", line 745, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\fastapi\routing.py", line 374, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\fastapi\telemetry\_api.py", line 244, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\controller\server.py", line 309, in wiki_graph
+    data = read_wiki_graph(_identity(x_user_id), space_id, as_of_date,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\wiki.py", line 60, in read_wiki_graph
+    items = load_retrievable_items(user)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\knowledge_db.py", line 66, in load_retrievable_items
+    release = published(user_id, space)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 81, in published
+    return read(space, store.head(space))
+                       ^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\wiki_release_store.py", line 16, in head
+    rows = query('SELECT release_id FROM wiki_release_heads WHERE space_id=%s', (space,))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\store\mysql_client.py", line 74, in query
+    cur.execute(sql, params)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\cursors.py", line 170, in execute
+    result = self._query(query)
+             ^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\cursors.py", line 335, in _query
+    conn.query(q)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 591, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 867, in _read_query_result
+    result.read()
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 1300, in read
+    first_packet = self.connection._read_packet()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 820, in _read_packet
+    packet.raise_for_error()
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\err.py", line 154, in raise_mysql_exception
+    raise errorclass(errno, errval, sqlstate=sqlstate)
+pymysql.err.ProgrammingError: (1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+======================================================================
+ERROR: test_no_published_book_preserves_original (test_compiled_wiki.CompiledWikiTests.test_no_published_book_preserves_original)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\tests\test_compiled_wiki.py", line 26, in test_no_published_book_preserves_original
+    self.assertEqual(w.overlay(book,'reader','space_jia')['compiler_status'],'原始主题回退')
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 85, in overlay
+    compiled = published(user, space)
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 80, in published
+    authorize(project, user)
+  File "D:\harmes\byte-challenge\app\service\knowledge_db.py", line 19, in authorize
+    if role is None or (owner and role!='owner'):raise ApiError(403,'无该项目操作权限')
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app.service.member_service.ApiError: 无该项目操作权限
+
+======================================================================
+ERROR: test_publish_and_immediate_invalidation (test_compiled_wiki.CompiledWikiTests.test_publish_and_immediate_invalidation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\tests\test_compiled_wiki.py", line 15, in test_publish_and_immediate_invalidation
+    result=w.publish('owner','space_jia','one')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 59, in publish
+    raise ApiError(400, '无效草稿编号')
+app.service.member_service.ApiError: 无效草稿编号
+
+======================================================================
+ERROR: test_published_overlay_keeps_evidence_and_links (test_compiled_wiki.CompiledWikiTests.test_published_overlay_keeps_evidence_and_links)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\tests\test_compiled_wiki.py", line 32, in test_published_overlay_keeps_evidence_and_links
+    result=w.overlay(book,'reader','space_jia')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 89, in overlay
+    claims = [c for c in p['claims'] if all(i in lookup and
+                                        ^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 90, in <genexpr>
+    digest(lookup[i]) == c['revisions'][i] for i in c['evidence_ids'])]
+                         ~^^^^^^^^^^^^^
+KeyError: 'revisions'
+
+======================================================================
+ERROR: test_atomic_replace_and_deactivate (test_simple_knowledge.SimpleKnowledge.test_atomic_replace_and_deactivate)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\tests\test_simple_knowledge.py", line 141, in test_atomic_replace_and_deactivate
+    self.assertNotIn(new,{x['id'] for x in load_retrievable_items('u_wang')})
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\knowledge_db.py", line 66, in load_retrievable_items
+    release = published(user_id, space)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 81, in published
+    return read(space, store.head(space))
+                       ^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\wiki_release_store.py", line 16, in head
+    rows = query('SELECT release_id FROM wiki_release_heads WHERE space_id=%s', (space,))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\store\mysql_client.py", line 74, in query
+    cur.execute(sql, params)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\cursors.py", line 170, in execute
+    result = self._query(query)
+             ^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\cursors.py", line 335, in _query
+    conn.query(q)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 591, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 867, in _read_query_result
+    result.read()
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 1300, in read
+    first_packet = self.connection._read_packet()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 820, in _read_packet
+    packet.raise_for_error()
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\err.py", line 154, in raise_mysql_exception
+    raise errorclass(errno, errval, sqlstate=sqlstate)
+pymysql.err.ProgrammingError: (1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+
+======================================================================
+ERROR: test_edit_requires_reconfirmation_and_changes_update_time (test_simple_knowledge.SimpleKnowledge.test_edit_requires_reconfirmation_and_changes_update_time)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\tests\test_simple_knowledge.py", line 101, in test_edit_requires_reconfirmation_and_changes_update_time
+    self.assertNotIn(kid,{x['id'] for x in load_retrievable_items('u_wang')})
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\knowledge_db.py", line 66, in load_retrievable_items
+    release = published(user_id, space)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 81, in published
+    return read(space, store.head(space))
+                       ^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\wiki_release_store.py", line 16, in head
+    rows = query('SELECT release_id FROM wiki_release_heads WHERE space_id=%s', (space,))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\store\mysql_client.py", line 74, in query
+    cur.execute(sql, params)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\cursors.py", line 170, in execute
+    result = self._query(query)
+             ^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\cursors.py", line 335, in _query
+    conn.query(q)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 591, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 867, in _read_query_result
+    result.read()
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 1300, in read
+    first_packet = self.connection._read_packet()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 820, in _read_packet
+    packet.raise_for_error()
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\err.py", line 154, in raise_mysql_exception
+    raise errorclass(errno, errval, sqlstate=sqlstate)
+pymysql.err.ProgrammingError: (1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+
+======================================================================
+ERROR: test_legacy_anchor_checked_before_publication (test_simple_knowledge.SimpleKnowledge.test_legacy_anchor_checked_before_publication)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\tests\test_simple_knowledge.py", line 125, in test_legacy_anchor_checked_before_publication
+    self.assertNotIn(kid,{r['id'] for r in load_retrievable_items('u_wang')})
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\knowledge_db.py", line 66, in load_retrievable_items
+    release = published(user_id, space)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 81, in published
+    return read(space, store.head(space))
+                       ^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\wiki_release_store.py", line 16, in head
+    rows = query('SELECT release_id FROM wiki_release_heads WHERE space_id=%s', (space,))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\store\mysql_client.py", line 74, in query
+    cur.execute(sql, params)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\cursors.py", line 170, in execute
+    result = self._query(query)
+             ^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\cursors.py", line 335, in _query
+    conn.query(q)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 591, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 867, in _read_query_result
+    result.read()
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 1300, in read
+    first_packet = self.connection._read_packet()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 820, in _read_packet
+    packet.raise_for_error()
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\err.py", line 154, in raise_mysql_exception
+    raise errorclass(errno, errval, sqlstate=sqlstate)
+pymysql.err.ProgrammingError: (1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+
+======================================================================
+ERROR: test_member_submits_only_owner_can_activate (test_simple_knowledge.SimpleKnowledge.test_member_submits_only_owner_can_activate)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\tests\test_simple_knowledge.py", line 70, in test_member_submits_only_owner_can_activate
+    self.assertNotIn(kid,{x['id'] for x in load_retrievable_items('u_wang')})
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\knowledge_db.py", line 66, in load_retrievable_items
+    release = published(user_id, space)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 81, in published
+    return read(space, store.head(space))
+                       ^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\wiki_release_store.py", line 16, in head
+    rows = query('SELECT release_id FROM wiki_release_heads WHERE space_id=%s', (space,))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\store\mysql_client.py", line 74, in query
+    cur.execute(sql, params)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\cursors.py", line 170, in execute
+    result = self._query(query)
+             ^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\cursors.py", line 335, in _query
+    conn.query(q)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 591, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 867, in _read_query_result
+    result.read()
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 1300, in read
+    first_packet = self.connection._read_packet()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 820, in _read_packet
+    packet.raise_for_error()
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\err.py", line 154, in raise_mysql_exception
+    raise errorclass(errno, errval, sqlstate=sqlstate)
+pymysql.err.ProgrammingError: (1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+
+======================================================================
+ERROR: test_source_disable_and_wiki_graph (test_simple_knowledge.SimpleKnowledge.test_source_disable_and_wiki_graph)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\tests\test_simple_knowledge.py", line 154, in test_source_disable_and_wiki_graph
+    graph=self.client.get('/api/wiki/space_jia/graph',params={'topic':self.title},headers=headers)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\httpx\_client.py", line 1053, in get
+    return self.request(
+           ^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\testclient.py", line 518, in request
+    return super().request(
+           ^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\httpx\_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\httpx\_client.py", line 928, in send
+    raise exc
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\httpx\_client.py", line 922, in send
+    response.read()
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\httpx\_models.py", line 881, in read
+    self._content = b"".join(self.iter_bytes())
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\httpx\_models.py", line 897, in iter_bytes
+    for raw_bytes in self.iter_raw():
+                     ^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\httpx\_models.py", line 951, in iter_raw
+    for raw_stream_bytes in self.stream:
+                            ^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\httpx\_client.py", line 153, in __iter__
+    for chunk in self._stream:
+                 ^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\testclient.py", line 384, in iter_body
+    exit_stack.close()
+  File "C:\Users\frh\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 618, in close
+    self.__exit__(None, None, None)
+  File "C:\Users\frh\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 610, in __exit__
+    raise exc_details[1]
+  File "C:\Users\frh\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 595, in __exit__
+    if cb(*exc_details):
+       ^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\testclient.py", line 399, in close_app
+    raise exception
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\anyio\from_thread.py", line 272, in _call_func
+    retval = await retval_or_awaitable
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\testclient.py", line 366, in run_app
+    await self.app(scope, receive, send)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\fastapi\applications.py", line 1194, in __call__
+    await super().__call__(scope, receive, send)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\fastapi\telemetry\_asgi.py", line 151, in __call__
+    await self.app(scope, receive, send)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\middleware\base.py", line 203, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\controller\server.py", line 547, in reject_obsolete_date_options
+    return await call_next(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\middleware\base.py", line 179, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\middleware\base.py", line 149, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\fastapi\routing.py", line 2811, in app
+    await route.handle(scope, receive, send)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\fastapi\routing.py", line 1330, in handle
+    await super().handle(scope, receive, send)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\routing.py", line 289, in handle
+    await self.app(scope, receive, send)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\fastapi\routing.py", line 166, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\fastapi\routing.py", line 152, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\fastapi\routing.py", line 745, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\fastapi\routing.py", line 374, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\fastapi\telemetry\_api.py", line 244, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\controller\server.py", line 309, in wiki_graph
+    data = read_wiki_graph(_identity(x_user_id), space_id, as_of_date,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\wiki.py", line 60, in read_wiki_graph
+    items = load_retrievable_items(user)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\knowledge_db.py", line 66, in load_retrievable_items
+    release = published(user_id, space)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 81, in published
+    return read(space, store.head(space))
+                       ^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\wiki_release_store.py", line 16, in head
+    rows = query('SELECT release_id FROM wiki_release_heads WHERE space_id=%s', (space,))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\store\mysql_client.py", line 74, in query
+    cur.execute(sql, params)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\cursors.py", line 170, in execute
+    result = self._query(query)
+             ^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\cursors.py", line 335, in _query
+    conn.query(q)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 591, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 867, in _read_query_result
+    result.read()
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 1300, in read
+    first_packet = self.connection._read_packet()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 820, in _read_packet
+    packet.raise_for_error()
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\err.py", line 154, in raise_mysql_exception
+    raise errorclass(errno, errval, sqlstate=sqlstate)
+pymysql.err.ProgrammingError: (1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+
+======================================================================
+ERROR: test_withdrawn_id_not_reintroduced_by_stale_index (test_simple_knowledge.SimpleKnowledge.test_withdrawn_id_not_reintroduced_by_stale_index)
+P0 撤回一致性：撤回后 MySQL 白名单立即收缩，向量路拿不到旧 ID。
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\tests\test_simple_knowledge.py", line 169, in test_withdrawn_id_not_reintroduced_by_stale_index
+    before={x['id'] for x in load_retrievable_items('u_wang')}
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\knowledge_db.py", line 66, in load_retrievable_items
+    release = published(user_id, space)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 81, in published
+    return read(space, store.head(space))
+                       ^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\wiki_release_store.py", line 16, in head
+    rows = query('SELECT release_id FROM wiki_release_heads WHERE space_id=%s', (space,))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\store\mysql_client.py", line 74, in query
+    cur.execute(sql, params)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\cursors.py", line 170, in execute
+    result = self._query(query)
+             ^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\cursors.py", line 335, in _query
+    conn.query(q)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 591, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 867, in _read_query_result
+    result.read()
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 1300, in read
+    first_packet = self.connection._read_packet()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 820, in _read_packet
+    packet.raise_for_error()
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\err.py", line 154, in raise_mysql_exception
+    raise errorclass(errno, errval, sqlstate=sqlstate)
+pymysql.err.ProgrammingError: (1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+
+======================================================================
+ERROR: test_host_recheck_drops_withdrawn_or_foreign_id (test_tool_capability.ToolCapabilityTest.test_host_recheck_drops_withdrawn_or_foreign_id)
+插件返回脏候选（不存在 ID）时被宿主剔除，不进证据。
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\tests\test_tool_capability.py", line 49, in test_host_recheck_drops_withdrawn_or_foreign_id
+    live = load_retrievable_items("u_wang")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\knowledge_db.py", line 66, in load_retrievable_items
+    release = published(user_id, space)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 81, in published
+    return read(space, store.head(space))
+                       ^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\wiki_release_store.py", line 16, in head
+    rows = query('SELECT release_id FROM wiki_release_heads WHERE space_id=%s', (space,))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\store\mysql_client.py", line 74, in query
+    cur.execute(sql, params)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\cursors.py", line 170, in execute
+    result = self._query(query)
+             ^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\cursors.py", line 335, in _query
+    conn.query(q)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 591, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 867, in _read_query_result
+    result.read()
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 1300, in read
+    first_packet = self.connection._read_packet()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\connections.py", line 820, in _read_packet
+    packet.raise_for_error()
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+  File "D:\harmes\byte-challenge\.venv\Lib\site-packages\pymysql\err.py", line 154, in raise_mysql_exception
+    raise errorclass(errno, errval, sqlstate=sqlstate)
+pymysql.err.ProgrammingError: (1146, "Table 'team_knowledge_demo.wiki_release_heads' doesn't exist")
+
+======================================================================
+ERROR: test_explicit_reference_survives (test_wiki_graph_fix.WikiGraphFix.test_explicit_reference_survives)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\tests\test_wiki_graph_fix.py", line 25, in test_explicit_reference_survives
+    book=wiki.build_pages('u','space_bing',include_inactive=False)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\wiki_knowledge.py", line 64, in build_pages
+    return overlay(book, user, space_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 85, in overlay
+    compiled = published(user, space)
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 80, in published
+    authorize(project, user)
+  File "D:\harmes\byte-challenge\app\service\knowledge_db.py", line 19, in authorize
+    if role is None or (owner and role!='owner'):raise ApiError(403,'无该项目操作权限')
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app.service.member_service.ApiError: 无该项目操作权限
+
+======================================================================
+ERROR: test_inactive_visible_but_not_retrieved (test_wiki_graph_fix.WikiGraphFix.test_inactive_visible_but_not_retrieved)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\tests\test_wiki_graph_fix.py", line 32, in test_inactive_visible_but_not_retrieved
+    book=wiki.build_pages('u','space_bing')
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\wiki_knowledge.py", line 64, in build_pages
+    return overlay(book, user, space_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 85, in overlay
+    compiled = published(user, space)
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 80, in published
+    authorize(project, user)
+  File "D:\harmes\byte-challenge\app\service\knowledge_db.py", line 19, in authorize
+    if role is None or (owner and role!='owner'):raise ApiError(403,'无该项目操作权限')
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app.service.member_service.ApiError: 无该项目操作权限
+
+======================================================================
+ERROR: test_template_titles_do_not_connect (test_wiki_graph_fix.WikiGraphFix.test_template_titles_do_not_connect)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\tests\test_wiki_graph_fix.py", line 16, in test_template_titles_do_not_connect
+    book=wiki.build_pages('u','space_bing',include_inactive=False)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\wiki_knowledge.py", line 64, in build_pages
+    return overlay(book, user, space_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 85, in overlay
+    compiled = published(user, space)
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 80, in published
+    authorize(project, user)
+  File "D:\harmes\byte-challenge\app\service\knowledge_db.py", line 19, in authorize
+    if role is None or (owner and role!='owner'):raise ApiError(403,'无该项目操作权限')
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app.service.member_service.ApiError: 无该项目操作权限
+
+======================================================================
+ERROR: test_applicability_and_other_project_excluded (test_wiki_knowledge.WikiKnowledgeTests.test_applicability_and_other_project_excluded)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\tests\test_wiki_knowledge.py", line 55, in test_applicability_and_other_project_excluded
+    self.assertEqual([r['id'] for p in self.book()['pages'] for r in p['evidence']],['V-one'])
+                                       ^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\tests\test_wiki_knowledge.py", line 32, in book
+    return wiki.build_pages('reader', 'space_jia', date(2026,11,30), include_inactive=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\wiki_knowledge.py", line 64, in build_pages
+    return overlay(book, user, space_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 85, in overlay
+    compiled = published(user, space)
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 80, in published
+    authorize(project, user)
+  File "D:\harmes\byte-challenge\app\service\knowledge_db.py", line 19, in authorize
+    if role is None or (owner and role!='owner'):raise ApiError(403,'无该项目操作权限')
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app.service.member_service.ApiError: 无该项目操作权限
+
+======================================================================
+ERROR: test_current_activation_not_legacy_dates (test_wiki_knowledge.WikiKnowledgeTests.test_current_activation_not_legacy_dates)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\tests\test_wiki_knowledge.py", line 45, in test_current_activation_not_legacy_dates
+    page=self.book()['pages'][0]
+         ^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\tests\test_wiki_knowledge.py", line 32, in book
+    return wiki.build_pages('reader', 'space_jia', date(2026,11,30), include_inactive=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\wiki_knowledge.py", line 64, in build_pages
+    return overlay(book, user, space_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 85, in overlay
+    compiled = published(user, space)
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 80, in published
+    authorize(project, user)
+  File "D:\harmes\byte-challenge\app\service\knowledge_db.py", line 19, in authorize
+    if role is None or (owner and role!='owner'):raise ApiError(403,'无该项目操作权限')
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app.service.member_service.ApiError: 无该项目操作权限
+
+======================================================================
+ERROR: test_graph_limit_no_dangling_edges (test_wiki_knowledge.WikiKnowledgeTests.test_graph_limit_no_dangling_edges)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\tests\test_wiki_knowledge.py", line 68, in test_graph_limit_no_dangling_edges
+    graph=wiki.knowledge_graph(self.book(),limit=1)
+                               ^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\tests\test_wiki_knowledge.py", line 32, in book
+    return wiki.build_pages('reader', 'space_jia', date(2026,11,30), include_inactive=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\wiki_knowledge.py", line 64, in build_pages
+    return overlay(book, user, space_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 85, in overlay
+    compiled = published(user, space)
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 80, in published
+    authorize(project, user)
+  File "D:\harmes\byte-challenge\app\service\knowledge_db.py", line 19, in authorize
+    if role is None or (owner and role!='owner'):raise ApiError(403,'无该项目操作权限')
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app.service.member_service.ApiError: 无该项目操作权限
+
+======================================================================
+ERROR: test_hot_topic_not_zero_recall_under_budget (test_wiki_knowledge.WikiKnowledgeTests.test_hot_topic_not_zero_recall_under_budget)
+P0 回归：同主题多条超总预算时，按证据粒度装入，相关条目进前列且留舍弃痕迹。
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\tests\test_wiki_knowledge.py", line 123, in test_hot_topic_not_zero_recall_under_budget
+    result=wiki.search_pages('reader','proj_jia','目标限额是多少','2026-11-30')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\wiki_knowledge.py", line 76, in search_pages
+    book = build_pages(user, space['space_id'], date.fromisoformat(as_of), include_inactive=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\wiki_knowledge.py", line 64, in build_pages
+    return overlay(book, user, space_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 85, in overlay
+    compiled = published(user, space)
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 80, in published
+    authorize(project, user)
+  File "D:\harmes\byte-challenge\app\service\knowledge_db.py", line 19, in authorize
+    if role is None or (owner and role!='owner'):raise ApiError(403,'无该项目操作权限')
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app.service.member_service.ApiError: 无该项目操作权限
+
+======================================================================
+ERROR: test_navigation_covers_distinct_facets_not_similar_noise (test_wiki_knowledge.WikiKnowledgeTests.test_navigation_covers_distinct_facets_not_similar_noise)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\tests\test_wiki_knowledge.py", line 92, in test_navigation_covers_distinct_facets_not_similar_noise
+    result=wiki.search_pages('reader','proj_jia','星港普通活动提审期限是几天','2026-11-30')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\wiki_knowledge.py", line 76, in search_pages
+    book = build_pages(user, space['space_id'], date.fromisoformat(as_of), include_inactive=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\wiki_knowledge.py", line 64, in build_pages
+    return overlay(book, user, space_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 85, in overlay
+    compiled = published(user, space)
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 80, in published
+    authorize(project, user)
+  File "D:\harmes\byte-challenge\app\service\knowledge_db.py", line 19, in authorize
+    if role is None or (owner and role!='owner'):raise ApiError(403,'无该项目操作权限')
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app.service.member_service.ApiError: 无该项目操作权限
+
+======================================================================
+ERROR: test_navigation_current_evidence_and_budget (test_wiki_knowledge.WikiKnowledgeTests.test_navigation_current_evidence_and_budget)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\tests\test_wiki_knowledge.py", line 73, in test_navigation_current_evidence_and_budget
+    result=wiki.search_pages('reader','proj_jia','预算是多少','2026-11-30')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\wiki_knowledge.py", line 76, in search_pages
+    book = build_pages(user, space['space_id'], date.fromisoformat(as_of), include_inactive=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\wiki_knowledge.py", line 64, in build_pages
+    return overlay(book, user, space_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 85, in overlay
+    compiled = published(user, space)
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 80, in published
+    authorize(project, user)
+  File "D:\harmes\byte-challenge\app\service\knowledge_db.py", line 19, in authorize
+    if role is None or (owner and role!='owner'):raise ApiError(403,'无该项目操作权限')
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app.service.member_service.ApiError: 无该项目操作权限
+
+======================================================================
+ERROR: test_public_space_search_uses_general_mapping (test_wiki_knowledge.WikiKnowledgeTests.test_public_space_search_uses_general_mapping)
+公共空间 project_id=None，问答层必须按 general 命中同一空间。
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\tests\test_wiki_knowledge.py", line 110, in test_public_space_search_uses_general_mapping
+    book = self.book()
+           ^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\tests\test_wiki_knowledge.py", line 32, in book
+    return wiki.build_pages('reader', 'space_jia', date(2026,11,30), include_inactive=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\wiki_knowledge.py", line 64, in build_pages
+    return overlay(book, user, space_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 85, in overlay
+    compiled = published(user, space)
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 80, in published
+    authorize(project, user)
+  File "D:\harmes\byte-challenge\app\service\knowledge_db.py", line 19, in authorize
+    if role is None or (owner and role!='owner'):raise ApiError(403,'无该项目操作权限')
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app.service.member_service.ApiError: 无该项目操作权限
+
+======================================================================
+ERROR: test_question_dates_do_not_create_future_versions (test_wiki_knowledge.WikiKnowledgeTests.test_question_dates_do_not_create_future_versions)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\tests\test_wiki_knowledge.py", line 100, in test_question_dates_do_not_create_future_versions
+    result=wiki.search_pages('reader','proj_jia','当前和12月1日起预算分别多少','2026-11-30')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\wiki_knowledge.py", line 76, in search_pages
+    book = build_pages(user, space['space_id'], date.fromisoformat(as_of), include_inactive=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\wiki_knowledge.py", line 64, in build_pages
+    return overlay(book, user, space_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 85, in overlay
+    compiled = published(user, space)
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 80, in published
+    authorize(project, user)
+  File "D:\harmes\byte-challenge\app\service\knowledge_db.py", line 19, in authorize
+    if role is None or (owner and role!='owner'):raise ApiError(403,'无该项目操作权限')
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app.service.member_service.ApiError: 无该项目操作权限
+
+======================================================================
+ERROR: test_removed_source_disappears_without_rebuild (test_wiki_knowledge.WikiKnowledgeTests.test_removed_source_disappears_without_rebuild)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\tests\test_wiki_knowledge.py", line 81, in test_removed_source_disappears_without_rebuild
+    pid=self.book()['pages'][0]['id'];self.loader.return_value=[]
+        ^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\tests\test_wiki_knowledge.py", line 32, in book
+    return wiki.build_pages('reader', 'space_jia', date(2026,11,30), include_inactive=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\wiki_knowledge.py", line 64, in build_pages
+    return overlay(book, user, space_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 85, in overlay
+    compiled = published(user, space)
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 80, in published
+    authorize(project, user)
+  File "D:\harmes\byte-challenge\app\service\knowledge_db.py", line 19, in authorize
+    if role is None or (owner and role!='owner'):raise ApiError(403,'无该项目操作权限')
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app.service.member_service.ApiError: 无该项目操作权限
+
+======================================================================
+ERROR: test_shared_source_and_links (test_wiki_knowledge.WikiKnowledgeTests.test_shared_source_and_links)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\tests\test_wiki_knowledge.py", line 59, in test_shared_source_and_links
+    graph=wiki.knowledge_graph(self.book())
+                               ^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\tests\test_wiki_knowledge.py", line 32, in book
+    return wiki.build_pages('reader', 'space_jia', date(2026,11,30), include_inactive=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\wiki_knowledge.py", line 64, in build_pages
+    return overlay(book, user, space_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 85, in overlay
+    compiled = published(user, space)
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 80, in published
+    authorize(project, user)
+  File "D:\harmes\byte-challenge\app\service\knowledge_db.py", line 19, in authorize
+    if role is None or (owner and role!='owner'):raise ApiError(403,'无该项目操作权限')
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app.service.member_service.ApiError: 无该项目操作权限
+
+======================================================================
+ERROR: test_synthesis_caches_and_invalidates (test_wiki_knowledge.WikiKnowledgeTests.test_synthesis_caches_and_invalidates)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\tests\test_wiki_knowledge.py", line 133, in test_synthesis_caches_and_invalidates
+    pid=self.book()['pages'][0]['id']
+        ^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\tests\test_wiki_knowledge.py", line 32, in book
+    return wiki.build_pages('reader', 'space_jia', date(2026,11,30), include_inactive=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\wiki_knowledge.py", line 64, in build_pages
+    return overlay(book, user, space_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 85, in overlay
+    compiled = published(user, space)
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 80, in published
+    authorize(project, user)
+  File "D:\harmes\byte-challenge\app\service\knowledge_db.py", line 19, in authorize
+    if role is None or (owner and role!='owner'):raise ApiError(403,'无该项目操作权限')
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app.service.member_service.ApiError: 无该项目操作权限
+
+======================================================================
+ERROR: test_withdraw_during_model_call (test_wiki_knowledge.WikiKnowledgeTests.test_withdraw_during_model_call)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\tests\test_wiki_knowledge.py", line 149, in test_withdraw_during_model_call
+    pid=self.book()['pages'][0]['id']
+        ^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\tests\test_wiki_knowledge.py", line 32, in book
+    return wiki.build_pages('reader', 'space_jia', date(2026,11,30), include_inactive=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\wiki_knowledge.py", line 64, in build_pages
+    return overlay(book, user, space_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 85, in overlay
+    compiled = published(user, space)
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harmes\byte-challenge\app\service\compiled_wiki.py", line 80, in published
+    authorize(project, user)
+  File "D:\harmes\byte-challenge\app\service\knowledge_db.py", line 19, in authorize
+    if role is None or (owner and role!='owner'):raise ApiError(403,'无该项目操作权限')
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app.service.member_service.ApiError: 无该项目操作权限
+
+======================================================================
+FAIL: test_governed_answer_with_tool_trace (test_harness.HarnessControlLiveTests.test_governed_answer_with_tool_trace)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\tests\test_harness.py", line 147, in test_governed_answer_with_tool_trace
+    self.assertTrue(out["evidence_ids"], "应检索到证据")
+AssertionError: [] is not true : 应检索到证据
+
+======================================================================
+FAIL: test_wiki_backend_in_trace (test_harness.HarnessControlLiveTests.test_wiki_backend_in_trace)
+主题导航：主链先读 Wiki，证据仍受原裁决约束。
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\tests\test_harness.py", line 237, in test_wiki_backend_in_trace
+    self.assertTrue(searches)
+AssertionError: [] is not true
+
+======================================================================
+FAIL: test_chat_uses_only_active_knowledge_with_document_reference (test_simple_knowledge.SimpleKnowledge.test_chat_uses_only_active_knowledge_with_document_reference)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\tests\test_simple_knowledge.py", line 217, in test_chat_uses_only_active_knowledge_with_document_reference
+    self.assertIn(kid,d['evidence_ids'],d)
+AssertionError: 'V-e5b9e2ec' not found in [] : {'question': '甲项目霜桥验收限额322a82是多少？', 'space_id': 'space_jia', 'resolved_question': '甲项目霜桥验收限额322a82是多少？', 'reply': '需要澄清：当前生效知识库中没有与该项目相关的证据，无法可靠回答。请说明具体规则出处。', 'backend': 'llm:qwen-flash(clarify)', 'asked_project': 'proj_jia', 'scenario': 'normal', 'source': 'mysql', 'retrieval_backend': 'keyword', 'as_of_date': '2026-12-02', 'evidence_ids': [], 'evidence': [], 'pending_related': [], 'filtered_out': [], 'clarify_reason': '当前生效知识库中没有与该项目相关的证据，无法可靠回答。请说明具体规则出处。', 'verdict': 'no_evidence', 'reason': '当前生效知识库中没有与该项目相关的证据，无法可靠回答。请说明具体规则出处。', 'retryable': True, 'missing_aspects': [], 'tool_results': [{'name': 'wiki_search', 'capability': '', 'ok': False, 'data': None, 'error': '(1146, "Table \'team_knowledge_demo.wiki_release_heads\' doesn\'t exist")', 'error_type': 'ProgrammingError', 'retryable': True, 'duration_ms': 39, 'arguments': {'question': '甲项目霜桥验收限额322a82是多少？', 'user_id': 'u_wang', 'project': 'proj_jia', 'as_of_date': '2026-12-02'}}, {'name': 'knowledge_search', 'capability': '', 'ok': False, 'data': None, 'error': '(1146, "Table \'team_knowledge_demo.wiki_release_heads\' doesn\'t exist")', 'error_type': 'ProgrammingError', 'retryable': True, 'duration_ms': 4, 'arguments': {'question': '甲项目霜桥验收限额322a82是多少？', 'user_id': 'u_wang', 'project': 'proj_jia', 'as_of_date': '2026-12-02'}}], 'rounds': 2, 'replanned': True, 'intent': 'rule_query', 'skill': '', 'session_inherited': False, 'project_via_llm': False, 'trace_path': 'D:\\harmes\\byte-challenge\\runs\\traces\\http-08eb3048b2424375bffc3cf216da19ec.json'}
+
+======================================================================
+FAIL: test_selected_space_real_storage_isolation (test_simple_knowledge.SimpleKnowledge.test_selected_space_real_storage_isolation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\harmes\byte-challenge\tests\test_simple_knowledge.py", line 241, in test_selected_space_real_storage_isolation
+    self.assertIn(expected,d['evidence_ids'],d)
+AssertionError: 'V-ca3111d0' not found in [] : {'question': '霜桥验收限额20d15f是多少？', 'space_id': 'space_jia', 'resolved_question': '霜桥验收限额20d15f是多少？', 'reply': '需要澄清：当前生效知识库中没有与该项目相关的证据，无法可靠回答。请说明具体规则出处。', 'backend': 'llm:qwen-flash(clarify)', 'asked_project': 'proj_jia', 'scenario': 'normal', 'source': 'mysql', 'retrieval_backend': 'keyword', 'as_of_date': '2026-12-02', 'evidence_ids': [], 'evidence': [], 'pending_related': [], 'filtered_out': [], 'clarify_reason': '当前生效知识库中没有与该项目相关的证据，无法可靠回答。请说明具体规则出处。', 'verdict': 'no_evidence', 'reason': '当前生效知识库中没有与该项目相关的证据，无法可靠回答。请说明具体规则出处。', 'retryable': True, 'missing_aspects': [], 'tool_results': [{'name': 'wiki_search', 'capability': '', 'ok': False, 'data': None, 'error': '(1146, "Table \'team_knowledge_demo.wiki_release_heads\' doesn\'t exist")', 'error_type': 'ProgrammingError', 'retryable': True, 'duration_ms': 7, 'arguments': {'question': '霜桥验收限额20d15f是多少？', 'user_id': 'u_wang', 'project': 'proj_jia', 'as_of_date': '2026-12-02'}}, {'name': 'knowledge_search', 'capability': '', 'ok': False, 'data': None, 'error': '(1146, "Table \'team_knowledge_demo.wiki_release_heads\' doesn\'t exist")', 'error_type': 'ProgrammingError', 'retryable': True, 'duration_ms': 5, 'arguments': {'question': '霜桥验收限额20d15f是多少？', 'user_id': 'u_wang', 'project': 'proj_jia', 'as_of_date': '2026-12-02'}}], 'rounds': 2, 'replanned': True, 'intent': 'rule_query', 'skill': '', 'session_inherited': False, 'project_via_llm': False, 'trace_path': 'D:\\harmes\\byte-challenge\\runs\\traces\\http-01ae42a348694268b6c384bc2a41eb9b.json'}
+
+----------------------------------------------------------------------
+Ran 130 tests in 17.640s
+
+FAILED (failures=4, errors=25)

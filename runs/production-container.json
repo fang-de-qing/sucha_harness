@@ -1,0 +1,19 @@
+{
+  "实例": {
+    "uid": 10001,
+    "live": 200,
+    "ready": 503,
+    "anonymous": 401,
+    "spoof": 403,
+    "admin": 404,
+    "root_writable": false
+  },
+  "镜像": "sha256:bc94ae2f5cdf72b0c24cc982f95ec7d297b958c0b2b1166333ac3c0af4eb5035",
+  "只读根": true,
+  "内部网络": true,
+  "全部能力移除": true,
+  "禁止提权": true,
+  "进程上限": 96,
+  "内存MiB": 512,
+  "CPU配额": 1
+}

@@ -1,0 +1,168 @@
+{
+  "note": "夹具/替身审计；模型输入只在内存捕获，报告仅记命中计数",
+  "secret_mark": "TRACE-AUDIT-UNVISIBLE-7Q",
+  "scenarios": {
+    "fact": {
+      "trace_id": "trace-audit-F-01-fact-1",
+      "root_trace_id": "777d7c5fc4784d60b6d5802c97290dd4",
+      "span_names": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "llm"
+      ],
+      "usage_covered": 1.0,
+      "missing_usage_spans": [],
+      "backend": "llm:qwen-flash(guard:refs)"
+    },
+    "clarify_followup": {
+      "first": {
+        "trace_id": "4b0afd691717417c8f0f7138c09ad93f",
+        "options": [
+          "SRC-JIA-M01",
+          "SRC-JIA-M02"
+        ]
+      },
+      "second": {
+        "trace_id": "713c57d46a584f4e9d1c5a56d902a37f",
+        "prev_trace_id": "4b0afd691717417c8f0f7138c09ad93f",
+        "selected": "SRC-JIA-M02"
+      },
+      "conversation_keys": [
+        "qa:u_jia:space_jia:clarify-turn",
+        "qa:u_jia:space_jia:clarify-turn"
+      ],
+      "merged": false
+    },
+    "reader": {
+      "reader_trace": [
+        {
+          "step": 1,
+          "delegated": true,
+          "need_more": true,
+          "consumed": [
+            "KB-RD-001"
+          ],
+          "stop_reason": "跨段指代未消解，申请同一来源下一页"
+        },
+        {
+          "step": 2,
+          "delegated": false,
+          "need_more": false,
+          "consumed": [
+            "KB-RD-002"
+          ],
+          "stop_reason": "本页已覆盖议题或来源无后续获准片段"
+        }
+      ],
+      "reader_result": {
+        "delegated": true,
+        "consumed": [
+          "KB-RD-001",
+          "KB-RD-002"
+        ],
+        "missing": [],
+        "stop_reason": "跨段指代已消解",
+        "steps": 2
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.read_next",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "budget": [
+        {
+          "page": 1,
+          "budget_steps_left": 3,
+          "returned_refs": null,
+          "stop_reason": "跨段指代未消解，申请同一来源下一页"
+        },
+        {
+          "page": 2,
+          "budget_steps_left": 2,
+          "returned_refs": null,
+          "stop_reason": "本页已覆盖议题或来源无后续获准片段"
+        }
+      ]
+    },
+    "model_timeout": {
+      "backend": "fallback(llm-error)->rule",
+      "usage_missing": 1,
+      "missing_usage_spans": [
+        "llm"
+      ],
+      "failed_spans": [
+        "llm"
+      ]
+    },
+    "confirm": {
+      "receipts": 1,
+      "rounds": [
+        {
+          "confirmation_id": "RECEIPT-1",
+          "spans": [
+            "side_effect.confirm"
+          ],
+          "idempotency": [
+            "b4cc64a5ca4b"
+          ]
+        },
+        {
+          "confirmation_id": null,
+          "spans": [
+            "side_effect.confirm"
+          ],
+          "idempotency": [
+            "b4cc64a5ca4b"
+          ]
+        }
+      ],
+      "substitute": "submit 为内存替身；幂等由一次性 exchange_prompt 保证"
+    },
+    "isolation": {
+      "evidence_ids": [],
+      "leak_in_model_input": 0,
+      "leak_in_reply": 0,
+      "leak_in_trace": 0,
+      "marks_checked": 3
+    },
+    "concurrency": [
+      {
+        "trace_id": "ce8aa924fb1d4adfb0f2e16b0859ffea",
+        "inside": "ce8aa924fb1d4adfb0f2e16b0859ffea",
+        "matched": true,
+        "answer_chars": 53
+      },
+      {
+        "trace_id": "5258039872344d668602c0a4b6d70a3f",
+        "inside": "5258039872344d668602c0a4b6d70a3f",
+        "matched": true,
+        "answer_chars": 39
+      }
+    ]
+  },
+  "leak_counts": {
+    "model_input": 0,
+    "final_answer": 0,
+    "runtime_logs": 0,
+    "trace_payload": 0
+  },
+  "checks": {
+    "fact_root_to_tool_chain": true,
+    "usage_reported": true,
+    "cross_turn_linked": true,
+    "reader_spans_present": true,
+    "timeout_missing_usage": true,
+    "confirm_once": true,
+    "concurrency_isolated": true,
+    "no_secret_leak": true
+  },
+  "passed": 8,
+  "total": 8
+}

@@ -1,0 +1,285 @@
+D:\harmes\byte-challenge\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+{
+  "向量调用次数": 0,
+  "模式": "Wiki主题检索及正文关键词补查",
+  "业务数据已回滚": true,
+  "通过": 7,
+  "总数": 7,
+  "结果": [
+    {
+      "阶段": "上传后未激活",
+      "回答": "需要澄清：缺乏与所问条款直接相关的正式规则；经验或进展不能代替制度，请负责人补充依据。",
+      "通过": true
+    },
+    {
+      "阶段": "负责人激活",
+      "回答": "甲项目流萤试点限额0f65f为731万元。 [V-602ccd22]",
+      "后端": "llm:qwen-flash",
+      "通过": true
+    },
+    {
+      "阶段": "成员反馈",
+      "反馈": {
+        "id": "9241088f51554720a5878eed5243d0d0",
+        "project": "proj_jia",
+        "user_id": "u_wang",
+        "run_id": "http-f8e0db1e849941aa94c167e80f397370",
+        "space_id": "space_jia",
+        "question": "甲项目流萤试点限额0f65f是多少？",
+        "evidence_ids": [
+          "V-602ccd22"
+        ],
+        "note": "流萤试点限额0f65f为842万元。",
+        "source_type": "feedback",
+        "knowledge_type": "feedback",
+        "status": "pending_review",
+        "created_at": "2026-12-02T20:54:58.823810+00:00",
+        "source_id": "fb-9241088f51554720a5878eed5243d0d0",
+        "knowledge_ids": [
+          "V-1f05cac0"
+        ],
+        "review_status": "candidate"
+      },
+      "通过": true
+    },
+    {
+      "阶段": "原子停旧启新",
+      "回答": "甲项目流萤试点限额0f65f为842万元。 [V-1f05cac0]",
+      "后端": "llm:qwen-flash",
+      "通过": true
+    },
+    {
+      "阶段": "原成员一键回归",
+      "结果": {
+        "feedback": {
+          "id": "9241088f51554720a5878eed5243d0d0",
+          "project": "proj_jia",
+          "user_id": "u_wang",
+          "run_id": "http-f8e0db1e849941aa94c167e80f397370",
+          "space_id": "space_jia",
+          "question": "甲项目流萤试点限额0f65f是多少？",
+          "evidence_ids": [
+            "V-602ccd22"
+          ],
+          "note": "流萤试点限额0f65f为842万元。",
+          "source_type": "feedback",
+          "knowledge_type": "feedback",
+          "status": "resolved",
+          "created_at": "2026-12-02T20:54:58.823810+00:00",
+          "source_id": "fb-9241088f51554720a5878eed5243d0d0",
+          "knowledge_ids": [
+            "V-1f05cac0"
+          ],
+          "review_status": "candidate",
+          "regression_run_id": "regression-562217db449241568bc434788eb169b1",
+          "regression_passed": true,
+          "regression_reply": "甲项目流萤试点限额0f65f为842万元。 [V-1f05cac0]",
+          "regression_evidence_ids": [
+            "V-1f05cac0"
+          ],
+          "regression_by": "u_wang"
+        },
+        "answer": {
+          "question": "甲项目流萤试点限额0f65f是多少？",
+          "space_id": "space_jia",
+          "resolved_question": "甲项目流萤试点限额0f65f是多少？",
+          "wiki_releases": {
+            "space_jia": "db4a15a5958c4ec9ab5b673208a82dd1",
+            "space_team_public": "9042715fac26400eb4c5bf13426066d2",
+            "space_bing": "fde2bd6c948e4300b8fed7faec506352",
+            "space_yi": "56884387020c40b1903be79ca6e68225"
+          },
+          "reply": "甲项目流萤试点限额0f65f为842万元。 [V-1f05cac0]",
+          "backend": "llm:qwen-flash",
+          "asked_project": "proj_jia",
+          "scenario": "normal",
+          "source": "mysql",
+          "retrieval_backend": "wiki",
+          "as_of_date": "2026-12-03",
+          "evidence_ids": [
+            "V-1f05cac0"
+          ],
+          "evidence": [
+            {
+              "id": "V-1f05cac0",
+              "project": "proj_jia",
+              "scope": "project_specific",
+              "topic": "流萤试点限额0f65f",
+              "content": "流萤试点限额0f65f为842万元。",
+              "knowledge_type": "rule",
+              "source_id": "fb-9241088f51554720a5878eed5243d0d0",
+              "source_revision_id": "fb-9241088f51554720a5878eed5243d0d0",
+              "source": "反馈（运行 http-f8e0db1e849941aa94c167e80f397370）",
+              "source_type": "feedback",
+              "document_generated_at": "2026-12-03 04:54:58",
+              "updated_at": "2026-12-03 04:54:58.857527",
+              "active": true,
+              "status": "active",
+              "start": 0,
+              "end": 18,
+              "section_path": "[]",
+              "space_id": "space_jia",
+              "version": "",
+              "supersedes": "",
+              "effective_date": "",
+              "effective_to": "",
+              "created_at": "2026-12-03 04:54:58.857527",
+              "confirmed_by": "",
+              "confirmed_at": "",
+              "tags": [],
+              "applicability_type": "single_project",
+              "applicable_project_id": "proj_jia"
+            }
+          ],
+          "pending_related": [
+            {
+              "id": "V-602ccd22",
+              "project": "proj_jia",
+              "scope": "project_specific",
+              "topic": "流萤试点限额0f65f",
+              "content": "流萤试点限额0f65f为731万元。",
+              "knowledge_type": "rule",
+              "source_id": "0f65f5b6cb7e449f8ab31a48bbed129fa",
+              "source_revision_id": "0f65f5b6cb7e449f8ab31a48bbed129fa",
+              "source": "流萤通知",
+              "source_type": "project_plan",
+              "document_generated_at": "2024-03-10 09:30:00",
+              "updated_at": "2026-12-03 04:54:58.857527",
+              "active": false,
+              "status": "replaced",
+              "start": 0,
+              "end": 18,
+              "section_path": "[]",
+              "space_id": "space_jia",
+              "version": "",
+              "supersedes": "",
+              "effective_date": "",
+              "effective_to": "",
+              "created_at": "2026-12-03 04:54:58.857527",
+              "confirmed_by": "",
+              "confirmed_at": "",
+              "tags": [],
+              "applicability_type": "single_project",
+              "applicable_project_id": "proj_jia",
+              "matched_keywords": [
+                "0f65f",
+                "流萤",
+                "点限",
+                "萤试",
+                "试点",
+                "限额"
+              ],
+              "replaced_by": "V-1f05cac0",
+              "published_at": "2024-03-10 09:30:00"
+            }
+          ],
+          "filtered_out": [],
+          "clarify_reason": "",
+          "verdict": "pass",
+          "reason": "",
+          "retryable": false,
+          "missing_aspects": [],
+          "tool_results": [
+            {
+              "name": "wiki_search",
+              "capability": "retrieval",
+              "ok": true,
+              "data": {
+                "backend": "wiki",
+                "used_backends": [
+                  "wiki"
+                ],
+                "candidates": [
+                  {
+                    "item": {
+                      "id": "V-1f05cac0",
+                      "project": "proj_jia",
+                      "scope": "project_specific",
+                      "topic": "流萤试点限额0f65f",
+                      "content": "流萤试点限额0f65f为842万元。",
+                      "knowledge_type": "rule",
+                      "source_id": "fb-9241088f51554720a5878eed5243d0d0",
+                      "source_revision_id": "fb-9241088f51554720a5878eed5243d0d0",
+                      "source": "反馈（运行 http-f8e0db1e849941aa94c167e80f397370）",
+                      "source_type": "feedback",
+                      "document_generated_at": "2026-12-03 04:54:58",
+                      "updated_at": "2026-12-03 04:54:58.857527",
+                      "active": true,
+                      "status": "active",
+                      "start": 0,
+                      "end": 18,
+                      "section_path": "[]",
+                      "space_id": "space_jia",
+                      "version": "",
+                      "supersedes": "",
+                      "effective_date": "",
+                      "effective_to": "",
+                      "created_at": "2026-12-03 04:54:58.857527",
+                      "confirmed_by": "",
+                      "confirmed_at": "",
+                      "tags": [],
+                      "applicability_type": "single_project",
+                      "applicable_project_id": "proj_jia"
+                    },
+                    "score": 41.77098433126986
+                  }
+                ],
+                "clarification_options": [],
+                "matched_budget_subjects": [],
+                "filtered_out": [],
+                "retrieval_surface": "published_markdown",
+                "pages": [
+                  {
+                    "id": "topic-174991204ab8a001a811ef30",
+                    "title": "流萤试点限额0f65f",
+                    "related": [],
+                    "conflict": false,
+                    "included": [
+                      "V-1f05cac0"
+                    ]
+                  }
+                ],
+                "graph_expansion": [],
+                "dropped": [],
+                "count": 1,
+                "truncated": false
+              },
+              "error": "",
+              "error_type": "",
+              "retryable": false,
+              "duration_ms": 75,
+              "arguments": {
+                "question": "甲项目流萤试点限额0f65f是多少？",
+                "user_id": "u_wang",
+                "project": "proj_jia",
+                "as_of_date": "2026-12-03"
+              }
+            }
+          ],
+          "rounds": 1,
+          "replanned": false,
+          "intent": "rule_query",
+          "skill": "",
+          "session_inherited": false,
+          "project_via_llm": false,
+          "trace_path": "C:\\Users\\frh\\AppData\\Local\\Temp\\tmpw3r83ic4\\traces\\regression-562217db449241568bc434788eb169b1.json"
+        },
+        "passed": true
+      },
+      "通过": true
+    },
+    {
+      "阶段": "乙项目不受甲更新影响",
+      "回答": "乙项目流萤试点限额0f65f为956万元。 [V-401319bd]",
+      "后端": "llm:qwen-flash",
+      "通过": true
+    },
+    {
+      "阶段": "停用来源",
+      "回答": "需要澄清：缺乏与所问条款直接相关的正式规则；经验或进展不能代替制度，请负责人补充依据。",
+      "通过": true
+    }
+  ],
+  "说明": "真实模型与 MySQL，业务数据已回滚"
+}

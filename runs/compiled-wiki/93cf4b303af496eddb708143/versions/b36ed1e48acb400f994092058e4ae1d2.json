@@ -1,0 +1,4427 @@
+{
+  "schema": 2,
+  "space_id": "space_jia",
+  "draft_id": "b36ed1e48acb400f994092058e4ae1d2",
+  "parent": null,
+  "revisions": {
+    "V-02b549db": "b49b6f2e81c9fde338b54ec095efc0614ed9fdda2552a7f4efa70af80bcfa4b9",
+    "V-087883aa": "611a5bdd69c9c3c166f970a6b5a33b7c02777b8dbf7556ccbba36517e1e80fcb",
+    "V-08b90e23": "21eafd3e81dae58895dd8c761c561dd212798f585fd8588562877ad3131a0dc4",
+    "V-0e4ee143": "91a072fbcc50bb3c13ccfb0c8d7405b52551c29126938e6b3223e6a6b69701b0",
+    "V-0e71ce7a": "587013d6ee905813b9092399833dc8c20101b0e9d4e8d97a831463ec06388187",
+    "V-0ece3e26": "10b31b5bab558aa2f071cca808699fdfbfcf4a9491179adfb6221b40dfcbd4e1",
+    "V-121c03a9": "44f243f8297a683661079736e537e9503a6fa9f9d99fda32a4dcf4e2610c0314",
+    "V-14fbfcc2": "14fa67eb6d612e5a5007c19b4e6ab560913e19858b6694c803d9e661fe448bf9",
+    "V-1ea0e34e": "88c32b6f72764696220dcda1ac450fb9e923bef4c2d9c56e6400d03de0e326f0",
+    "V-210749be": "e94a7025fcb2cfd6856549ac7552cb8690ba76556aa29917da768675eb1b7404",
+    "V-215c567b": "f2d7da937cd92ccccaecc8d37e825d62ebca43b28e6f0e10cea4294a6b214669",
+    "V-2344e3fc": "f05c6c2a2fa3af094269a6df8347eb9efec48150b3161022f6059e9c36b4132b",
+    "V-29acde19": "29b71c2e978d19d0ae910e68c56bbc924dc69bb512d106b6d6795f945129ddc3",
+    "V-2d5200a8": "cf2de5715f9d522ce5338d9752edce49c954746453f1ceb73d347a5ea330c862",
+    "V-2dcaa70b": "022b8f898c52ead12cac4329307df73872ad8d85424d2e60515f56a2e3c34067",
+    "V-2fd9f329": "f00d07ccd317efd5a5313fb841a2385a6f8b70bcfd062cc037a342823139469c",
+    "V-34821e85": "1bb71d2544a8bc1182ed17a5c5a2d04153029475f9bdda07e2607354c1374b9b",
+    "V-37f0c97f": "b9370f6fab521afc71986931ad68a552550bbeaa5c32676c847c692fd98b0fe8",
+    "V-382ccb37": "1fdd9c910fc54f44f9fb02588db8956b36ce3b7a47f0ba5c0bc7963e89beecb6",
+    "V-38405138": "0a773e8d1c5a92b4aed564db8c8d6c9005ff3717e19d290fe57cda84aa2f9b8b",
+    "V-3d5a8ab1": "b02a9d683e9981c174d161da5a5be0d8b5c68b2fe3ad39f4f6b35dae70bb09c7",
+    "V-3d943533": "2b0e42cc5e4c8049b59a62d68dac89e07f4e266e8db292524f0bcd470d31d016",
+    "V-3dcdda54": "f507283b7ef8f1c2ddbdf73be3e715c2a9f68bcacd0e6f7116115f15a2975f98",
+    "V-3f567835": "c02866997294ec3a182d8a630610fb2117984a326b601644e0a2a77548750ae2",
+    "V-3fd253d4": "02e02ca879dc5ceb88324d33f48bea48efe1e33ffd1bcfa89d1445028dc11e2a",
+    "V-4368be72": "c4f9bc133a8f00d1ec58823369fd1e623afb831e0f85e86baeb7b320782ed6b8",
+    "V-4462ec38": "cc6d3b67414d00284aa1c64a1c9516178f0c55fcbd54f173ac7695e062d9e4f6",
+    "V-4d8fca22": "d911b2faaf4607dca29e54d59b78bf6df239046864d5e3fc4020bf7779191b7b",
+    "V-52aab6a8": "7a0f8b23096a85280739382d5c070403d75471445a5af0868c0d615f8d9447f8",
+    "V-532ccb39": "a204efdcfb8a2b3cc35c72c41bc6042c1e5eae9c2d6e763493198313995730ca",
+    "V-540c4d87": "d9f3a9daadceb95ccfcc627f096b5624cf4770831005d3c461f168506e576b30",
+    "V-582bc624": "4e9d2f8bf11eb62f107e61a54131c30338171b00983811999ba8b057c950ca68",
+    "V-59cef88e": "1427d59fe77fdc18bc2be6c6942753e89454b90f33294caf12fb1a725fc00c8d",
+    "V-5aa1a76c": "ed2b6fcb7d75bc958d9cb39ff5a2ed38d54a9132c690c48fc20dbaba40433163",
+    "V-5d514b51": "b59cfa7c76fb3c461c599143d6fc5c133b9e742cc4b10d504c83055dfd2835ee",
+    "V-5f5fbfc8": "32ca8549fe5757893443ae192ae735f79cb8909ffb4784744bc6520aa5414260",
+    "V-60520659": "7dc76ae64b9a4a1f0d7e2788961871e5969e9fc3f2093e05ed3bd1ec8c2bb111",
+    "V-61283257": "257c5f0c47809087c03137ecd192e3d2e14749738b37812e454a6a38c2aa37d1",
+    "V-670e06cc": "3f0e410b27eaa9ed52ea1323253254f09505dfbef73606d336ebc00fec804985",
+    "V-6941182c": "eab895dfb279bd72e3571e06dc000567f275efc9259fa59da55f0ca22efb8828",
+    "V-6a35c176": "a1bf3704df377657b77a66bc0cc1397380a6eb4d12b0c14791acbf7504d8621e",
+    "V-6b28876d": "82a746c4119829820aff4fce45f54a284c72db949bada5a36b6ec67082341801",
+    "V-6f11b734": "0a7a22954cc7cc72d408fbb0e272fe955fe067c696edd452b2a96c52df173570",
+    "V-71da56c3": "8d7b954b9c647dda837aa7eaa14e0944dd2b2f757d799bb534aaa7cfa9dcd923",
+    "V-74bc4e72": "9dedede7680988b28ab56966ae067bd3d45c796f9635e3ecaa8af6b8b1b9d0f1",
+    "V-75ec45c9": "4c94e207043ca3447a98e4c7c76a2b18634ee973df35fc0e5699b367bbb956e4",
+    "V-7657caed": "84941319d8093fca7da194feba05ccbf524890d603a9462042129e4db7f11f8e",
+    "V-7db60994": "db3451790b58050ac24b17dc032d00651bdd0137ed40d7872d67fbb55f3f5b34",
+    "V-7dcd28f5": "fd2e0e53d3bdd66a95f56c147332851e911acb3c756744e7bc8c86b93131fb1d",
+    "V-80c49dee": "63106e62f858b847e8664e146f7d140f712939efb9d3d7f0ac2c74d92ee09dc1",
+    "V-82625905": "22fef024115b587a2a5da39d60c49597842446c942a6a18750e036f807b30a3c",
+    "V-83ad8ad5": "7e9c84e35ec17c38a2a477a779a63cf4d7c675c920b080eec1068c160e4e5518",
+    "V-8778212c": "bfffb5d10e060ac1f591606162960b8ef3bde2b265b60c6176395c6365218422",
+    "V-8781e95c": "8192a152184214eb54d58bfd25330a0e89ad4ca6ead63bc70d267d9bebe6ae63",
+    "V-88b5863d": "dbc7dcee3bd16f1823a6742626e5bddfd5b94eebc769cffaad6f8754f85082ac",
+    "V-8a4b29e7": "1d7a909eb933cd1d80ea2b8bb1849c0d5fd3f3f640926010fcb8f6d0abac25af",
+    "V-93d21276": "ee6157a6ca40b118610796c289add0c589f29ed6563bc02a5dab515a14f237ed",
+    "V-95ae768f": "7303ef63d295d52d0f95caa4f8ec4af6c32961171f312e10ae89e8b92c6afe1c",
+    "V-95d674a4": "7015f31cd38be30e1963b55c2d58a421c57c83c8172156b4e38bd3951d815a2c",
+    "V-9cdb1ead": "043751244806ca7abdb03efaa90501ca763ed39b17fd21e097a9ce1ae9bb6920",
+    "V-a08958ac": "4b6e67b27ed977e3ee97e7439b009bebb44e295e7e5d79b6b7bd5272dc015b30",
+    "V-a094d624": "f5facb347bf08658c402b5f5db620fea80aa728ef848c033a69a11d3d9f3b5a6",
+    "V-a34c0a48": "5d53dbe037125b24a3b6c6f96b0dd1f37b9a2a72ccae0d5ae223584fc8650584",
+    "V-a39ee758": "207ebd96ab3abae931f16f8040361f3e8f10e2c523e3946cafb18851c9ecec26",
+    "V-a76e65b2": "b533846c5064d0b4e93a2939ccedcc4dd316a2e1f0affc083d72312c54bdaf92",
+    "V-a9bb983d": "ed2a4aa542961d64049b755b2575786d1eb025140aacac48e8bb88abdf1e7a14",
+    "V-ab66a639": "f8b8ecd82d22d056c988542f0c771d3745364484a099c28526a71179360bb808",
+    "V-af82d569": "6ae4e3dce660cdbe20fe2874b9eb07663e094730cae289c2ef9fe441ecea44fd",
+    "V-afc2c86d": "bf580f2923d9f1e8acd5f2094227bcfac50c30ba998509f191ce9597979bf02c",
+    "V-afcc4afb": "0d05c321ce1477a719279c10084916e7dbe5ed8ab6d750978ede64fe35071f6b",
+    "V-b139b069": "35ef72ac1042683bdbcf96f1945ce0e8be4d36a03f88450b1e5a53155ef3b9bc",
+    "V-b3a77556": "d4da8bd495087ababd9d180734cb184f73806417bc6fefbb839d4098736e85f3",
+    "V-b646f97d": "f5b88a632b0540f67dc5149bc6b52c04d57db6b9e9ea52c01fecef72af0cd983",
+    "V-b87bcd11": "a446ade796bc9619a7aa1b6e8c26bc41178010ad3db65e825358346be508e4ac",
+    "V-b8a0a3ad": "e71cd70d7db4dd2c7314f84f90b6b0ef0b56bd32158446ab28a08b07a4a1e5e3",
+    "V-b9c6541b": "0540b25d4b41b98246ff8789df6c3062a1e5797c4c6d3ca0bde21a8e2b6d1eb4",
+    "V-bc27ea04": "ad2ec0aeaa2f8893f57ed35dd1bb6a6fe7c1bc88c9aba2661fd1c1c34f4acfc8",
+    "V-bc92ad32": "4f456508087355ac37e995bf7a577186466f8d1783c8c32767b3d51b7c5ae1cc",
+    "V-bca01f20": "5d77ec344808a9704c3c8bad64e5edebf15cac30c9bdd9907e59d75ae95b3518",
+    "V-bdb2bfb8": "86a5bfde215f5715f9ae26688ea9a55fe2ae0b14e6a0cd91da3c557e9cf10f94",
+    "V-c50b3a20": "263e7dd2aa7fe4cbcf229731c987f6892c5cc96964f0eb780b7748b5636e7c27",
+    "V-c7b192e4": "ff75dfc76916d3d6326fee3c0aed925e16a702907bfdcedcbf83ca5eaa52947d",
+    "V-c825d7db": "f373702714c021d12c82421e2b2a3a81958232b15aee28cffc2fafbeaa404316",
+    "V-ca8508c7": "49c24ac2ff3ad8eb9667fe07fc22f35a96bd3b3739feb22c20bfac5405e01768",
+    "V-d0821b56": "c75e75f823538d0d8b84785b3968eeb0cf19f2dd6f9a001c414351f81a325027",
+    "V-dd86de91": "f777c3a2e0fc578aebde1d37878ea7ab415f68781c28bac2251f028f4194182c",
+    "V-ea968585": "576ba9eccc6ce914b8408b2c82bb4efdc4b6021e4aed096b4cf2aeed335b7e14",
+    "V-eaae091d": "90e05921f1c66c8864acd77ff6c3c612bf921c36d4b88cde53fe862486932cf2",
+    "V-f4d21a22": "815ed39a89584d5b0ad4f99dad6c149aae7d202f32fad4bfa967be90a362b43c",
+    "V-f9046d40": "52109803524185cc237571dcad5c4b2f14b714861f2542dc77a76745b62a17ce",
+    "V-fb4e342d": "a1b1a7d4b7fb79a512ac3893390425cb6745dab436059868918e4f15a6eff112",
+    "V-fbf44f78": "fd0b2312bb5d5a3245dfaf8ca25896ab78720b3e3eb48d4e6aa367300fb8be20",
+    "V-feb37431": "985ac50121dffd1affed7a8973b4809afe9d1807d046fb51418e8a53cc0d1558",
+    "V-ff3b31b2": "c3a4ed6e03981ce7cbf7c33665fe93fe1c046d4720e4efc42f253298b84ee63f"
+  },
+  "records": {
+    "V-02b549db": {
+      "id": "V-02b549db",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由孙八负责该项，编号 seed1000-0068-17。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 2102,
+      "end": 2135,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-087883aa": {
+      "id": "V-087883aa",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由周九负责该项，编号 seed1000-0068-2。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 286,
+      "end": 318,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-08b90e23": {
+      "id": "V-08b90e23",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目项目方案第0030号",
+      "content": "# 会议安排2\n甲项目方案预算 240 万元，2025-11-11 启动，负责人周九，记录编号 seed1000-0029。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。",
+      "knowledge_type": "operation",
+      "source_id": "seed1000-0029",
+      "source_revision_id": "seed1000-0029",
+      "source": "甲项目项目方案第0030号.md",
+      "source_type": "project_plan",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 271,
+      "end": 535,
+      "section_path": "[\"会议安排2\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-0e4ee143": {
+      "id": "V-0e4ee143",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由孙八负责该项，编号 seed1000-0068-24。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 2963,
+      "end": 2996,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-0e71ce7a": {
+      "id": "V-0e71ce7a",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由张三负责该项，编号 seed1000-0068-13。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 1610,
+      "end": 1643,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-0ece3e26": {
+      "id": "V-0ece3e26",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目历史案例第0100号",
+      "content": "# 风险提示2\n上次甲项目因排期冲突导致延期，教训是提前确认资源，记录编号 seed1000-0099。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。",
+      "knowledge_type": "lesson",
+      "source_id": "seed1000-0099",
+      "source_revision_id": "seed1000-0099",
+      "source": "甲项目历史案例第0100号.md",
+      "source_type": "case",
+      "document_generated_at": "2023-07-31 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 493,
+      "end": 989,
+      "section_path": "[\"风险提示2\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-121c03a9": {
+      "id": "V-121c03a9",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由孙八负责该项，编号 seed1000-0068-29。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 3578,
+      "end": 3611,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-14fbfcc2": {
+      "id": "V-14fbfcc2",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目项目方案第0229号",
+      "content": "# 责任人3\n甲项目方案预算 280 万元，2025-12-25 启动，负责人赵六，记录编号 seed1000-0228。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+      "knowledge_type": "operation",
+      "source_id": "seed1000-0228",
+      "source_revision_id": "seed1000-0228",
+      "source": "甲项目项目方案第0229号.md",
+      "source_type": "project_plan",
+      "document_generated_at": "2025-09-01 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 1287,
+      "end": 1883,
+      "section_path": "[\"责任人3\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-1ea0e34e": {
+      "id": "V-1ea0e34e",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由周九负责该项，编号 seed1000-0068-14。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 1733,
+      "end": 1766,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-210749be": {
+      "id": "V-210749be",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目功能说明第0041号",
+      "content": "# 预算管理2\n产品模块支持甲项目预算查询与结算跟踪，由吴十维护，记录编号 seed1000-0040。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。",
+      "knowledge_type": "rule",
+      "source_id": "seed1000-0040",
+      "source_revision_id": "seed1000-0040",
+      "source": "甲项目功能说明第0041号.md",
+      "source_type": "product_doc",
+      "document_generated_at": "2024-06-24 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 461,
+      "end": 940,
+      "section_path": "[\"预算管理2\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-215c567b": {
+      "id": "V-215c567b",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0009号",
+      "content": "会议决定：由孙八负责该项，编号 seed1000-0008-1。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0008",
+      "source_revision_id": "seed1000-0008",
+      "source": "甲项目会议决议第0009号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2024-12-08 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 166,
+      "end": 198,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-2344e3fc": {
+      "id": "V-2344e3fc",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由李四负责该项，编号 seed1000-0068-19。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 2348,
+      "end": 2381,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-29acde19": {
+      "id": "V-29acde19",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由周九负责该项，编号 seed1000-0068-7。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 881,
+      "end": 913,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-2d5200a8": {
+      "id": "V-2d5200a8",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目功能说明第0105号",
+      "content": "# 风险提示1\n产品模块支持甲项目预算查询与结算跟踪，由王五维护，记录编号 seed1000-0104。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。",
+      "knowledge_type": "rule",
+      "source_id": "seed1000-0104",
+      "source_revision_id": "seed1000-0104",
+      "source": "甲项目功能说明第0105号.md",
+      "source_type": "product_doc",
+      "document_generated_at": "2025-01-03 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 0,
+      "end": 484,
+      "section_path": "[\"风险提示1\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-2dcaa70b": {
+      "id": "V-2dcaa70b",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目项目方案第0229号",
+      "content": "# 结算周期4\n甲项目方案预算 240 万元，2025-04-17 启动，负责人李四，记录编号 seed1000-0228。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+      "knowledge_type": "operation",
+      "source_id": "seed1000-0228",
+      "source_revision_id": "seed1000-0228",
+      "source": "甲项目项目方案第0229号.md",
+      "source_type": "project_plan",
+      "document_generated_at": "2025-09-01 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 1947,
+      "end": 2517,
+      "section_path": "[\"结算周期4\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-2fd9f329": {
+      "id": "V-2fd9f329",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目功能说明第0041号",
+      "content": "# 风险提示1\n产品模块支持甲项目预算查询与结算跟踪，由王五维护，记录编号 seed1000-0040。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+      "knowledge_type": "rule",
+      "source_id": "seed1000-0040",
+      "source_revision_id": "seed1000-0040",
+      "source": "甲项目功能说明第0041号.md",
+      "source_type": "product_doc",
+      "document_generated_at": "2024-06-24 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 0,
+      "end": 459,
+      "section_path": "[\"风险提示1\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-34821e85": {
+      "id": "V-34821e85",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目项目方案第0229号",
+      "content": "执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。",
+      "knowledge_type": "operation",
+      "source_id": "seed1000-0228",
+      "source_revision_id": "seed1000-0228",
+      "source": "甲项目项目方案第0229号.md",
+      "source_type": "project_plan",
+      "document_generated_at": "2025-09-01 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 5770,
+      "end": 5824,
+      "section_path": "[\"责任人9\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-37f0c97f": {
+      "id": "V-37f0c97f",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "投放预算",
+      "content": "甲项目当前投放预算为 180 万元，按季度复核。",
+      "knowledge_type": "uncategorized",
+      "source_id": "rev-cb0f0b0a5fe8",
+      "source_revision_id": "rev-cb0f0b0a5fe8",
+      "source": "甲预算方案v1",
+      "source_type": "product_doc",
+      "document_generated_at": "",
+      "updated_at": "2026-11-27 21:46:18",
+      "active": true,
+      "status": "active",
+      "start": null,
+      "end": null,
+      "section_path": null,
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-27 21:46:18",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-382ccb37": {
+      "id": "V-382ccb37",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目功能说明第0090号",
+      "content": "# 风险提示1\n产品模块支持甲项目预算查询与结算跟踪，由钱七维护，记录编号 seed1000-0089。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+      "knowledge_type": "rule",
+      "source_id": "seed1000-0089",
+      "source_revision_id": "seed1000-0089",
+      "source": "甲项目功能说明第0090号.md",
+      "source_type": "product_doc",
+      "document_generated_at": "2024-08-18 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 0,
+      "end": 397,
+      "section_path": "[\"风险提示1\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-38405138": {
+      "id": "V-38405138",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目历史案例第0100号",
+      "content": "# 执行反馈1\n上次甲项目因排期冲突导致延期，教训是提前确认资源，记录编号 seed1000-0099。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+      "knowledge_type": "lesson",
+      "source_id": "seed1000-0099",
+      "source_revision_id": "seed1000-0099",
+      "source": "甲项目历史案例第0100号.md",
+      "source_type": "case",
+      "document_generated_at": "2023-07-31 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 0,
+      "end": 491,
+      "section_path": "[\"执行反馈1\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-3d5a8ab1": {
+      "id": "V-3d5a8ab1",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0018号",
+      "content": "会议决定：由李四负责该项，编号 seed1000-0017-0。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0017",
+      "source_revision_id": "seed1000-0017",
+      "source": "甲项目会议决议第0018号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2024-06-29 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 47,
+      "end": 79,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-3d943533": {
+      "id": "V-3d943533",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目预算决议第0001号",
+      "content": "决定：同意，由王五执行，编号 seed1000-0000-0。",
+      "knowledge_type": "rule",
+      "source_id": "seed1000-0000",
+      "source_revision_id": "seed1000-0000",
+      "source": "甲项目预算决议第0001号.md",
+      "source_type": "group_chat",
+      "document_generated_at": "2024-07-17 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 40,
+      "end": 71,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-3dcdda54": {
+      "id": "V-3dcdda54",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目项目方案第0096号",
+      "content": "# 项目方案\n甲项目方案预算 260 万元，2025-05-17 启动，负责人王五，记录编号 seed1000-0095。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+      "knowledge_type": "operation",
+      "source_id": "seed1000-0095",
+      "source_revision_id": "seed1000-0095",
+      "source": "甲项目项目方案第0096号.md",
+      "source_type": "project_plan",
+      "document_generated_at": "2025-10-10 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 0,
+      "end": 183,
+      "section_path": "[\"项目方案\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-3f567835": {
+      "id": "V-3f567835",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目预算决议第0014号",
+      "content": "决定：同意，由王五执行，编号 seed1000-0013-0。",
+      "knowledge_type": "rule",
+      "source_id": "seed1000-0013",
+      "source_revision_id": "seed1000-0013",
+      "source": "甲项目预算决议第0014号.md",
+      "source_type": "group_chat",
+      "document_generated_at": "2024-02-02 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 40,
+      "end": 71,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-3fd253d4": {
+      "id": "V-3fd253d4",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由赵六负责该项，编号 seed1000-0068-5。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 643,
+      "end": 675,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-4368be72": {
+      "id": "V-4368be72",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目项目方案第0229号",
+      "content": "范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+      "knowledge_type": "operation",
+      "source_id": "seed1000-0228",
+      "source_revision_id": "seed1000-0228",
+      "source": "甲项目项目方案第0229号.md",
+      "source_type": "project_plan",
+      "document_generated_at": "2025-09-01 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 582,
+      "end": 641,
+      "section_path": "[\"预算管理1\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-4462ec38": {
+      "id": "V-4462ec38",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目功能说明第0024号",
+      "content": "# 预算管理2\n产品模块支持甲项目预算查询与结算跟踪，由李四维护，记录编号 seed1000-0023。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。",
+      "knowledge_type": "rule",
+      "source_id": "seed1000-0023",
+      "source_revision_id": "seed1000-0023",
+      "source": "甲项目功能说明第0024号.md",
+      "source_type": "product_doc",
+      "document_generated_at": "2024-11-15 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 523,
+      "end": 1061,
+      "section_path": "[\"预算管理2\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-4d8fca22": {
+      "id": "V-4d8fca22",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目项目方案第0229号",
+      "content": "范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+      "knowledge_type": "operation",
+      "source_id": "seed1000-0228",
+      "source_revision_id": "seed1000-0228",
+      "source": "甲项目项目方案第0229号.md",
+      "source_type": "project_plan",
+      "document_generated_at": "2025-09-01 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 5131,
+      "end": 5190,
+      "section_path": "[\"会议安排8\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-52aab6a8": {
+      "id": "V-52aab6a8",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目项目方案第0229号",
+      "content": "执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+      "knowledge_type": "operation",
+      "source_id": "seed1000-0228",
+      "source_revision_id": "seed1000-0228",
+      "source": "甲项目项目方案第0229号.md",
+      "source_type": "project_plan",
+      "document_generated_at": "2025-09-01 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 2518,
+      "end": 2579,
+      "section_path": "[\"结算周期4\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-532ccb39": {
+      "id": "V-532ccb39",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目项目方案第0229号",
+      "content": "范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+      "knowledge_type": "operation",
+      "source_id": "seed1000-0228",
+      "source_revision_id": "seed1000-0228",
+      "source": "甲项目项目方案第0229号.md",
+      "source_type": "project_plan",
+      "document_generated_at": "2025-09-01 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 1226,
+      "end": 1285,
+      "section_path": "[\"会议安排2\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-540c4d87": {
+      "id": "V-540c4d87",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目项目方案第0229号",
+      "content": "执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+      "knowledge_type": "operation",
+      "source_id": "seed1000-0228",
+      "source_revision_id": "seed1000-0228",
+      "source": "甲项目项目方案第0229号.md",
+      "source_type": "project_plan",
+      "document_generated_at": "2025-09-01 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 3168,
+      "end": 3229,
+      "section_path": "[\"执行反馈5\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-582bc624": {
+      "id": "V-582bc624",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由张三负责该项，编号 seed1000-0068-3。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 405,
+      "end": 437,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-59cef88e": {
+      "id": "V-59cef88e",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目历史案例第0003号",
+      "content": "# 风险提示2\n上次甲项目因排期冲突导致延期，教训是提前确认资源，记录编号 seed1000-0002。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。",
+      "knowledge_type": "lesson",
+      "source_id": "seed1000-0002",
+      "source_revision_id": "seed1000-0002",
+      "source": "甲项目历史案例第0003号.md",
+      "source_type": "case",
+      "document_generated_at": "2024-02-04 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 247,
+      "end": 485,
+      "section_path": "[\"风险提示2\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-5aa1a76c": {
+      "id": "V-5aa1a76c",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目项目方案第0229号",
+      "content": "执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+      "knowledge_type": "operation",
+      "source_id": "seed1000-0228",
+      "source_revision_id": "seed1000-0228",
+      "source": "甲项目项目方案第0229号.md",
+      "source_type": "project_plan",
+      "document_generated_at": "2025-09-01 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 4482,
+      "end": 4543,
+      "section_path": "[\"预算管理7\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-5d514b51": {
+      "id": "V-5d514b51",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由吴十负责该项，编号 seed1000-0068-20。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 2471,
+      "end": 2504,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-5f5fbfc8": {
+      "id": "V-5f5fbfc8",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目项目方案第0229号",
+      "content": "# 责任人9\n甲项目方案预算 200 万元，2025-08-08 启动，负责人吴十，记录编号 seed1000-0228。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。",
+      "knowledge_type": "operation",
+      "source_id": "seed1000-0228",
+      "source_revision_id": "seed1000-0228",
+      "source": "甲项目项目方案第0229号.md",
+      "source_type": "project_plan",
+      "document_generated_at": "2025-09-01 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 5192,
+      "end": 5769,
+      "section_path": "[\"责任人9\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-60520659": {
+      "id": "V-60520659",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目功能说明第0110号",
+      "content": "# 会议安排3\n产品模块支持甲项目预算查询与结算跟踪，由钱七维护，记录编号 seed1000-0109。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+      "knowledge_type": "rule",
+      "source_id": "seed1000-0109",
+      "source_revision_id": "seed1000-0109",
+      "source": "甲项目功能说明第0110号.md",
+      "source_type": "product_doc",
+      "document_generated_at": "2025-02-23 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 678,
+      "end": 1018,
+      "section_path": "[\"会议安排3\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-61283257": {
+      "id": "V-61283257",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目项目方案第0342号",
+      "content": "# 项目方案\n甲项目方案预算 200 万元，2025-06-25 启动，负责人周九，记录编号 seed1000-0341。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。",
+      "knowledge_type": "operation",
+      "source_id": "seed1000-0341",
+      "source_revision_id": "seed1000-0341",
+      "source": "甲项目项目方案第0342号.md",
+      "source_type": "project_plan",
+      "document_generated_at": "2025-06-28 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 0,
+      "end": 114,
+      "section_path": "[\"项目方案\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-670e06cc": {
+      "id": "V-670e06cc",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目项目方案第0030号",
+      "content": "# 预算管理1\n甲项目方案预算 280 万元，2025-03-18 启动，负责人张三，记录编号 seed1000-0029。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+      "knowledge_type": "operation",
+      "source_id": "seed1000-0029",
+      "source_revision_id": "seed1000-0029",
+      "source": "甲项目项目方案第0030号.md",
+      "source_type": "project_plan",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 0,
+      "end": 269,
+      "section_path": "[\"预算管理1\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-6941182c": {
+      "id": "V-6941182c",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目项目方案第0030号",
+      "content": "# 责任人3\n甲项目方案预算 240 万元，2025-05-18 启动，负责人张三，记录编号 seed1000-0029。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。",
+      "knowledge_type": "operation",
+      "source_id": "seed1000-0029",
+      "source_revision_id": "seed1000-0029",
+      "source": "甲项目项目方案第0030号.md",
+      "source_type": "project_plan",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 537,
+      "end": 814,
+      "section_path": "[\"责任人3\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-6a35c176": {
+      "id": "V-6a35c176",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0009号",
+      "content": "会议决定：由周九负责该项，编号 seed1000-0008-0。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0008",
+      "source_revision_id": "seed1000-0008",
+      "source": "甲项目会议决议第0009号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2024-12-08 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 47,
+      "end": 79,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-6b28876d": {
+      "id": "V-6b28876d",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目历史案例第0197号",
+      "content": "# 历史案例\n上次甲项目因排期冲突导致延期，教训是提前确认资源，记录编号 seed1000-0196。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。",
+      "knowledge_type": "lesson",
+      "source_id": "seed1000-0196",
+      "source_revision_id": "seed1000-0196",
+      "source": "甲项目历史案例第0197号.md",
+      "source_type": "case",
+      "document_generated_at": "2023-03-19 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 0,
+      "end": 180,
+      "section_path": "[\"历史案例\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-6f11b734": {
+      "id": "V-6f11b734",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由赵六负责该项，编号 seed1000-0068-21。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 2594,
+      "end": 2627,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-71da56c3": {
+      "id": "V-71da56c3",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目历史案例第0003号",
+      "content": "# 预算管理3\n上次甲项目因排期冲突导致延期，教训是提前确认资源，记录编号 seed1000-0002。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+      "knowledge_type": "lesson",
+      "source_id": "seed1000-0002",
+      "source_revision_id": "seed1000-0002",
+      "source": "甲项目历史案例第0003号.md",
+      "source_type": "case",
+      "document_generated_at": "2024-02-04 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 487,
+      "end": 741,
+      "section_path": "[\"预算管理3\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-74bc4e72": {
+      "id": "V-74bc4e72",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目预算决议第0036号",
+      "content": "决定：同意，由张三执行，编号 seed1000-0035-1。",
+      "knowledge_type": "rule",
+      "source_id": "seed1000-0035",
+      "source_revision_id": "seed1000-0035",
+      "source": "甲项目预算决议第0036号.md",
+      "source_type": "group_chat",
+      "document_generated_at": "2024-06-13 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 153,
+      "end": 184,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-75ec45c9": {
+      "id": "V-75ec45c9",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目预算决议第0027号",
+      "content": "决定：同意，由孙八执行，编号 seed1000-0026-0。",
+      "knowledge_type": "rule",
+      "source_id": "seed1000-0026",
+      "source_revision_id": "seed1000-0026",
+      "source": "甲项目预算决议第0027号.md",
+      "source_type": "group_chat",
+      "document_generated_at": "2024-08-03 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 40,
+      "end": 71,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-7657caed": {
+      "id": "V-7657caed",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目历史案例第0003号",
+      "content": "# 执行反馈1\n上次甲项目因排期冲突导致延期，教训是提前确认资源，记录编号 seed1000-0002。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。",
+      "knowledge_type": "lesson",
+      "source_id": "seed1000-0002",
+      "source_revision_id": "seed1000-0002",
+      "source": "甲项目历史案例第0003号.md",
+      "source_type": "case",
+      "document_generated_at": "2024-02-04 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 0,
+      "end": 245,
+      "section_path": "[\"执行反馈1\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-7db60994": {
+      "id": "V-7db60994",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由李四负责该项，编号 seed1000-0068-16。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 1979,
+      "end": 2012,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-7dcd28f5": {
+      "id": "V-7dcd28f5",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目项目方案第0229号",
+      "content": "执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+      "knowledge_type": "operation",
+      "source_id": "seed1000-0228",
+      "source_revision_id": "seed1000-0228",
+      "source": "甲项目项目方案第0229号.md",
+      "source_type": "project_plan",
+      "document_generated_at": "2025-09-01 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 1884,
+      "end": 1945,
+      "section_path": "[\"责任人3\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-80c49dee": {
+      "id": "V-80c49dee",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目项目方案第0229号",
+      "content": "# 会议安排8\n甲项目方案预算 200 万元，2025-12-16 启动，负责人吴十，记录编号 seed1000-0228。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。",
+      "knowledge_type": "operation",
+      "source_id": "seed1000-0228",
+      "source_revision_id": "seed1000-0228",
+      "source": "甲项目项目方案第0229号.md",
+      "source_type": "project_plan",
+      "document_generated_at": "2025-09-01 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 4545,
+      "end": 5130,
+      "section_path": "[\"会议安排8\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-82625905": {
+      "id": "V-82625905",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目功能说明第0105号",
+      "content": "# 会议安排3\n产品模块支持甲项目预算查询与结算跟踪，由王五维护，记录编号 seed1000-0104。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+      "knowledge_type": "rule",
+      "source_id": "seed1000-0104",
+      "source_revision_id": "seed1000-0104",
+      "source": "甲项目功能说明第0105号.md",
+      "source_type": "product_doc",
+      "document_generated_at": "2025-01-03 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 970,
+      "end": 1471,
+      "section_path": "[\"会议安排3\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-83ad8ad5": {
+      "id": "V-83ad8ad5",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目功能说明第0024号",
+      "content": "# 会议安排3\n产品模块支持甲项目预算查询与结算跟踪，由张三维护，记录编号 seed1000-0023。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+      "knowledge_type": "rule",
+      "source_id": "seed1000-0023",
+      "source_revision_id": "seed1000-0023",
+      "source": "甲项目功能说明第0024号.md",
+      "source_type": "product_doc",
+      "document_generated_at": "2024-11-15 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 1063,
+      "end": 1583,
+      "section_path": "[\"会议安排3\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-8778212c": {
+      "id": "V-8778212c",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目功能说明第0024号",
+      "content": "# 风险提示1\n产品模块支持甲项目预算查询与结算跟踪，由钱七维护，记录编号 seed1000-0023。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。",
+      "knowledge_type": "rule",
+      "source_id": "seed1000-0023",
+      "source_revision_id": "seed1000-0023",
+      "source": "甲项目功能说明第0024号.md",
+      "source_type": "product_doc",
+      "document_generated_at": "2024-11-15 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 0,
+      "end": 521,
+      "section_path": "[\"风险提示1\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-8781e95c": {
+      "id": "V-8781e95c",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由周九负责该项，编号 seed1000-0068-11。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 1364,
+      "end": 1397,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-88b5863d": {
+      "id": "V-88b5863d",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "十月份项目进展",
+      "content": "十月份甲项目完成灰度上线，故障率下降。",
+      "knowledge_type": "progress",
+      "source_id": "rev-b3dd40f6a7c7",
+      "source_revision_id": "rev-b3dd40f6a7c7",
+      "source": "产品文档_上传",
+      "source_type": "product_doc",
+      "document_generated_at": "",
+      "updated_at": "2026-11-27 23:51:54",
+      "active": true,
+      "status": "active",
+      "start": null,
+      "end": null,
+      "section_path": null,
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-27 23:51:54",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-8a4b29e7": {
+      "id": "V-8a4b29e7",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目功能说明第0090号",
+      "content": "# 会议安排3\n产品模块支持甲项目预算查询与结算跟踪，由张三维护，记录编号 seed1000-0089。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。",
+      "knowledge_type": "rule",
+      "source_id": "seed1000-0089",
+      "source_revision_id": "seed1000-0089",
+      "source": "甲项目功能说明第0090号.md",
+      "source_type": "product_doc",
+      "document_generated_at": "2024-08-18 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 814,
+      "end": 1208,
+      "section_path": "[\"会议安排3\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-93d21276": {
+      "id": "V-93d21276",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由钱七负责该项，编号 seed1000-0068-4。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 524,
+      "end": 556,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-95ae768f": {
+      "id": "V-95ae768f",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目功能说明第0105号",
+      "content": "# 预算管理2\n产品模块支持甲项目预算查询与结算跟踪，由王五维护，记录编号 seed1000-0104。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。",
+      "knowledge_type": "rule",
+      "source_id": "seed1000-0104",
+      "source_revision_id": "seed1000-0104",
+      "source": "甲项目功能说明第0105号.md",
+      "source_type": "product_doc",
+      "document_generated_at": "2025-01-03 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 486,
+      "end": 968,
+      "section_path": "[\"预算管理2\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-95d674a4": {
+      "id": "V-95d674a4",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由孙八负责该项，编号 seed1000-0068-18。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 2225,
+      "end": 2258,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-9cdb1ead": {
+      "id": "V-9cdb1ead",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目功能说明第0110号",
+      "content": "# 预算管理2\n产品模块支持甲项目预算查询与结算跟踪，由吴十维护，记录编号 seed1000-0109。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。",
+      "knowledge_type": "rule",
+      "source_id": "seed1000-0109",
+      "source_revision_id": "seed1000-0109",
+      "source": "甲项目功能说明第0110号.md",
+      "source_type": "product_doc",
+      "document_generated_at": "2025-02-23 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 348,
+      "end": 676,
+      "section_path": "[\"预算管理2\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-a08958ac": {
+      "id": "V-a08958ac",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由张三负责该项，编号 seed1000-0068-26。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 3209,
+      "end": 3242,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-a094d624": {
+      "id": "V-a094d624",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由钱七负责该项，编号 seed1000-0068-12。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 1487,
+      "end": 1520,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-a34c0a48": {
+      "id": "V-a34c0a48",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目项目方案第0229号",
+      "content": "# 会议安排2\n甲项目方案预算 220 万元，2025-07-15 启动，负责人钱七，记录编号 seed1000-0228。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+      "knowledge_type": "operation",
+      "source_id": "seed1000-0228",
+      "source_revision_id": "seed1000-0228",
+      "source": "甲项目项目方案第0229号.md",
+      "source_type": "project_plan",
+      "document_generated_at": "2025-09-01 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 643,
+      "end": 1225,
+      "section_path": "[\"会议安排2\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-a39ee758": {
+      "id": "V-a39ee758",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目项目方案第0229号",
+      "content": "# 预算管理1\n甲项目方案预算 220 万元，2025-11-04 启动，负责人张三，记录编号 seed1000-0228。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。",
+      "knowledge_type": "operation",
+      "source_id": "seed1000-0228",
+      "source_revision_id": "seed1000-0228",
+      "source": "甲项目项目方案第0229号.md",
+      "source_type": "project_plan",
+      "document_generated_at": "2025-09-01 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 0,
+      "end": 581,
+      "section_path": "[\"预算管理1\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-a76e65b2": {
+      "id": "V-a76e65b2",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0018号",
+      "content": "会议决定：由周九负责该项，编号 seed1000-0017-1。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0017",
+      "source_revision_id": "seed1000-0017",
+      "source": "甲项目会议决议第0018号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2024-06-29 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 166,
+      "end": 198,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-a9bb983d": {
+      "id": "V-a9bb983d",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目功能说明第0041号",
+      "content": "# 会议安排3\n产品模块支持甲项目预算查询与结算跟踪，由李四维护，记录编号 seed1000-0040。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+      "knowledge_type": "rule",
+      "source_id": "seed1000-0040",
+      "source_revision_id": "seed1000-0040",
+      "source": "甲项目功能说明第0041号.md",
+      "source_type": "product_doc",
+      "document_generated_at": "2024-06-24 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 942,
+      "end": 1407,
+      "section_path": "[\"会议安排3\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-ab66a639": {
+      "id": "V-ab66a639",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目项目方案第0229号",
+      "content": "# 预算管理7\n甲项目方案预算 200 万元，2025-10-19 启动，负责人张三，记录编号 seed1000-0228。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。",
+      "knowledge_type": "operation",
+      "source_id": "seed1000-0228",
+      "source_revision_id": "seed1000-0228",
+      "source": "甲项目项目方案第0229号.md",
+      "source_type": "project_plan",
+      "document_generated_at": "2025-09-01 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 3891,
+      "end": 4481,
+      "section_path": "[\"预算管理7\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-af82d569": {
+      "id": "V-af82d569",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由张三负责该项，编号 seed1000-0068-23。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 2840,
+      "end": 2873,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-afc2c86d": {
+      "id": "V-afc2c86d",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由吴十负责该项，编号 seed1000-0068-27。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 3332,
+      "end": 3365,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-afcc4afb": {
+      "id": "V-afcc4afb",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目历史案例第0100号",
+      "content": "# 预算管理3\n上次甲项目因排期冲突导致延期，教训是提前确认资源，记录编号 seed1000-0099。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。",
+      "knowledge_type": "lesson",
+      "source_id": "seed1000-0099",
+      "source_revision_id": "seed1000-0099",
+      "source": "甲项目历史案例第0100号.md",
+      "source_type": "case",
+      "document_generated_at": "2023-07-31 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 991,
+      "end": 1505,
+      "section_path": "[\"预算管理3\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-b139b069": {
+      "id": "V-b139b069",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目预算决议第0014号",
+      "content": "决定：同意，由赵六执行，编号 seed1000-0013-1。",
+      "knowledge_type": "rule",
+      "source_id": "seed1000-0013",
+      "source_revision_id": "seed1000-0013",
+      "source": "甲项目预算决议第0014号.md",
+      "source_type": "group_chat",
+      "document_generated_at": "2024-02-02 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 154,
+      "end": 185,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-b3a77556": {
+      "id": "V-b3a77556",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目预算决议第0036号",
+      "content": "决定：同意，由吴十执行，编号 seed1000-0035-0。",
+      "knowledge_type": "rule",
+      "source_id": "seed1000-0035",
+      "source_revision_id": "seed1000-0035",
+      "source": "甲项目预算决议第0036号.md",
+      "source_type": "group_chat",
+      "document_generated_at": "2024-06-13 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 40,
+      "end": 71,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-b646f97d": {
+      "id": "V-b646f97d",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目项目方案第0229号",
+      "content": "# 风险提示6\n甲项目方案预算 200 万元，2025-06-05 启动，负责人王五，记录编号 seed1000-0228。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+      "knowledge_type": "operation",
+      "source_id": "seed1000-0228",
+      "source_revision_id": "seed1000-0228",
+      "source": "甲项目项目方案第0229号.md",
+      "source_type": "project_plan",
+      "document_generated_at": "2025-09-01 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 3231,
+      "end": 3825,
+      "section_path": "[\"风险提示6\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-b87bcd11": {
+      "id": "V-b87bcd11",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目项目方案第0229号",
+      "content": "# 执行反馈5\n甲项目方案预算 260 万元，2025-11-22 启动，负责人王五，记录编号 seed1000-0228。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。",
+      "knowledge_type": "operation",
+      "source_id": "seed1000-0228",
+      "source_revision_id": "seed1000-0228",
+      "source": "甲项目项目方案第0229号.md",
+      "source_type": "project_plan",
+      "document_generated_at": "2025-09-01 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 2581,
+      "end": 3167,
+      "section_path": "[\"执行反馈5\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-b8a0a3ad": {
+      "id": "V-b8a0a3ad",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由李四负责该项，编号 seed1000-0068-22。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 2717,
+      "end": 2750,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-b9c6541b": {
+      "id": "V-b9c6541b",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由王五负责该项，编号 seed1000-0068-15。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 1856,
+      "end": 1889,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-bc27ea04": {
+      "id": "V-bc27ea04",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由吴十负责该项，编号 seed1000-0068-25。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 3086,
+      "end": 3119,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-bc92ad32": {
+      "id": "V-bc92ad32",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目功能说明第0090号",
+      "content": "# 预算管理2\n产品模块支持甲项目预算查询与结算跟踪，由钱七维护，记录编号 seed1000-0089。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。",
+      "knowledge_type": "rule",
+      "source_id": "seed1000-0089",
+      "source_revision_id": "seed1000-0089",
+      "source": "甲项目功能说明第0090号.md",
+      "source_type": "product_doc",
+      "document_generated_at": "2024-08-18 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 399,
+      "end": 812,
+      "section_path": "[\"预算管理2\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-bca01f20": {
+      "id": "V-bca01f20",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目预算决议第0021号",
+      "content": "决定：同意，由张三执行，编号 seed1000-0020-0。",
+      "knowledge_type": "rule",
+      "source_id": "seed1000-0020",
+      "source_revision_id": "seed1000-0020",
+      "source": "甲项目预算决议第0021号.md",
+      "source_type": "group_chat",
+      "document_generated_at": "2024-05-21 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 40,
+      "end": 71,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-bdb2bfb8": {
+      "id": "V-bdb2bfb8",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由孙八负责该项，编号 seed1000-0068-0。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 47,
+      "end": 79,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-c50b3a20": {
+      "id": "V-c50b3a20",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由孙八负责该项，编号 seed1000-0068-6。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 762,
+      "end": 794,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-c7b192e4": {
+      "id": "V-c7b192e4",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目预算决议第0001号",
+      "content": "决定：同意，由赵六执行，编号 seed1000-0000-1。",
+      "knowledge_type": "rule",
+      "source_id": "seed1000-0000",
+      "source_revision_id": "seed1000-0000",
+      "source": "甲项目预算决议第0001号.md",
+      "source_type": "group_chat",
+      "document_generated_at": "2024-07-17 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 154,
+      "end": 185,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-c825d7db": {
+      "id": "V-c825d7db",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由钱七负责该项，编号 seed1000-0068-28。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 3455,
+      "end": 3488,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-ca8508c7": {
+      "id": "V-ca8508c7",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由钱七负责该项，编号 seed1000-0068-8。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 1000,
+      "end": 1032,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-d0821b56": {
+      "id": "V-d0821b56",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0034号",
+      "content": "会议决定：由钱七负责该项，编号 seed1000-0033-0。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0033",
+      "source_revision_id": "seed1000-0033",
+      "source": "甲项目会议决议第0034号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2024-12-16 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 47,
+      "end": 79,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-dd86de91": {
+      "id": "V-dd86de91",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由张三负责该项，编号 seed1000-0068-10。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 1241,
+      "end": 1274,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-ea968585": {
+      "id": "V-ea968585",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0045号",
+      "content": "会议决定：由周九负责该项，编号 seed1000-0044-0。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0044",
+      "source_revision_id": "seed1000-0044",
+      "source": "甲项目会议决议第0045号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2024-03-31 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 47,
+      "end": 79,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-eaae091d": {
+      "id": "V-eaae091d",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目历史案例第0161号",
+      "content": "# 历史案例\n上次甲项目因排期冲突导致延期，教训是提前确认资源，记录编号 seed1000-0160。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。",
+      "knowledge_type": "lesson",
+      "source_id": "seed1000-0160",
+      "source_revision_id": "seed1000-0160",
+      "source": "甲项目历史案例第0161号.md",
+      "source_type": "case",
+      "document_generated_at": "2023-03-19 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 0,
+      "end": 106,
+      "section_path": "[\"历史案例\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-f4d21a22": {
+      "id": "V-f4d21a22",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目历史案例第0232号",
+      "content": "# 历史案例\n上次甲项目因排期冲突导致延期，教训是提前确认资源，记录编号 seed1000-0231。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。",
+      "knowledge_type": "lesson",
+      "source_id": "seed1000-0231",
+      "source_revision_id": "seed1000-0231",
+      "source": "甲项目历史案例第0232号.md",
+      "source_type": "case",
+      "document_generated_at": "2023-09-30 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 0,
+      "end": 106,
+      "section_path": "[\"历史案例\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-f9046d40": {
+      "id": "V-f9046d40",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目项目方案第0229号",
+      "content": "执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。",
+      "knowledge_type": "operation",
+      "source_id": "seed1000-0228",
+      "source_revision_id": "seed1000-0228",
+      "source": "甲项目项目方案第0229号.md",
+      "source_type": "project_plan",
+      "document_generated_at": "2025-09-01 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 3826,
+      "end": 3889,
+      "section_path": "[\"风险提示6\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-fb4e342d": {
+      "id": "V-fb4e342d",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目功能说明第0110号",
+      "content": "# 风险提示1\n产品模块支持甲项目预算查询与结算跟踪，由钱七维护，记录编号 seed1000-0109。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。",
+      "knowledge_type": "rule",
+      "source_id": "seed1000-0109",
+      "source_revision_id": "seed1000-0109",
+      "source": "甲项目功能说明第0110号.md",
+      "source_type": "product_doc",
+      "document_generated_at": "2025-02-23 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 0,
+      "end": 346,
+      "section_path": "[\"风险提示1\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-fbf44f78": {
+      "id": "V-fbf44f78",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由李四负责该项，编号 seed1000-0068-9。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 1120,
+      "end": 1152,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-feb37431": {
+      "id": "V-feb37431",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目会议决议第0069号",
+      "content": "会议决定：由周九负责该项，编号 seed1000-0068-1。",
+      "knowledge_type": "progress",
+      "source_id": "seed1000-0068",
+      "source_revision_id": "seed1000-0068",
+      "source": "甲项目会议决议第0069号.md",
+      "source_type": "meeting_note",
+      "document_generated_at": "2025-03-22 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 167,
+      "end": 199,
+      "section_path": "[]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    },
+    "V-ff3b31b2": {
+      "id": "V-ff3b31b2",
+      "project": "proj_jia",
+      "scope": "project_specific",
+      "topic": "甲项目项目方案第0351号",
+      "content": "# 项目方案\n甲项目方案预算 200 万元，2025-06-08 启动，负责人张三，记录编号 seed1000-0350。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。",
+      "knowledge_type": "operation",
+      "source_id": "seed1000-0350",
+      "source_revision_id": "seed1000-0350",
+      "source": "甲项目项目方案第0351号.md",
+      "source_type": "project_plan",
+      "document_generated_at": "2025-05-19 00:00:00",
+      "updated_at": "2026-11-30 19:37:32.845671",
+      "active": true,
+      "status": "active",
+      "start": 0,
+      "end": 274,
+      "section_path": "[\"项目方案\"]",
+      "space_id": "space_jia",
+      "version": "",
+      "supersedes": "",
+      "effective_date": "",
+      "effective_to": "",
+      "created_at": "2026-11-30 19:37:32.845671",
+      "confirmed_by": "",
+      "confirmed_at": "",
+      "tags": [],
+      "applicability_type": "single_project",
+      "applicable_project_id": "proj_jia"
+    }
+  },
+  "coverage": {
+    "V-02b549db": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-087883aa": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-0e4ee143": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-0e71ce7a": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-121c03a9": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-1ea0e34e": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-2344e3fc": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-29acde19": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-3fd253d4": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-582bc624": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-5d514b51": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-6f11b734": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-7db60994": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-8781e95c": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-93d21276": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-95d674a4": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-a08958ac": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-a094d624": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-af82d569": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-afc2c86d": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-b8a0a3ad": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-b9c6541b": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-bc27ea04": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-bdb2bfb8": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-c50b3a20": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-c825d7db": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-ca8508c7": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-dd86de91": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-fbf44f78": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-feb37431": [
+      "topic-9b61090b6133d372224227bb"
+    ],
+    "V-08b90e23": [
+      "topic-93cfadf5fd54a0418270f3ab"
+    ],
+    "V-670e06cc": [
+      "topic-93cfadf5fd54a0418270f3ab"
+    ],
+    "V-6941182c": [
+      "topic-93cfadf5fd54a0418270f3ab"
+    ],
+    "V-0ece3e26": [
+      "topic-735140ab9175ea9fb35bb800"
+    ],
+    "V-38405138": [
+      "topic-735140ab9175ea9fb35bb800"
+    ],
+    "V-afcc4afb": [
+      "topic-735140ab9175ea9fb35bb800"
+    ],
+    "V-14fbfcc2": [
+      "topic-560620e6ccea61eca2bb568a"
+    ],
+    "V-2dcaa70b": [
+      "topic-560620e6ccea61eca2bb568a"
+    ],
+    "V-34821e85": [
+      "topic-560620e6ccea61eca2bb568a"
+    ],
+    "V-4368be72": [
+      "topic-560620e6ccea61eca2bb568a"
+    ],
+    "V-4d8fca22": [
+      "topic-560620e6ccea61eca2bb568a"
+    ],
+    "V-52aab6a8": [
+      "topic-560620e6ccea61eca2bb568a"
+    ],
+    "V-532ccb39": [
+      "topic-560620e6ccea61eca2bb568a"
+    ],
+    "V-540c4d87": [
+      "topic-560620e6ccea61eca2bb568a"
+    ],
+    "V-5aa1a76c": [
+      "topic-560620e6ccea61eca2bb568a"
+    ],
+    "V-5f5fbfc8": [
+      "topic-560620e6ccea61eca2bb568a"
+    ],
+    "V-7dcd28f5": [
+      "topic-560620e6ccea61eca2bb568a"
+    ],
+    "V-80c49dee": [
+      "topic-560620e6ccea61eca2bb568a"
+    ],
+    "V-a34c0a48": [
+      "topic-560620e6ccea61eca2bb568a"
+    ],
+    "V-a39ee758": [
+      "topic-560620e6ccea61eca2bb568a"
+    ],
+    "V-ab66a639": [
+      "topic-560620e6ccea61eca2bb568a"
+    ],
+    "V-b646f97d": [
+      "topic-560620e6ccea61eca2bb568a"
+    ],
+    "V-b87bcd11": [
+      "topic-560620e6ccea61eca2bb568a"
+    ],
+    "V-f9046d40": [
+      "topic-560620e6ccea61eca2bb568a"
+    ],
+    "V-210749be": [
+      "topic-a775d1cd1ea6c67791cc40f3"
+    ],
+    "V-2fd9f329": [
+      "topic-a775d1cd1ea6c67791cc40f3"
+    ],
+    "V-a9bb983d": [
+      "topic-a775d1cd1ea6c67791cc40f3"
+    ],
+    "V-215c567b": [
+      "topic-a1ea7e6daba49b8c05003487"
+    ],
+    "V-6a35c176": [
+      "topic-a1ea7e6daba49b8c05003487"
+    ],
+    "V-2d5200a8": [
+      "topic-e3060daf19b96f2e5be67847"
+    ],
+    "V-82625905": [
+      "topic-e3060daf19b96f2e5be67847"
+    ],
+    "V-95ae768f": [
+      "topic-e3060daf19b96f2e5be67847"
+    ],
+    "V-37f0c97f": [
+      "topic-123268f8373e36760a6b6919"
+    ],
+    "V-382ccb37": [
+      "topic-ca69110ab4dcc40b814d1ff0"
+    ],
+    "V-8a4b29e7": [
+      "topic-ca69110ab4dcc40b814d1ff0"
+    ],
+    "V-bc92ad32": [
+      "topic-ca69110ab4dcc40b814d1ff0"
+    ],
+    "V-3d5a8ab1": [
+      "topic-6d96002025f0763b05726165"
+    ],
+    "V-a76e65b2": [
+      "topic-6d96002025f0763b05726165"
+    ],
+    "V-3d943533": [
+      "topic-aef8932ef50712a9a5f8ca3d"
+    ],
+    "V-c7b192e4": [
+      "topic-aef8932ef50712a9a5f8ca3d"
+    ],
+    "V-3dcdda54": [
+      "topic-9abd972617f300e2124e8370"
+    ],
+    "V-3f567835": [
+      "topic-de6a0dacc988da5158dd1133"
+    ],
+    "V-b139b069": [
+      "topic-de6a0dacc988da5158dd1133"
+    ],
+    "V-4462ec38": [
+      "topic-57a7098d9af5e169f60da268"
+    ],
+    "V-83ad8ad5": [
+      "topic-57a7098d9af5e169f60da268"
+    ],
+    "V-8778212c": [
+      "topic-57a7098d9af5e169f60da268"
+    ],
+    "V-59cef88e": [
+      "topic-8594a8f04131c5841d322645"
+    ],
+    "V-71da56c3": [
+      "topic-8594a8f04131c5841d322645"
+    ],
+    "V-7657caed": [
+      "topic-8594a8f04131c5841d322645"
+    ],
+    "V-60520659": [
+      "topic-c807f49b42b9d4bc79f4cf2b"
+    ],
+    "V-9cdb1ead": [
+      "topic-c807f49b42b9d4bc79f4cf2b"
+    ],
+    "V-fb4e342d": [
+      "topic-c807f49b42b9d4bc79f4cf2b"
+    ],
+    "V-61283257": [
+      "topic-6c5c9c16898448a995777b2c"
+    ],
+    "V-6b28876d": [
+      "topic-ea7ecaf504e24349c6d98be7"
+    ],
+    "V-74bc4e72": [
+      "topic-8983b4d674fa677ff096cdc3"
+    ],
+    "V-b3a77556": [
+      "topic-8983b4d674fa677ff096cdc3"
+    ],
+    "V-75ec45c9": [
+      "topic-e8271d4a3733c489765a45b4"
+    ],
+    "V-88b5863d": [
+      "topic-47f8678a7243751f9a8afcf1"
+    ],
+    "V-bca01f20": [
+      "topic-5ab3976474b6e0697b931f43"
+    ],
+    "V-d0821b56": [
+      "topic-5481d82c482f83b85c6be239"
+    ],
+    "V-ea968585": [
+      "topic-78ce7662a878882ce38abd6e"
+    ],
+    "V-eaae091d": [
+      "topic-b91cba14e7a9cddc0e15260e"
+    ],
+    "V-f4d21a22": [
+      "topic-41f09530991d9c1e30006089"
+    ],
+    "V-ff3b31b2": [
+      "topic-7347d19f168be88e8814bea3"
+    ]
+  },
+  "pages": [
+    {
+      "id": "topic-9b61090b6133d372224227bb",
+      "title": "甲项目会议决议第0069号",
+      "aliases": [
+        "甲项目会议决议第0069号"
+      ],
+      "claims": [
+        {
+          "text": "会议决定：由孙八负责该项，编号 seed1000-0068-17。",
+          "evidence_ids": [
+            "V-02b549db"
+          ],
+          "revisions": {
+            "V-02b549db": "b49b6f2e81c9fde338b54ec095efc0614ed9fdda2552a7f4efa70af80bcfa4b9"
+          }
+        },
+        {
+          "text": "会议决定：由周九负责该项，编号 seed1000-0068-2。",
+          "evidence_ids": [
+            "V-087883aa"
+          ],
+          "revisions": {
+            "V-087883aa": "611a5bdd69c9c3c166f970a6b5a33b7c02777b8dbf7556ccbba36517e1e80fcb"
+          }
+        },
+        {
+          "text": "会议决定：由孙八负责该项，编号 seed1000-0068-24。",
+          "evidence_ids": [
+            "V-0e4ee143"
+          ],
+          "revisions": {
+            "V-0e4ee143": "91a072fbcc50bb3c13ccfb0c8d7405b52551c29126938e6b3223e6a6b69701b0"
+          }
+        },
+        {
+          "text": "会议决定：由张三负责该项，编号 seed1000-0068-13。",
+          "evidence_ids": [
+            "V-0e71ce7a"
+          ],
+          "revisions": {
+            "V-0e71ce7a": "587013d6ee905813b9092399833dc8c20101b0e9d4e8d97a831463ec06388187"
+          }
+        },
+        {
+          "text": "会议决定：由孙八负责该项，编号 seed1000-0068-29。",
+          "evidence_ids": [
+            "V-121c03a9"
+          ],
+          "revisions": {
+            "V-121c03a9": "44f243f8297a683661079736e537e9503a6fa9f9d99fda32a4dcf4e2610c0314"
+          }
+        },
+        {
+          "text": "会议决定：由周九负责该项，编号 seed1000-0068-14。",
+          "evidence_ids": [
+            "V-1ea0e34e"
+          ],
+          "revisions": {
+            "V-1ea0e34e": "88c32b6f72764696220dcda1ac450fb9e923bef4c2d9c56e6400d03de0e326f0"
+          }
+        },
+        {
+          "text": "会议决定：由李四负责该项，编号 seed1000-0068-19。",
+          "evidence_ids": [
+            "V-2344e3fc"
+          ],
+          "revisions": {
+            "V-2344e3fc": "f05c6c2a2fa3af094269a6df8347eb9efec48150b3161022f6059e9c36b4132b"
+          }
+        },
+        {
+          "text": "会议决定：由周九负责该项，编号 seed1000-0068-7。",
+          "evidence_ids": [
+            "V-29acde19"
+          ],
+          "revisions": {
+            "V-29acde19": "29b71c2e978d19d0ae910e68c56bbc924dc69bb512d106b6d6795f945129ddc3"
+          }
+        },
+        {
+          "text": "会议决定：由赵六负责该项，编号 seed1000-0068-5。",
+          "evidence_ids": [
+            "V-3fd253d4"
+          ],
+          "revisions": {
+            "V-3fd253d4": "02e02ca879dc5ceb88324d33f48bea48efe1e33ffd1bcfa89d1445028dc11e2a"
+          }
+        },
+        {
+          "text": "会议决定：由张三负责该项，编号 seed1000-0068-3。",
+          "evidence_ids": [
+            "V-582bc624"
+          ],
+          "revisions": {
+            "V-582bc624": "4e9d2f8bf11eb62f107e61a54131c30338171b00983811999ba8b057c950ca68"
+          }
+        },
+        {
+          "text": "会议决定：由吴十负责该项，编号 seed1000-0068-20。",
+          "evidence_ids": [
+            "V-5d514b51"
+          ],
+          "revisions": {
+            "V-5d514b51": "b59cfa7c76fb3c461c599143d6fc5c133b9e742cc4b10d504c83055dfd2835ee"
+          }
+        },
+        {
+          "text": "会议决定：由赵六负责该项，编号 seed1000-0068-21。",
+          "evidence_ids": [
+            "V-6f11b734"
+          ],
+          "revisions": {
+            "V-6f11b734": "0a7a22954cc7cc72d408fbb0e272fe955fe067c696edd452b2a96c52df173570"
+          }
+        },
+        {
+          "text": "会议决定：由李四负责该项，编号 seed1000-0068-16。",
+          "evidence_ids": [
+            "V-7db60994"
+          ],
+          "revisions": {
+            "V-7db60994": "db3451790b58050ac24b17dc032d00651bdd0137ed40d7872d67fbb55f3f5b34"
+          }
+        },
+        {
+          "text": "会议决定：由周九负责该项，编号 seed1000-0068-11。",
+          "evidence_ids": [
+            "V-8781e95c"
+          ],
+          "revisions": {
+            "V-8781e95c": "8192a152184214eb54d58bfd25330a0e89ad4ca6ead63bc70d267d9bebe6ae63"
+          }
+        },
+        {
+          "text": "会议决定：由钱七负责该项，编号 seed1000-0068-4。",
+          "evidence_ids": [
+            "V-93d21276"
+          ],
+          "revisions": {
+            "V-93d21276": "ee6157a6ca40b118610796c289add0c589f29ed6563bc02a5dab515a14f237ed"
+          }
+        },
+        {
+          "text": "会议决定：由孙八负责该项，编号 seed1000-0068-18。",
+          "evidence_ids": [
+            "V-95d674a4"
+          ],
+          "revisions": {
+            "V-95d674a4": "7015f31cd38be30e1963b55c2d58a421c57c83c8172156b4e38bd3951d815a2c"
+          }
+        },
+        {
+          "text": "会议决定：由张三负责该项，编号 seed1000-0068-26。",
+          "evidence_ids": [
+            "V-a08958ac"
+          ],
+          "revisions": {
+            "V-a08958ac": "4b6e67b27ed977e3ee97e7439b009bebb44e295e7e5d79b6b7bd5272dc015b30"
+          }
+        },
+        {
+          "text": "会议决定：由钱七负责该项，编号 seed1000-0068-12。",
+          "evidence_ids": [
+            "V-a094d624"
+          ],
+          "revisions": {
+            "V-a094d624": "f5facb347bf08658c402b5f5db620fea80aa728ef848c033a69a11d3d9f3b5a6"
+          }
+        },
+        {
+          "text": "会议决定：由张三负责该项，编号 seed1000-0068-23。",
+          "evidence_ids": [
+            "V-af82d569"
+          ],
+          "revisions": {
+            "V-af82d569": "6ae4e3dce660cdbe20fe2874b9eb07663e094730cae289c2ef9fe441ecea44fd"
+          }
+        },
+        {
+          "text": "会议决定：由吴十负责该项，编号 seed1000-0068-27。",
+          "evidence_ids": [
+            "V-afc2c86d"
+          ],
+          "revisions": {
+            "V-afc2c86d": "bf580f2923d9f1e8acd5f2094227bcfac50c30ba998509f191ce9597979bf02c"
+          }
+        },
+        {
+          "text": "会议决定：由李四负责该项，编号 seed1000-0068-22。",
+          "evidence_ids": [
+            "V-b8a0a3ad"
+          ],
+          "revisions": {
+            "V-b8a0a3ad": "e71cd70d7db4dd2c7314f84f90b6b0ef0b56bd32158446ab28a08b07a4a1e5e3"
+          }
+        },
+        {
+          "text": "会议决定：由王五负责该项，编号 seed1000-0068-15。",
+          "evidence_ids": [
+            "V-b9c6541b"
+          ],
+          "revisions": {
+            "V-b9c6541b": "0540b25d4b41b98246ff8789df6c3062a1e5797c4c6d3ca0bde21a8e2b6d1eb4"
+          }
+        },
+        {
+          "text": "会议决定：由吴十负责该项，编号 seed1000-0068-25。",
+          "evidence_ids": [
+            "V-bc27ea04"
+          ],
+          "revisions": {
+            "V-bc27ea04": "ad2ec0aeaa2f8893f57ed35dd1bb6a6fe7c1bc88c9aba2661fd1c1c34f4acfc8"
+          }
+        },
+        {
+          "text": "会议决定：由孙八负责该项，编号 seed1000-0068-0。",
+          "evidence_ids": [
+            "V-bdb2bfb8"
+          ],
+          "revisions": {
+            "V-bdb2bfb8": "86a5bfde215f5715f9ae26688ea9a55fe2ae0b14e6a0cd91da3c557e9cf10f94"
+          }
+        },
+        {
+          "text": "会议决定：由孙八负责该项，编号 seed1000-0068-6。",
+          "evidence_ids": [
+            "V-c50b3a20"
+          ],
+          "revisions": {
+            "V-c50b3a20": "263e7dd2aa7fe4cbcf229731c987f6892c5cc96964f0eb780b7748b5636e7c27"
+          }
+        },
+        {
+          "text": "会议决定：由钱七负责该项，编号 seed1000-0068-28。",
+          "evidence_ids": [
+            "V-c825d7db"
+          ],
+          "revisions": {
+            "V-c825d7db": "f373702714c021d12c82421e2b2a3a81958232b15aee28cffc2fafbeaa404316"
+          }
+        },
+        {
+          "text": "会议决定：由钱七负责该项，编号 seed1000-0068-8。",
+          "evidence_ids": [
+            "V-ca8508c7"
+          ],
+          "revisions": {
+            "V-ca8508c7": "49c24ac2ff3ad8eb9667fe07fc22f35a96bd3b3739feb22c20bfac5405e01768"
+          }
+        },
+        {
+          "text": "会议决定：由张三负责该项，编号 seed1000-0068-10。",
+          "evidence_ids": [
+            "V-dd86de91"
+          ],
+          "revisions": {
+            "V-dd86de91": "f777c3a2e0fc578aebde1d37878ea7ab415f68781c28bac2251f028f4194182c"
+          }
+        },
+        {
+          "text": "会议决定：由李四负责该项，编号 seed1000-0068-9。",
+          "evidence_ids": [
+            "V-fbf44f78"
+          ],
+          "revisions": {
+            "V-fbf44f78": "fd0b2312bb5d5a3245dfaf8ca25896ab78720b3e3eb48d4e6aa367300fb8be20"
+          }
+        },
+        {
+          "text": "会议决定：由周九负责该项，编号 seed1000-0068-1。",
+          "evidence_ids": [
+            "V-feb37431"
+          ],
+          "revisions": {
+            "V-feb37431": "985ac50121dffd1affed7a8973b4809afe9d1807d046fb51418e8a53cc0d1558"
+          }
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "topic-93cfadf5fd54a0418270f3ab",
+      "title": "甲项目项目方案第0030号",
+      "aliases": [
+        "甲项目项目方案第0030号"
+      ],
+      "claims": [
+        {
+          "text": "# 会议安排2\n甲项目方案预算 240 万元，2025-11-11 启动，负责人周九，记录编号 seed1000-0029。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。",
+          "evidence_ids": [
+            "V-08b90e23"
+          ],
+          "revisions": {
+            "V-08b90e23": "21eafd3e81dae58895dd8c761c561dd212798f585fd8588562877ad3131a0dc4"
+          }
+        },
+        {
+          "text": "# 预算管理1\n甲项目方案预算 280 万元，2025-03-18 启动，负责人张三，记录编号 seed1000-0029。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+          "evidence_ids": [
+            "V-670e06cc"
+          ],
+          "revisions": {
+            "V-670e06cc": "3f0e410b27eaa9ed52ea1323253254f09505dfbef73606d336ebc00fec804985"
+          }
+        },
+        {
+          "text": "# 责任人3\n甲项目方案预算 240 万元，2025-05-18 启动，负责人张三，记录编号 seed1000-0029。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。",
+          "evidence_ids": [
+            "V-6941182c"
+          ],
+          "revisions": {
+            "V-6941182c": "eab895dfb279bd72e3571e06dc000567f275efc9259fa59da55f0ca22efb8828"
+          }
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "topic-735140ab9175ea9fb35bb800",
+      "title": "甲项目历史案例第0100号",
+      "aliases": [
+        "甲项目历史案例第0100号"
+      ],
+      "claims": [
+        {
+          "text": "# 风险提示2\n上次甲项目因排期冲突导致延期，教训是提前确认资源，记录编号 seed1000-0099。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。",
+          "evidence_ids": [
+            "V-0ece3e26"
+          ],
+          "revisions": {
+            "V-0ece3e26": "10b31b5bab558aa2f071cca808699fdfbfcf4a9491179adfb6221b40dfcbd4e1"
+          }
+        },
+        {
+          "text": "# 执行反馈1\n上次甲项目因排期冲突导致延期，教训是提前确认资源，记录编号 seed1000-0099。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+          "evidence_ids": [
+            "V-38405138"
+          ],
+          "revisions": {
+            "V-38405138": "0a773e8d1c5a92b4aed564db8c8d6c9005ff3717e19d290fe57cda84aa2f9b8b"
+          }
+        },
+        {
+          "text": "# 预算管理3\n上次甲项目因排期冲突导致延期，教训是提前确认资源，记录编号 seed1000-0099。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。",
+          "evidence_ids": [
+            "V-afcc4afb"
+          ],
+          "revisions": {
+            "V-afcc4afb": "0d05c321ce1477a719279c10084916e7dbe5ed8ab6d750978ede64fe35071f6b"
+          }
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "topic-560620e6ccea61eca2bb568a",
+      "title": "甲项目项目方案第0229号",
+      "aliases": [
+        "甲项目项目方案第0229号"
+      ],
+      "claims": [
+        {
+          "text": "# 责任人3\n甲项目方案预算 280 万元，2025-12-25 启动，负责人赵六，记录编号 seed1000-0228。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+          "evidence_ids": [
+            "V-14fbfcc2"
+          ],
+          "revisions": {
+            "V-14fbfcc2": "14fa67eb6d612e5a5007c19b4e6ab560913e19858b6694c803d9e661fe448bf9"
+          }
+        },
+        {
+          "text": "# 结算周期4\n甲项目方案预算 240 万元，2025-04-17 启动，负责人李四，记录编号 seed1000-0228。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+          "evidence_ids": [
+            "V-2dcaa70b"
+          ],
+          "revisions": {
+            "V-2dcaa70b": "022b8f898c52ead12cac4329307df73872ad8d85424d2e60515f56a2e3c34067"
+          }
+        },
+        {
+          "text": "执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。",
+          "evidence_ids": [
+            "V-34821e85"
+          ],
+          "revisions": {
+            "V-34821e85": "1bb71d2544a8bc1182ed17a5c5a2d04153029475f9bdda07e2607354c1374b9b"
+          }
+        },
+        {
+          "text": "范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+          "evidence_ids": [
+            "V-4368be72"
+          ],
+          "revisions": {
+            "V-4368be72": "c4f9bc133a8f00d1ec58823369fd1e623afb831e0f85e86baeb7b320782ed6b8"
+          }
+        },
+        {
+          "text": "范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+          "evidence_ids": [
+            "V-4d8fca22"
+          ],
+          "revisions": {
+            "V-4d8fca22": "d911b2faaf4607dca29e54d59b78bf6df239046864d5e3fc4020bf7779191b7b"
+          }
+        },
+        {
+          "text": "执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+          "evidence_ids": [
+            "V-52aab6a8"
+          ],
+          "revisions": {
+            "V-52aab6a8": "7a0f8b23096a85280739382d5c070403d75471445a5af0868c0d615f8d9447f8"
+          }
+        },
+        {
+          "text": "范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+          "evidence_ids": [
+            "V-532ccb39"
+          ],
+          "revisions": {
+            "V-532ccb39": "a204efdcfb8a2b3cc35c72c41bc6042c1e5eae9c2d6e763493198313995730ca"
+          }
+        },
+        {
+          "text": "执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+          "evidence_ids": [
+            "V-540c4d87"
+          ],
+          "revisions": {
+            "V-540c4d87": "d9f3a9daadceb95ccfcc627f096b5624cf4770831005d3c461f168506e576b30"
+          }
+        },
+        {
+          "text": "执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+          "evidence_ids": [
+            "V-5aa1a76c"
+          ],
+          "revisions": {
+            "V-5aa1a76c": "ed2b6fcb7d75bc958d9cb39ff5a2ed38d54a9132c690c48fc20dbaba40433163"
+          }
+        },
+        {
+          "text": "# 责任人9\n甲项目方案预算 200 万元，2025-08-08 启动，负责人吴十，记录编号 seed1000-0228。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。",
+          "evidence_ids": [
+            "V-5f5fbfc8"
+          ],
+          "revisions": {
+            "V-5f5fbfc8": "32ca8549fe5757893443ae192ae735f79cb8909ffb4784744bc6520aa5414260"
+          }
+        },
+        {
+          "text": "执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+          "evidence_ids": [
+            "V-7dcd28f5"
+          ],
+          "revisions": {
+            "V-7dcd28f5": "fd2e0e53d3bdd66a95f56c147332851e911acb3c756744e7bc8c86b93131fb1d"
+          }
+        },
+        {
+          "text": "# 会议安排8\n甲项目方案预算 200 万元，2025-12-16 启动，负责人吴十，记录编号 seed1000-0228。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。",
+          "evidence_ids": [
+            "V-80c49dee"
+          ],
+          "revisions": {
+            "V-80c49dee": "63106e62f858b847e8664e146f7d140f712939efb9d3d7f0ac2c74d92ee09dc1"
+          }
+        },
+        {
+          "text": "# 会议安排2\n甲项目方案预算 220 万元，2025-07-15 启动，负责人钱七，记录编号 seed1000-0228。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+          "evidence_ids": [
+            "V-a34c0a48"
+          ],
+          "revisions": {
+            "V-a34c0a48": "5d53dbe037125b24a3b6c6f96b0dd1f37b9a2a72ccae0d5ae223584fc8650584"
+          }
+        },
+        {
+          "text": "# 预算管理1\n甲项目方案预算 220 万元，2025-11-04 启动，负责人张三，记录编号 seed1000-0228。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。",
+          "evidence_ids": [
+            "V-a39ee758"
+          ],
+          "revisions": {
+            "V-a39ee758": "207ebd96ab3abae931f16f8040361f3e8f10e2c523e3946cafb18851c9ecec26"
+          }
+        },
+        {
+          "text": "# 预算管理7\n甲项目方案预算 200 万元，2025-10-19 启动，负责人张三，记录编号 seed1000-0228。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。",
+          "evidence_ids": [
+            "V-ab66a639"
+          ],
+          "revisions": {
+            "V-ab66a639": "f8b8ecd82d22d056c988542f0c771d3745364484a099c28526a71179360bb808"
+          }
+        },
+        {
+          "text": "# 风险提示6\n甲项目方案预算 200 万元，2025-06-05 启动，负责人王五，记录编号 seed1000-0228。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+          "evidence_ids": [
+            "V-b646f97d"
+          ],
+          "revisions": {
+            "V-b646f97d": "f5b88a632b0540f67dc5149bc6b52c04d57db6b9e9ea52c01fecef72af0cd983"
+          }
+        },
+        {
+          "text": "# 执行反馈5\n甲项目方案预算 260 万元，2025-11-22 启动，负责人王五，记录编号 seed1000-0228。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。",
+          "evidence_ids": [
+            "V-b87bcd11"
+          ],
+          "revisions": {
+            "V-b87bcd11": "a446ade796bc9619a7aa1b6e8c26bc41178010ad3db65e825358346be508e4ac"
+          }
+        },
+        {
+          "text": "执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。",
+          "evidence_ids": [
+            "V-f9046d40"
+          ],
+          "revisions": {
+            "V-f9046d40": "52109803524185cc237571dcad5c4b2f14b714861f2542dc77a76745b62a17ce"
+          }
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "topic-a775d1cd1ea6c67791cc40f3",
+      "title": "甲项目功能说明第0041号",
+      "aliases": [
+        "甲项目功能说明第0041号"
+      ],
+      "claims": [
+        {
+          "text": "# 预算管理2\n产品模块支持甲项目预算查询与结算跟踪，由吴十维护，记录编号 seed1000-0040。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。",
+          "evidence_ids": [
+            "V-210749be"
+          ],
+          "revisions": {
+            "V-210749be": "e94a7025fcb2cfd6856549ac7552cb8690ba76556aa29917da768675eb1b7404"
+          }
+        },
+        {
+          "text": "# 风险提示1\n产品模块支持甲项目预算查询与结算跟踪，由王五维护，记录编号 seed1000-0040。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+          "evidence_ids": [
+            "V-2fd9f329"
+          ],
+          "revisions": {
+            "V-2fd9f329": "f00d07ccd317efd5a5313fb841a2385a6f8b70bcfd062cc037a342823139469c"
+          }
+        },
+        {
+          "text": "# 会议安排3\n产品模块支持甲项目预算查询与结算跟踪，由李四维护，记录编号 seed1000-0040。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+          "evidence_ids": [
+            "V-a9bb983d"
+          ],
+          "revisions": {
+            "V-a9bb983d": "ed2a4aa542961d64049b755b2575786d1eb025140aacac48e8bb88abdf1e7a14"
+          }
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "topic-a1ea7e6daba49b8c05003487",
+      "title": "甲项目会议决议第0009号",
+      "aliases": [
+        "甲项目会议决议第0009号"
+      ],
+      "claims": [
+        {
+          "text": "会议决定：由孙八负责该项，编号 seed1000-0008-1。",
+          "evidence_ids": [
+            "V-215c567b"
+          ],
+          "revisions": {
+            "V-215c567b": "f2d7da937cd92ccccaecc8d37e825d62ebca43b28e6f0e10cea4294a6b214669"
+          }
+        },
+        {
+          "text": "会议决定：由周九负责该项，编号 seed1000-0008-0。",
+          "evidence_ids": [
+            "V-6a35c176"
+          ],
+          "revisions": {
+            "V-6a35c176": "a1bf3704df377657b77a66bc0cc1397380a6eb4d12b0c14791acbf7504d8621e"
+          }
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "topic-e3060daf19b96f2e5be67847",
+      "title": "甲项目功能说明第0105号",
+      "aliases": [
+        "甲项目功能说明第0105号"
+      ],
+      "claims": [
+        {
+          "text": "# 风险提示1\n产品模块支持甲项目预算查询与结算跟踪，由王五维护，记录编号 seed1000-0104。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。",
+          "evidence_ids": [
+            "V-2d5200a8"
+          ],
+          "revisions": {
+            "V-2d5200a8": "cf2de5715f9d522ce5338d9752edce49c954746453f1ceb73d347a5ea330c862"
+          }
+        },
+        {
+          "text": "# 会议安排3\n产品模块支持甲项目预算查询与结算跟踪，由王五维护，记录编号 seed1000-0104。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+          "evidence_ids": [
+            "V-82625905"
+          ],
+          "revisions": {
+            "V-82625905": "22fef024115b587a2a5da39d60c49597842446c942a6a18750e036f807b30a3c"
+          }
+        },
+        {
+          "text": "# 预算管理2\n产品模块支持甲项目预算查询与结算跟踪，由王五维护，记录编号 seed1000-0104。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。",
+          "evidence_ids": [
+            "V-95ae768f"
+          ],
+          "revisions": {
+            "V-95ae768f": "7303ef63d295d52d0f95caa4f8ec4af6c32961171f312e10ae89e8b92c6afe1c"
+          }
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "topic-123268f8373e36760a6b6919",
+      "title": "投放预算",
+      "aliases": [
+        "投放预算"
+      ],
+      "claims": [
+        {
+          "text": "甲项目当前投放预算为 180 万元，按季度复核。",
+          "evidence_ids": [
+            "V-37f0c97f"
+          ],
+          "revisions": {
+            "V-37f0c97f": "b9370f6fab521afc71986931ad68a552550bbeaa5c32676c847c692fd98b0fe8"
+          }
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "topic-ca69110ab4dcc40b814d1ff0",
+      "title": "甲项目功能说明第0090号",
+      "aliases": [
+        "甲项目功能说明第0090号"
+      ],
+      "claims": [
+        {
+          "text": "# 风险提示1\n产品模块支持甲项目预算查询与结算跟踪，由钱七维护，记录编号 seed1000-0089。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+          "evidence_ids": [
+            "V-382ccb37"
+          ],
+          "revisions": {
+            "V-382ccb37": "1fdd9c910fc54f44f9fb02588db8956b36ce3b7a47f0ba5c0bc7963e89beecb6"
+          }
+        },
+        {
+          "text": "# 会议安排3\n产品模块支持甲项目预算查询与结算跟踪，由张三维护，记录编号 seed1000-0089。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。",
+          "evidence_ids": [
+            "V-8a4b29e7"
+          ],
+          "revisions": {
+            "V-8a4b29e7": "1d7a909eb933cd1d80ea2b8bb1849c0d5fd3f3f640926010fcb8f6d0abac25af"
+          }
+        },
+        {
+          "text": "# 预算管理2\n产品模块支持甲项目预算查询与结算跟踪，由钱七维护，记录编号 seed1000-0089。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。",
+          "evidence_ids": [
+            "V-bc92ad32"
+          ],
+          "revisions": {
+            "V-bc92ad32": "4f456508087355ac37e995bf7a577186466f8d1783c8c32767b3d51b7c5ae1cc"
+          }
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "topic-6d96002025f0763b05726165",
+      "title": "甲项目会议决议第0018号",
+      "aliases": [
+        "甲项目会议决议第0018号"
+      ],
+      "claims": [
+        {
+          "text": "会议决定：由李四负责该项，编号 seed1000-0017-0。",
+          "evidence_ids": [
+            "V-3d5a8ab1"
+          ],
+          "revisions": {
+            "V-3d5a8ab1": "b02a9d683e9981c174d161da5a5be0d8b5c68b2fe3ad39f4f6b35dae70bb09c7"
+          }
+        },
+        {
+          "text": "会议决定：由周九负责该项，编号 seed1000-0017-1。",
+          "evidence_ids": [
+            "V-a76e65b2"
+          ],
+          "revisions": {
+            "V-a76e65b2": "b533846c5064d0b4e93a2939ccedcc4dd316a2e1f0affc083d72312c54bdaf92"
+          }
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "topic-aef8932ef50712a9a5f8ca3d",
+      "title": "甲项目预算决议第0001号",
+      "aliases": [
+        "甲项目预算决议第0001号"
+      ],
+      "claims": [
+        {
+          "text": "决定：同意，由王五执行，编号 seed1000-0000-0。",
+          "evidence_ids": [
+            "V-3d943533"
+          ],
+          "revisions": {
+            "V-3d943533": "2b0e42cc5e4c8049b59a62d68dac89e07f4e266e8db292524f0bcd470d31d016"
+          }
+        },
+        {
+          "text": "决定：同意，由赵六执行，编号 seed1000-0000-1。",
+          "evidence_ids": [
+            "V-c7b192e4"
+          ],
+          "revisions": {
+            "V-c7b192e4": "ff75dfc76916d3d6326fee3c0aed925e16a702907bfdcedcbf83ca5eaa52947d"
+          }
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "topic-9abd972617f300e2124e8370",
+      "title": "甲项目项目方案第0096号",
+      "aliases": [
+        "甲项目项目方案第0096号"
+      ],
+      "claims": [
+        {
+          "text": "# 项目方案\n甲项目方案预算 260 万元，2025-05-17 启动，负责人王五，记录编号 seed1000-0095。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+          "evidence_ids": [
+            "V-3dcdda54"
+          ],
+          "revisions": {
+            "V-3dcdda54": "f507283b7ef8f1c2ddbdf73be3e715c2a9f68bcacd0e6f7116115f15a2975f98"
+          }
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "topic-de6a0dacc988da5158dd1133",
+      "title": "甲项目预算决议第0014号",
+      "aliases": [
+        "甲项目预算决议第0014号"
+      ],
+      "claims": [
+        {
+          "text": "决定：同意，由王五执行，编号 seed1000-0013-0。",
+          "evidence_ids": [
+            "V-3f567835"
+          ],
+          "revisions": {
+            "V-3f567835": "c02866997294ec3a182d8a630610fb2117984a326b601644e0a2a77548750ae2"
+          }
+        },
+        {
+          "text": "决定：同意，由赵六执行，编号 seed1000-0013-1。",
+          "evidence_ids": [
+            "V-b139b069"
+          ],
+          "revisions": {
+            "V-b139b069": "35ef72ac1042683bdbcf96f1945ce0e8be4d36a03f88450b1e5a53155ef3b9bc"
+          }
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "topic-57a7098d9af5e169f60da268",
+      "title": "甲项目功能说明第0024号",
+      "aliases": [
+        "甲项目功能说明第0024号"
+      ],
+      "claims": [
+        {
+          "text": "# 预算管理2\n产品模块支持甲项目预算查询与结算跟踪，由李四维护，记录编号 seed1000-0023。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。",
+          "evidence_ids": [
+            "V-4462ec38"
+          ],
+          "revisions": {
+            "V-4462ec38": "cc6d3b67414d00284aa1c64a1c9516178f0c55fcbd54f173ac7695e062d9e4f6"
+          }
+        },
+        {
+          "text": "# 会议安排3\n产品模块支持甲项目预算查询与结算跟踪，由张三维护，记录编号 seed1000-0023。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+          "evidence_ids": [
+            "V-83ad8ad5"
+          ],
+          "revisions": {
+            "V-83ad8ad5": "7e9c84e35ec17c38a2a477a779a63cf4d7c675c920b080eec1068c160e4e5518"
+          }
+        },
+        {
+          "text": "# 风险提示1\n产品模块支持甲项目预算查询与结算跟踪，由钱七维护，记录编号 seed1000-0023。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。",
+          "evidence_ids": [
+            "V-8778212c"
+          ],
+          "revisions": {
+            "V-8778212c": "bfffb5d10e060ac1f591606162960b8ef3bde2b265b60c6176395c6365218422"
+          }
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "topic-8594a8f04131c5841d322645",
+      "title": "甲项目历史案例第0003号",
+      "aliases": [
+        "甲项目历史案例第0003号"
+      ],
+      "claims": [
+        {
+          "text": "# 风险提示2\n上次甲项目因排期冲突导致延期，教训是提前确认资源，记录编号 seed1000-0002。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。",
+          "evidence_ids": [
+            "V-59cef88e"
+          ],
+          "revisions": {
+            "V-59cef88e": "1427d59fe77fdc18bc2be6c6942753e89454b90f33294caf12fb1a725fc00c8d"
+          }
+        },
+        {
+          "text": "# 预算管理3\n上次甲项目因排期冲突导致延期，教训是提前确认资源，记录编号 seed1000-0002。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+          "evidence_ids": [
+            "V-71da56c3"
+          ],
+          "revisions": {
+            "V-71da56c3": "8d7b954b9c647dda837aa7eaa14e0944dd2b2f757d799bb534aaa7cfa9dcd923"
+          }
+        },
+        {
+          "text": "# 执行反馈1\n上次甲项目因排期冲突导致延期，教训是提前确认资源，记录编号 seed1000-0002。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。",
+          "evidence_ids": [
+            "V-7657caed"
+          ],
+          "revisions": {
+            "V-7657caed": "84941319d8093fca7da194feba05ccbf524890d603a9462042129e4db7f11f8e"
+          }
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "topic-c807f49b42b9d4bc79f4cf2b",
+      "title": "甲项目功能说明第0110号",
+      "aliases": [
+        "甲项目功能说明第0110号"
+      ],
+      "claims": [
+        {
+          "text": "# 会议安排3\n产品模块支持甲项目预算查询与结算跟踪，由钱七维护，记录编号 seed1000-0109。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。",
+          "evidence_ids": [
+            "V-60520659"
+          ],
+          "revisions": {
+            "V-60520659": "7dc76ae64b9a4a1f0d7e2788961871e5969e9fc3f2093e05ed3bd1ec8c2bb111"
+          }
+        },
+        {
+          "text": "# 预算管理2\n产品模块支持甲项目预算查询与结算跟踪，由吴十维护，记录编号 seed1000-0109。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。",
+          "evidence_ids": [
+            "V-9cdb1ead"
+          ],
+          "revisions": {
+            "V-9cdb1ead": "043751244806ca7abdb03efaa90501ca763ed39b17fd21e097a9ce1ae9bb6920"
+          }
+        },
+        {
+          "text": "# 风险提示1\n产品模块支持甲项目预算查询与结算跟踪，由钱七维护，记录编号 seed1000-0109。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。",
+          "evidence_ids": [
+            "V-fb4e342d"
+          ],
+          "revisions": {
+            "V-fb4e342d": "a1b1a7d4b7fb79a512ac3893390425cb6745dab436059868918e4f15a6eff112"
+          }
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "topic-6c5c9c16898448a995777b2c",
+      "title": "甲项目项目方案第0342号",
+      "aliases": [
+        "甲项目项目方案第0342号"
+      ],
+      "claims": [
+        {
+          "text": "# 项目方案\n甲项目方案预算 200 万元，2025-06-25 启动，负责人周九，记录编号 seed1000-0341。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。",
+          "evidence_ids": [
+            "V-61283257"
+          ],
+          "revisions": {
+            "V-61283257": "257c5f0c47809087c03137ecd192e3d2e14749738b37812e454a6a38c2aa37d1"
+          }
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "topic-ea7ecaf504e24349c6d98be7",
+      "title": "甲项目历史案例第0197号",
+      "aliases": [
+        "甲项目历史案例第0197号"
+      ],
+      "claims": [
+        {
+          "text": "# 历史案例\n上次甲项目因排期冲突导致延期，教训是提前确认资源，记录编号 seed1000-0196。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n补充条款：本条记录需经项目负责人复核后归档。",
+          "evidence_ids": [
+            "V-6b28876d"
+          ],
+          "revisions": {
+            "V-6b28876d": "82a746c4119829820aff4fce45f54a284c72db949bada5a36b6ec67082341801"
+          }
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "topic-8983b4d674fa677ff096cdc3",
+      "title": "甲项目预算决议第0036号",
+      "aliases": [
+        "甲项目预算决议第0036号"
+      ],
+      "claims": [
+        {
+          "text": "决定：同意，由张三执行，编号 seed1000-0035-1。",
+          "evidence_ids": [
+            "V-74bc4e72"
+          ],
+          "revisions": {
+            "V-74bc4e72": "9dedede7680988b28ab56966ae067bd3d45c796f9635e3ecaa8af6b8b1b9d0f1"
+          }
+        },
+        {
+          "text": "决定：同意，由吴十执行，编号 seed1000-0035-0。",
+          "evidence_ids": [
+            "V-b3a77556"
+          ],
+          "revisions": {
+            "V-b3a77556": "d4da8bd495087ababd9d180734cb184f73806417bc6fefbb839d4098736e85f3"
+          }
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "topic-e8271d4a3733c489765a45b4",
+      "title": "甲项目预算决议第0027号",
+      "aliases": [
+        "甲项目预算决议第0027号"
+      ],
+      "claims": [
+        {
+          "text": "决定：同意，由孙八执行，编号 seed1000-0026-0。",
+          "evidence_ids": [
+            "V-75ec45c9"
+          ],
+          "revisions": {
+            "V-75ec45c9": "4c94e207043ca3447a98e4c7c76a2b18634ee973df35fc0e5699b367bbb956e4"
+          }
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "topic-47f8678a7243751f9a8afcf1",
+      "title": "十月份项目进展",
+      "aliases": [
+        "十月份项目进展"
+      ],
+      "claims": [
+        {
+          "text": "十月份甲项目完成灰度上线，故障率下降。",
+          "evidence_ids": [
+            "V-88b5863d"
+          ],
+          "revisions": {
+            "V-88b5863d": "dbc7dcee3bd16f1823a6742626e5bddfd5b94eebc769cffaad6f8754f85082ac"
+          }
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "topic-5ab3976474b6e0697b931f43",
+      "title": "甲项目预算决议第0021号",
+      "aliases": [
+        "甲项目预算决议第0021号"
+      ],
+      "claims": [
+        {
+          "text": "决定：同意，由张三执行，编号 seed1000-0020-0。",
+          "evidence_ids": [
+            "V-bca01f20"
+          ],
+          "revisions": {
+            "V-bca01f20": "5d77ec344808a9704c3c8bad64e5edebf15cac30c9bdd9907e59d75ae95b3518"
+          }
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "topic-5481d82c482f83b85c6be239",
+      "title": "甲项目会议决议第0034号",
+      "aliases": [
+        "甲项目会议决议第0034号"
+      ],
+      "claims": [
+        {
+          "text": "会议决定：由钱七负责该项，编号 seed1000-0033-0。",
+          "evidence_ids": [
+            "V-d0821b56"
+          ],
+          "revisions": {
+            "V-d0821b56": "c75e75f823538d0d8b84785b3968eeb0cf19f2dd6f9a001c414351f81a325027"
+          }
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "topic-78ce7662a878882ce38abd6e",
+      "title": "甲项目会议决议第0045号",
+      "aliases": [
+        "甲项目会议决议第0045号"
+      ],
+      "claims": [
+        {
+          "text": "会议决定：由周九负责该项，编号 seed1000-0044-0。",
+          "evidence_ids": [
+            "V-ea968585"
+          ],
+          "revisions": {
+            "V-ea968585": "576ba9eccc6ce914b8408b2c82bb4efdc4b6021e4aed096b4cf2aeed335b7e14"
+          }
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "topic-b91cba14e7a9cddc0e15260e",
+      "title": "甲项目历史案例第0161号",
+      "aliases": [
+        "甲项目历史案例第0161号"
+      ],
+      "claims": [
+        {
+          "text": "# 历史案例\n上次甲项目因排期冲突导致延期，教训是提前确认资源，记录编号 seed1000-0160。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。",
+          "evidence_ids": [
+            "V-eaae091d"
+          ],
+          "revisions": {
+            "V-eaae091d": "90e05921f1c66c8864acd77ff6c3c612bf921c36d4b88cde53fe862486932cf2"
+          }
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "topic-41f09530991d9c1e30006089",
+      "title": "甲项目历史案例第0232号",
+      "aliases": [
+        "甲项目历史案例第0232号"
+      ],
+      "claims": [
+        {
+          "text": "# 历史案例\n上次甲项目因排期冲突导致延期，教训是提前确认资源，记录编号 seed1000-0231。\n补充条款：本条记录需经项目负责人复核后归档。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。",
+          "evidence_ids": [
+            "V-f4d21a22"
+          ],
+          "revisions": {
+            "V-f4d21a22": "815ed39a89584d5b0ad4f99dad6c149aae7d202f32fad4bfa967be90a362b43c"
+          }
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "topic-7347d19f168be88e8814bea3",
+      "title": "甲项目项目方案第0351号",
+      "aliases": [
+        "甲项目项目方案第0351号"
+      ],
+      "claims": [
+        {
+          "text": "# 项目方案\n甲项目方案预算 200 万元，2025-06-08 启动，负责人张三，记录编号 seed1000-0350。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n补充条款：本条记录需经项目负责人复核后归档。\n范围限定：仅适用于本条记录所述场景，不自动延伸到其他项目。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。\n执行说明：相关数值以正式批复文件为准，讨论过程不作为最终依据。",
+          "evidence_ids": [
+            "V-ff3b31b2"
+          ],
+          "revisions": {
+            "V-ff3b31b2": "c3a4ed6e03981ce7cbf7c33665fe93fe1c046d4720e4efc42f253298b84ee63f"
+          }
+        }
+      ],
+      "links": []
+    }
+  ],
+  "recompiled": [
+    "V-02b549db",
+    "V-087883aa",
+    "V-08b90e23",
+    "V-0e4ee143",
+    "V-0e71ce7a",
+    "V-0ece3e26",
+    "V-121c03a9",
+    "V-14fbfcc2",
+    "V-1ea0e34e",
+    "V-210749be",
+    "V-215c567b",
+    "V-2344e3fc",
+    "V-29acde19",
+    "V-2d5200a8",
+    "V-2dcaa70b",
+    "V-2fd9f329",
+    "V-34821e85",
+    "V-37f0c97f",
+    "V-382ccb37",
+    "V-38405138",
+    "V-3d5a8ab1",
+    "V-3d943533",
+    "V-3dcdda54",
+    "V-3f567835",
+    "V-3fd253d4",
+    "V-4368be72",
+    "V-4462ec38",
+    "V-4d8fca22",
+    "V-52aab6a8",
+    "V-532ccb39",
+    "V-540c4d87",
+    "V-582bc624",
+    "V-59cef88e",
+    "V-5aa1a76c",
+    "V-5d514b51",
+    "V-5f5fbfc8",
+    "V-60520659",
+    "V-61283257",
+    "V-670e06cc",
+    "V-6941182c",
+    "V-6a35c176",
+    "V-6b28876d",
+    "V-6f11b734",
+    "V-71da56c3",
+    "V-74bc4e72",
+    "V-75ec45c9",
+    "V-7657caed",
+    "V-7db60994",
+    "V-7dcd28f5",
+    "V-80c49dee",
+    "V-82625905",
+    "V-83ad8ad5",
+    "V-8778212c",
+    "V-8781e95c",
+    "V-88b5863d",
+    "V-8a4b29e7",
+    "V-93d21276",
+    "V-95ae768f",
+    "V-95d674a4",
+    "V-9cdb1ead",
+    "V-a08958ac",
+    "V-a094d624",
+    "V-a34c0a48",
+    "V-a39ee758",
+    "V-a76e65b2",
+    "V-a9bb983d",
+    "V-ab66a639",
+    "V-af82d569",
+    "V-afc2c86d",
+    "V-afcc4afb",
+    "V-b139b069",
+    "V-b3a77556",
+    "V-b646f97d",
+    "V-b87bcd11",
+    "V-b8a0a3ad",
+    "V-b9c6541b",
+    "V-bc27ea04",
+    "V-bc92ad32",
+    "V-bca01f20",
+    "V-bdb2bfb8",
+    "V-c50b3a20",
+    "V-c7b192e4",
+    "V-c825d7db",
+    "V-ca8508c7",
+    "V-d0821b56",
+    "V-dd86de91",
+    "V-ea968585",
+    "V-eaae091d",
+    "V-f4d21a22",
+    "V-f9046d40",
+    "V-fb4e342d",
+    "V-fbf44f78",
+    "V-feb37431",
+    "V-ff3b31b2"
+  ],
+  "removed": [],
+  "status": "已发布",
+  "fingerprint": "31c0aa75a48e56519b8110398c1b7067708eeb51f3306ec963233990c5851047",
+  "origin": "旧系统已激活原文基线：无新增结论，未调用模型",
+  "published_by": "u_zhang"
+}

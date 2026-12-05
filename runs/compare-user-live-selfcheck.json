@@ -1,0 +1,35 @@
+{
+  "入口": "本机8765",
+  "身份": "u_wang",
+  "请求": {
+    "question": "甲项目和乙项目谁的投放预算高？",
+    "space_id": "space_jia",
+    "space_ids": [
+      "space_jia",
+      "space_yi"
+    ],
+    "session_id": "7d3cc7448db049bd8ff4405cefc70145"
+  },
+  "回答": "按生效数据规则比较：乙项目 280万元 > 甲项目 180万元，乙项目更高。\n甲项目当前投放预算为180万元，乙项目最高方案预算为280万元。因此，乙项目的投放预算更高。 [V-37f0c97f] [V-33ee0e62]",
+  "裁决": {
+    "route": "answer",
+    "evidence_ok": true,
+    "verdict": "pass"
+  },
+  "证据": [
+    "V-37f0c97f",
+    "V-08b90e23",
+    "V-14fbfcc2",
+    "V-33ee0e62",
+    "V-5c9d8d9f",
+    "V-6de6394a"
+  ],
+  "轨迹": "D:\\harmes\\byte-challenge\\runs\\traces\\http-e894fc183dc24514b1b568ae90af239a.json",
+  "检查": {
+    "目标项目准确": false,
+    "待对齐而不放行": false,
+    "明示缺少口径": true,
+    "未断言排名": false
+  },
+  "通过": false
+}

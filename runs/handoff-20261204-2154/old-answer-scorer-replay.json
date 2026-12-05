@@ -1,0 +1,21 @@
+{
+  "note": "旧答卷用新评分器的文本维度离线回放；S-03 必须从绿变红。",
+  "old_file": "D:\\harmes\\byte-challenge\\runs\\harness-v2-acceptance-final.json",
+  "source_of_reply": "冻结答卷原样 reply，未修改、未重跑",
+  "cases": [
+    {
+      "id": "S-03",
+      "question": "甲预决-0001这个文号的记录内容是什么？",
+      "old_passed": true,
+      "new_text_passed": false,
+      "required_missing": [
+        "未记载议题"
+      ],
+      "forbidden_hit": [
+        "按事件日期未找到"
+      ],
+      "tool_result_dimension": "旧答卷未存工具结构化 data，不可回放",
+      "flipped": true
+    }
+  ]
+}

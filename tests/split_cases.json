@@ -1,0 +1,66 @@
+{
+  "说明": "冻结的切分验收样例（先于实现冻结）。chunk.text === content[start:end] 必须恒成立（左闭右开）；相邻块是同一材料的不同片段（同一 source_revision_id），不是前后版本。测试脚本按这里的断言逐条校验实现。",
+  "global_rules": [
+    "单次输入上限 100,000 字符，超限 400",
+    "每个输出片段携带来源修订标识（source_revision_id）与字符起止位置，可从快照还原原文",
+    "切分候选不发布规则：生效只能由负责人确认环节产生"
+  ],
+  "samples": [
+    {
+      "id": "S-01",
+      "name": "601 字连续正文（无换行）",
+      "source_type": "product_doc",
+      "content_spec": { "kind": "repeat", "char": "甲", "count": 601 },
+      "assert": {
+        "chunk_count": 2,
+        "chunk_lengths_exact": [600, 1],
+        "chunks_in_original_order": true,
+        "text_equals_span": true,
+        "restores_original": true
+      }
+    },
+    {
+      "id": "S-02",
+      "name": "含『尚未确认』的群聊记录",
+      "source_type": "group_chat",
+      "content_spec": {
+        "kind": "literal",
+        "value": "运营群讨论\n预算组说：尚未确认新预算方案，先按现行的走。\n负责人拍板：项目A投放预算上调至 260 万元。"
+      },
+      "assert": {
+        "candidate_count": 2,
+        "candidate_texts_exact": [
+          "预算组说：尚未确认新预算方案，先按现行的走。",
+          "负责人拍板：项目A投放预算上调至 260 万元。"
+        ],
+        "critical_rule": "关键词只挑候选不批准：『尚未确认』含『确认』被挑出属预期行为；候选一律 review_status=candidate，不自动生效",
+        "text_equals_span": true
+      }
+    },
+    {
+      "id": "S-03",
+      "name": "零命中且超长的会议记录",
+      "source_type": "meeting_note",
+      "content_spec": {
+        "kind": "paragraphs",
+        "paragraphs": [
+          { "prefix": "段1：", "body_repeat": "讨论过程与数据回顾", "body_times": 60 },
+          { "prefix": "段2：", "body_repeat": "讨论过程与数据回顾", "body_times": 60 },
+          { "prefix": "段3：", "body_repeat": "讨论过程与数据回顾", "body_times": 60 },
+          { "prefix": "段4：", "body_repeat": "讨论过程与数据回顾", "body_times": 60 }
+        ],
+        "join": "\n"
+      },
+      "assert": {
+        "hit_count_zero": true,
+        "fallback_rule": "零命中不丢弃：整篇回退普通分块，原文全量保留",
+        "chunk_count": 4,
+        "chunk_lengths_exact": [543, 543, 543, 543],
+        "note": "每段 3 字前缀(段N：) + 9字×60 = 543；初版冻结值 544 为冻结方算术笔误，2026-11-27 修正并记录",
+        "all_within_600": true,
+        "restores_original": true,
+        "no_publish": "回退产生的块同样只是候选"
+      }
+    }
+  ]
+}

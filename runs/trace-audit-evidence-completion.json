@@ -1,0 +1,27 @@
+{
+  "note": "工程审计口径；不签放量许可。24h×2 窗口、双人核准、负责人冻结门槛另行完成。",
+  "source": "runs/evidence-completion-abc-REAL.json",
+  "runs": 63,
+  "runtime_fingerprint": "b773a33f48218e555ad90e0bccbb4560e423b1e75a609db0de3a7e542123aef1",
+  "model": "qwen-flash",
+  "repeats": 3,
+  "first_read_pages": 1,
+  "delegated_runs": 3,
+  "first_read_mismatch": [],
+  "checks": {
+    "trace_id_unique": true,
+    "fingerprint_bound_to_all_runs": true,
+    "five_layer_spans_present": true,
+    "no_error_or_missing_usage": true,
+    "provider_usage_covered": true,
+    "three_stage_locators_present": true,
+    "mode_semantics_match": true,
+    "trigger_enum_valid": true,
+    "delegation_spans_and_refs": true,
+    "no_fake_supplement_refs": true,
+    "same_first_read_across_abc": true,
+    "no_question_body_in_audit": true
+  },
+  "passed": 12,
+  "total": 12
+}

@@ -1,0 +1,206 @@
+{
+  "format": "wiki-delta-1",
+  "parent": "689ca8a79e194cf8aee1bef9bd1b5a99",
+  "depth": 1,
+  "ops": [
+    [
+      "remove",
+      [
+        "origin"
+      ]
+    ],
+    [
+      "remove",
+      [
+        "published_by"
+      ]
+    ],
+    [
+      "set",
+      [
+        "activation"
+      ],
+      {
+        "id": "V-45699b8f",
+        "project": "proj_yi",
+        "topic": "演示投放预算决议f7594e",
+        "knowledge_type": "rule",
+        "active": true,
+        "replace_id": "",
+        "prior": "d477092bb73554b5f7b3e696683a342c76579bf13dd78bd0543ba6bf5f59b118",
+        "replaced_revision": null,
+        "stamp": "2026-12-03 00:04:07.341545",
+        "prior_stamp": "2026-12-03 00:04:06.425109",
+        "replaced_stamp": null
+      }
+    ],
+    [
+      "set",
+      [
+        "added"
+      ],
+      [
+        "V-45699b8f"
+      ]
+    ],
+    [
+      "set",
+      [
+        "changed"
+      ],
+      []
+    ],
+    [
+      "set",
+      [
+        "compile_cost"
+      ],
+      {
+        "model_calls": 1,
+        "model_input_rows": 1,
+        "cache_hits": 0
+      }
+    ],
+    [
+      "set",
+      [
+        "coverage",
+        "V-45699b8f"
+      ],
+      [
+        "topic-925b9a77f3b19509faebbc1b"
+      ]
+    ],
+    [
+      "set",
+      [
+        "draft_id"
+      ],
+      "58a0a70909474a46aa319f70d689748e"
+    ],
+    [
+      "set",
+      [
+        "fingerprint"
+      ],
+      "48df56b96ca443582fed0893c36cbccd8659b987dead1b14156c99bafef58595"
+    ],
+    [
+      "splice",
+      [
+        "page_order"
+      ],
+      26,
+      0,
+      [
+        "topic-925b9a77f3b19509faebbc1b"
+      ]
+    ],
+    [
+      "set",
+      [
+        "pages",
+        "topic-925b9a77f3b19509faebbc1b"
+      ],
+      {
+        "id": "topic-925b9a77f3b19509faebbc1b",
+        "title": "演示投放预算决议f7594e",
+        "aliases": [
+          "演示投放预算决议f7594e"
+        ],
+        "claims": [
+          {
+            "text": "经项目组季度评审，proj_yi本年度渠道投放预算核定为 731 万元，覆盖全年搜索与信息流投放，由市场部统一结算。",
+            "evidence_ids": [
+              "V-45699b8f"
+            ],
+            "revisions": {
+              "V-45699b8f": "70394233f3968e89af77031e8401716eac2fede5230d86265068a59f6f512599"
+            }
+          },
+          {
+            "text": "本条记录需经预算负责人复核后归档。",
+            "evidence_ids": [
+              "V-45699b8f"
+            ],
+            "revisions": {
+              "V-45699b8f": "70394233f3968e89af77031e8401716eac2fede5230d86265068a59f6f512599"
+            }
+          }
+        ],
+        "links": []
+      }
+    ],
+    [
+      "set",
+      [
+        "parent"
+      ],
+      "689ca8a79e194cf8aee1bef9bd1b5a99"
+    ],
+    [
+      "splice",
+      [
+        "recompiled"
+      ],
+      0,
+      44,
+      [
+        "V-45699b8f"
+      ]
+    ],
+    [
+      "set",
+      [
+        "records",
+        "V-45699b8f"
+      ],
+      {
+        "id": "V-45699b8f",
+        "project": "proj_yi",
+        "scope": "project_specific",
+        "topic": "演示投放预算决议f7594e",
+        "content": "演示投放预算决议f7594e\n经项目组季度评审，proj_yi本年度渠道投放预算核定为 731 万元，覆盖全年搜索与信息流投放，由市场部统一结算。\n补充条款：本条记录需经预算负责人复核后归档。",
+        "knowledge_type": "rule",
+        "source_id": "p0a-f7594e",
+        "source_revision_id": "p0a-f7594e",
+        "source": "预算批复f7594e",
+        "source_type": "project_plan",
+        "document_generated_at": "2026-01-10 09:30:00",
+        "updated_at": "2026-12-03 00:04:07.341545",
+        "active": true,
+        "status": "active",
+        "start": 0,
+        "end": 96,
+        "section_path": "[]",
+        "space_id": "space_yi",
+        "version": "",
+        "supersedes": "",
+        "effective_date": "",
+        "effective_to": "",
+        "created_at": "2026-12-03 00:04:07.341545",
+        "confirmed_by": "",
+        "confirmed_at": "",
+        "tags": [],
+        "applicability_type": "single_project",
+        "applicable_project_id": "proj_yi"
+      }
+    ],
+    [
+      "set",
+      [
+        "revisions",
+        "V-45699b8f"
+      ],
+      "70394233f3968e89af77031e8401716eac2fede5230d86265068a59f6f512599"
+    ],
+    [
+      "set",
+      [
+        "status"
+      ],
+      "待负责人审核"
+    ]
+  ],
+  "checksum": "362a6cb4a42d547a325fbfeb133f47dcd956bdb76e6e3b696a2fb5c94b0d08a1"
+}

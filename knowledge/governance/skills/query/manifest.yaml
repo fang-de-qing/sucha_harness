@@ -1,0 +1,25 @@
+{
+  "id": "query",
+  "version": "1.0.0",
+  "kind": "handler",
+  "allowed_tools": [
+    "read_index",
+    "read_pages",
+    "read_original_evidence"
+  ],
+  "steps": [
+    "读取授权地图",
+    "定位主题及已审核专题",
+    "回查原始证据",
+    "主控校验与成文"
+  ],
+  "output_contract": [
+    "candidates",
+    "pages",
+    "count"
+  ],
+  "budget": {
+    "max_evidence_chars": 24000,
+    "max_seed_pages": 3
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "说明": "一次性本地初始化配置：首位负责人由此写入，不开放『首个请求自封负责人』（任务单任务三）。执行 python scripts/migrate.py 时幂等落库（INSERT IGNORE）。",
+  "created_by": "bootstrap",
+  "projects": [
+    { "project_id": "proj_jia", "display": "甲", "owners": ["u_zhang"], "members": ["u_wang", "u_chen"] },
+    { "project_id": "proj_yi", "display": "乙", "owners": ["u_li"], "members": ["u_wang", "u_sun"] },
+    { "project_id": "proj_bing", "display": "丙", "owners": ["u_zhao"], "members": ["u_wang", "u_zhou"] }
+  ],
+  "public_space": {
+    "说明": "团队公共空间（知识库结构完善·验收预置）：维护者可发布公共知识；reader 为显式授予的演示团队成员——项目负责人不自动获得公共权限。",
+    "space_id": "space_team_public",
+    "maintainers": ["u_pub"],
+    "readers": ["u_zhang", "u_li", "u_zhao", "u_wang"]
+  },
+  "demo_identities": {
+    "说明": "前端演示身份下拉的数据源。user_id 列表从 project_members 表实时查询，此处只配中文显示名。身份的角色/空间归属由 /api/meta 从成员表实时算出，前端零写死。u_ghost 无权限反例不在表内，仅自动化测试用 X-User-Id 直连，不进演示下拉。",
+    "labels": {
+      "u_wang": "小王",
+      "u_zhang": "小张",
+      "u_li": "小李",
+      "u_zhao": "小赵",
+      "u_chen": "小陈",
+      "u_sun": "小孙",
+      "u_zhou": "小周",
+      "u_pub": "公共维护者"
+    }
+  }
+}

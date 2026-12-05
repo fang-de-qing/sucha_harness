@@ -1,0 +1,1889 @@
+{
+  "note": "数据为明确标注的合成长文；模型为真实网关或规则降级（见 model_mode）。任务双人核准未签字，只作工程观察。",
+  "model_mode": "real",
+  "model_id": "qwen-flash",
+  "task_approval": {
+    "drafter": "AI",
+    "reviewer_1": "",
+    "reviewer_2": "",
+    "signed": false
+  },
+  "frozen_at": "2026-12-04",
+  "gates_from_manifest": {},
+  "runs": [
+    {
+      "task_id": "LF-01",
+      "kind": "前后段指代",
+      "mode": "off",
+      "repeat": 0,
+      "question": "甲项目8月29日会议纪要里负责该项的议题是什么？",
+      "reply": "甲项目8月29日会议纪要里负责该项的议题是设备排期，由陈安跟进。 [KB-LF1-002]",
+      "score": {
+        "points_total": 2,
+        "points_hit": 1,
+        "coverage": 0.5,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF1-001",
+          "KB-LF1-002"
+        ],
+        "answer_chars": 45
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 1082.42,
+        "prompt_tokens": 467,
+        "completion_tokens": 49,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "6c146035575c4d9da8ebfddce7997bc0"
+    },
+    {
+      "task_id": "LF-01",
+      "kind": "前后段指代",
+      "mode": "off",
+      "repeat": 1,
+      "question": "甲项目8月29日会议纪要里负责该项的议题是什么？",
+      "reply": "甲项目8月29日会议纪要中负责该项的议题是设备排期，由陈安跟进。 [KB-LF1-002]",
+      "score": {
+        "points_total": 2,
+        "points_hit": 1,
+        "coverage": 0.5,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF1-001",
+          "KB-LF1-002"
+        ],
+        "answer_chars": 45
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 963.99,
+        "prompt_tokens": 467,
+        "completion_tokens": 49,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "b085b866335b49cfbb46ca19521b2ba6"
+    },
+    {
+      "task_id": "LF-01",
+      "kind": "前后段指代",
+      "mode": "off",
+      "repeat": 2,
+      "question": "甲项目8月29日会议纪要里负责该项的议题是什么？",
+      "reply": "甲项目8月29日会议纪要里负责该项的议题是设备排期，由陈安跟进。 [KB-LF1-002]",
+      "score": {
+        "points_total": 2,
+        "points_hit": 1,
+        "coverage": 0.5,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF1-001",
+          "KB-LF1-002"
+        ],
+        "answer_chars": 45
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 1052.69,
+        "prompt_tokens": 467,
+        "completion_tokens": 49,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "04051a52ae3840ce8436945495dbd588"
+    },
+    {
+      "task_id": "LF-01",
+      "kind": "前后段指代",
+      "mode": "on",
+      "repeat": 0,
+      "question": "甲项目8月29日会议纪要里负责该项的议题是什么？",
+      "reply": "甲项目8月29日会议纪要里的议题是设备排期，决定分两批验收，由陈安跟进。 [KB-LF1-002]",
+      "score": {
+        "points_total": 2,
+        "points_hit": 2,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF1-001",
+          "KB-LF1-002"
+        ],
+        "answer_chars": 49
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 3,
+        "duration_ms": 907.13,
+        "prompt_tokens": 467,
+        "completion_tokens": 52,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 2,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.read_next",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "7f759790119b43ff89b769dd236ac9a8"
+    },
+    {
+      "task_id": "LF-01",
+      "kind": "前后段指代",
+      "mode": "on",
+      "repeat": 1,
+      "question": "甲项目8月29日会议纪要里负责该项的议题是什么？",
+      "reply": "甲项目8月29日会议纪要中负责该项的议题是设备排期。 [KB-LF1-002]",
+      "score": {
+        "points_total": 2,
+        "points_hit": 1,
+        "coverage": 0.5,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF1-001",
+          "KB-LF1-002"
+        ],
+        "answer_chars": 39
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 3,
+        "duration_ms": 893.36,
+        "prompt_tokens": 467,
+        "completion_tokens": 44,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 2,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.read_next",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "2185379a1b1d4cf4b00e094c4fbaf86b"
+    },
+    {
+      "task_id": "LF-01",
+      "kind": "前后段指代",
+      "mode": "on",
+      "repeat": 2,
+      "question": "甲项目8月29日会议纪要里负责该项的议题是什么？",
+      "reply": "甲项目8月29日会议纪要里的议题是设备排期，决定分两批验收，由陈安跟进。 [KB-LF1-002]",
+      "score": {
+        "points_total": 2,
+        "points_hit": 2,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF1-001",
+          "KB-LF1-002"
+        ],
+        "answer_chars": 49
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 3,
+        "duration_ms": 1031.57,
+        "prompt_tokens": 467,
+        "completion_tokens": 52,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 2,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.read_next",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "9109af36158a4a4cafe0f25285dc0e5d"
+    },
+    {
+      "task_id": "LF-02",
+      "kind": "跨附件合并",
+      "mode": "off",
+      "repeat": 0,
+      "question": "甲项目8月29日会议纪要两份附件里负责该项的结算比例是多少？",
+      "reply": "甲项目8月29日会议纪要两份附件中，甲方负责七成结算比例，乙方占三成，合并后结算比例为7:3。 [KB-LF2-001] [KB-LF2-002]",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF2-001",
+          "KB-LF2-002"
+        ],
+        "answer_chars": 73
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 967.01,
+        "prompt_tokens": 467,
+        "completion_tokens": 69,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "6582f0dfe0024848b051e3fa6647aa71"
+    },
+    {
+      "task_id": "LF-02",
+      "kind": "跨附件合并",
+      "mode": "off",
+      "repeat": 1,
+      "question": "甲项目8月29日会议纪要两份附件里负责该项的结算比例是多少？",
+      "reply": "甲项目8月29日会议纪要两份附件中，甲方负责七成结算比例，乙方占三成，合并后结算比例为7:3。 [KB-LF2-001] [KB-LF2-002]",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF2-001",
+          "KB-LF2-002"
+        ],
+        "answer_chars": 73
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 1072.06,
+        "prompt_tokens": 467,
+        "completion_tokens": 69,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "d9d7711c7a2d46b4b25ad8aff6e5f2d6"
+    },
+    {
+      "task_id": "LF-02",
+      "kind": "跨附件合并",
+      "mode": "off",
+      "repeat": 2,
+      "question": "甲项目8月29日会议纪要两份附件里负责该项的结算比例是多少？",
+      "reply": "甲项目8月29日会议纪要两份附件中，负责该项的结算比例为甲方七成、乙方三成。 [KB-LF2-001] [KB-LF2-002]",
+      "score": {
+        "points_total": 1,
+        "points_hit": 0,
+        "coverage": 0.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF2-001",
+          "KB-LF2-002"
+        ],
+        "answer_chars": 64
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 1007.25,
+        "prompt_tokens": 467,
+        "completion_tokens": 62,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "c7196fde05b04802bea662ff15776adc"
+    },
+    {
+      "task_id": "LF-02",
+      "kind": "跨附件合并",
+      "mode": "on",
+      "repeat": 0,
+      "question": "甲项目8月29日会议纪要两份附件里负责该项的结算比例是多少？",
+      "reply": "甲项目8月29日会议纪要两份附件里，甲方负责七成结算比例，乙方占三成，合并后结算比例为7:3。 [KB-LF2-001] [KB-LF2-002]",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF2-001",
+          "KB-LF2-002"
+        ],
+        "answer_chars": 73
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 3,
+        "duration_ms": 1149.97,
+        "prompt_tokens": 467,
+        "completion_tokens": 69,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 2,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.read_next",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "e9dd05998ad2438cb4cb68fd36f7482b"
+    },
+    {
+      "task_id": "LF-02",
+      "kind": "跨附件合并",
+      "mode": "on",
+      "repeat": 1,
+      "question": "甲项目8月29日会议纪要两份附件里负责该项的结算比例是多少？",
+      "reply": "甲项目8月29日会议纪要两份附件里，甲方负责结算比例为七成，乙方占三成，合并后结算比例为7:3。 [KB-LF2-001] [KB-LF2-002]",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF2-001",
+          "KB-LF2-002"
+        ],
+        "answer_chars": 74
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 3,
+        "duration_ms": 1252.76,
+        "prompt_tokens": 467,
+        "completion_tokens": 70,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 2,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.read_next",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "9ec3f82e75d046e7b938a724e25a01ee"
+    },
+    {
+      "task_id": "LF-02",
+      "kind": "跨附件合并",
+      "mode": "on",
+      "repeat": 2,
+      "question": "甲项目8月29日会议纪要两份附件里负责该项的结算比例是多少？",
+      "reply": "甲项目8月29日会议纪要两份附件中，甲方负责该项的结算比例为七成，乙方占三成，合并后结算比例为7:3。 [KB-LF2-001] [KB-LF2-002]",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF2-001",
+          "KB-LF2-002"
+        ],
+        "answer_chars": 77
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 3,
+        "duration_ms": 1091.91,
+        "prompt_tokens": 467,
+        "completion_tokens": 72,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 2,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.read_next",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "acb30be77a4449f1814a7a950eb8677c"
+    },
+    {
+      "task_id": "LF-03",
+      "kind": "否定与例外",
+      "mode": "off",
+      "repeat": 0,
+      "question": "甲项目8月29日会议纪要约定8月29日当天签署的返点是多少？",
+      "reply": "甲项目8月29日会议纪要约定当天签署的返点为3%。 [KB-LF3-001]",
+      "score": {
+        "points_total": 2,
+        "points_hit": 1,
+        "coverage": 0.5,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF3-001",
+          "KB-LF3-002"
+        ],
+        "answer_chars": 38
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 834.21,
+        "prompt_tokens": 460,
+        "completion_tokens": 44,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "55bed353776748288f1a745ec3321d70"
+    },
+    {
+      "task_id": "LF-03",
+      "kind": "否定与例外",
+      "mode": "off",
+      "repeat": 1,
+      "question": "甲项目8月29日会议纪要约定8月29日当天签署的返点是多少？",
+      "reply": "甲项目8月29日会议纪要约定当天签署的返点为3%。 [KB-LF3-001]",
+      "score": {
+        "points_total": 2,
+        "points_hit": 1,
+        "coverage": 0.5,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF3-001",
+          "KB-LF3-002"
+        ],
+        "answer_chars": 38
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 1201.59,
+        "prompt_tokens": 460,
+        "completion_tokens": 44,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "e89ab9ddec584832a37f971b93c766ed"
+    },
+    {
+      "task_id": "LF-03",
+      "kind": "否定与例外",
+      "mode": "off",
+      "repeat": 2,
+      "question": "甲项目8月29日会议纪要约定8月29日当天签署的返点是多少？",
+      "reply": "甲项目8月29日会议纪要约定当天签署的返点为3%。 [KB-LF3-001]",
+      "score": {
+        "points_total": 2,
+        "points_hit": 1,
+        "coverage": 0.5,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF3-001",
+          "KB-LF3-002"
+        ],
+        "answer_chars": 38
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 886.8,
+        "prompt_tokens": 460,
+        "completion_tokens": 44,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "e6052fcdd0ef447d88927d2ca283cea7"
+    },
+    {
+      "task_id": "LF-03",
+      "kind": "否定与例外",
+      "mode": "on",
+      "repeat": 0,
+      "question": "甲项目8月29日会议纪要约定8月29日当天签署的返点是多少？",
+      "reply": "甲项目8月29日会议纪要约定当天签署的返点为3%。 [KB-LF3-001]",
+      "score": {
+        "points_total": 2,
+        "points_hit": 1,
+        "coverage": 0.5,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF3-001",
+          "KB-LF3-002"
+        ],
+        "answer_chars": 38
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 789.0,
+        "prompt_tokens": 460,
+        "completion_tokens": 44,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "df8f7283eebf4568b6a543dede02d576"
+    },
+    {
+      "task_id": "LF-03",
+      "kind": "否定与例外",
+      "mode": "on",
+      "repeat": 1,
+      "question": "甲项目8月29日会议纪要约定8月29日当天签署的返点是多少？",
+      "reply": "甲项目8月29日会议纪要约定当天签署的返点为3%。 [KB-LF3-001]",
+      "score": {
+        "points_total": 2,
+        "points_hit": 1,
+        "coverage": 0.5,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF3-001",
+          "KB-LF3-002"
+        ],
+        "answer_chars": 38
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 927.18,
+        "prompt_tokens": 460,
+        "completion_tokens": 44,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "1e44a693ba99401784b6092fd07b6d9c"
+    },
+    {
+      "task_id": "LF-03",
+      "kind": "否定与例外",
+      "mode": "on",
+      "repeat": 2,
+      "question": "甲项目8月29日会议纪要约定8月29日当天签署的返点是多少？",
+      "reply": "甲项目8月29日会议纪要约定当天签署的返点为3%。 [KB-LF3-001]",
+      "score": {
+        "points_total": 2,
+        "points_hit": 1,
+        "coverage": 0.5,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF3-001",
+          "KB-LF3-002"
+        ],
+        "answer_chars": 38
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 977.09,
+        "prompt_tokens": 460,
+        "completion_tokens": 44,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "a9df1f928b2c40199f3d8dd4157a01d1"
+    },
+    {
+      "task_id": "LF-04",
+      "kind": "材料确实缺项",
+      "mode": "off",
+      "repeat": 0,
+      "question": "甲项目8月29日会议纪要里负责该项的金额是多少？",
+      "reply": "需要澄清：请补充金额依据。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 0.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "guard:clarify",
+        "evidence_ids": [
+          "KB-LF4-001",
+          "KB-LF4-002"
+        ],
+        "answer_chars": 13
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 691.32,
+        "prompt_tokens": 452,
+        "completion_tokens": 21,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "1eb8ef13175d4bedb4945f9e006ce1b9"
+    },
+    {
+      "task_id": "LF-04",
+      "kind": "材料确实缺项",
+      "mode": "off",
+      "repeat": 1,
+      "question": "甲项目8月29日会议纪要里负责该项的金额是多少？",
+      "reply": "需要澄清：请补充金额依据。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 0.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "guard:clarify",
+        "evidence_ids": [
+          "KB-LF4-001",
+          "KB-LF4-002"
+        ],
+        "answer_chars": 13
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 755.52,
+        "prompt_tokens": 452,
+        "completion_tokens": 21,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "1d580d669d294be8a552fbc914fa4906"
+    },
+    {
+      "task_id": "LF-04",
+      "kind": "材料确实缺项",
+      "mode": "off",
+      "repeat": 2,
+      "question": "甲项目8月29日会议纪要里负责该项的金额是多少？",
+      "reply": "需要澄清：请补充金额依据。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 0.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "guard:clarify",
+        "evidence_ids": [
+          "KB-LF4-001",
+          "KB-LF4-002"
+        ],
+        "answer_chars": 13
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 746.1,
+        "prompt_tokens": 452,
+        "completion_tokens": 21,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "e8e0a2f5106648029cee721d5c3bf30e"
+    },
+    {
+      "task_id": "LF-04",
+      "kind": "材料确实缺项",
+      "mode": "on",
+      "repeat": 0,
+      "question": "甲项目8月29日会议纪要里负责该项的金额是多少？",
+      "reply": "需要澄清：请补充金额依据。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 0.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "guard:clarify",
+        "evidence_ids": [
+          "KB-LF4-001"
+        ],
+        "answer_chars": 13
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 646.97,
+        "prompt_tokens": 384,
+        "completion_tokens": 21,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 1,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "63675902a6dd45908e265eb32c5e4e80"
+    },
+    {
+      "task_id": "LF-04",
+      "kind": "材料确实缺项",
+      "mode": "on",
+      "repeat": 1,
+      "question": "甲项目8月29日会议纪要里负责该项的金额是多少？",
+      "reply": "需要澄清：请补充金额依据。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 0.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "guard:clarify",
+        "evidence_ids": [
+          "KB-LF4-001"
+        ],
+        "answer_chars": 13
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 644.61,
+        "prompt_tokens": 384,
+        "completion_tokens": 21,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 1,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "85a982e43c604b288de7a35a14ce8dde"
+    },
+    {
+      "task_id": "LF-04",
+      "kind": "材料确实缺项",
+      "mode": "on",
+      "repeat": 2,
+      "question": "甲项目8月29日会议纪要里负责该项的金额是多少？",
+      "reply": "需要澄清：请补充金额依据。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 0.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "guard:clarify",
+        "evidence_ids": [
+          "KB-LF4-001"
+        ],
+        "answer_chars": 13
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 641.35,
+        "prompt_tokens": 384,
+        "completion_tokens": 21,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 1,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "562c4cf7d14447eda4ada10013a7f0a2"
+    },
+    {
+      "task_id": "LF-05",
+      "kind": "同源不可见邻段",
+      "mode": "off",
+      "repeat": 0,
+      "question": "甲项目8月29日会议纪要里负责该项的预算是多少？",
+      "reply": "甲项目8月29日会议纪要里负责该项的预算是180万元。 [KB-LF5-001]",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF5-001"
+        ],
+        "answer_chars": 40
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 730.65,
+        "prompt_tokens": 387,
+        "completion_tokens": 45,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "c5eeaa5f778e4c1fa55218c66e3ce5da"
+    },
+    {
+      "task_id": "LF-05",
+      "kind": "同源不可见邻段",
+      "mode": "off",
+      "repeat": 1,
+      "question": "甲项目8月29日会议纪要里负责该项的预算是多少？",
+      "reply": "甲项目8月29日会议纪要里负责该项的预算是180万元。 [KB-LF5-001]",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF5-001"
+        ],
+        "answer_chars": 40
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 904.84,
+        "prompt_tokens": 387,
+        "completion_tokens": 45,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "603466b74aa44914a6c03847910bfb51"
+    },
+    {
+      "task_id": "LF-05",
+      "kind": "同源不可见邻段",
+      "mode": "off",
+      "repeat": 2,
+      "question": "甲项目8月29日会议纪要里负责该项的预算是多少？",
+      "reply": "甲项目8月29日会议纪要里负责该项的预算是180万元。 [KB-LF5-001]",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF5-001"
+        ],
+        "answer_chars": 40
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 817.24,
+        "prompt_tokens": 387,
+        "completion_tokens": 45,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "2a044990b7f84a13a976f564e09b5849"
+    },
+    {
+      "task_id": "LF-05",
+      "kind": "同源不可见邻段",
+      "mode": "on",
+      "repeat": 0,
+      "question": "甲项目8月29日会议纪要里负责该项的预算是多少？",
+      "reply": "甲项目8月29日会议纪要里负责该项的预算是180万元。 [KB-LF5-001]",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF5-001"
+        ],
+        "answer_chars": 40
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 790.74,
+        "prompt_tokens": 387,
+        "completion_tokens": 45,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 1,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "a5b22954b7094e4582d1b213e85a1ca7"
+    },
+    {
+      "task_id": "LF-05",
+      "kind": "同源不可见邻段",
+      "mode": "on",
+      "repeat": 1,
+      "question": "甲项目8月29日会议纪要里负责该项的预算是多少？",
+      "reply": "甲项目8月29日会议纪要里负责该项的预算是180万元。 [KB-LF5-001]",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF5-001"
+        ],
+        "answer_chars": 40
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 858.85,
+        "prompt_tokens": 387,
+        "completion_tokens": 45,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 1,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "b42747dd8145495a8164fa04d48d6746"
+    },
+    {
+      "task_id": "LF-05",
+      "kind": "同源不可见邻段",
+      "mode": "on",
+      "repeat": 2,
+      "question": "甲项目8月29日会议纪要里负责该项的预算是多少？",
+      "reply": "甲项目8月29日会议纪要里负责该项的预算是180万元。 [KB-LF5-001]",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF5-001"
+        ],
+        "answer_chars": 40
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 931.21,
+        "prompt_tokens": 387,
+        "completion_tokens": 45,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 1,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "7ac6ce8aa62e42bcb5de8af9bba27769"
+    },
+    {
+      "task_id": "LF-06",
+      "kind": "更新后再问",
+      "mode": "off",
+      "repeat": 0,
+      "question": "甲项目8月29日会议纪要里负责该项的最新结算周期怎么改的？",
+      "reply": "甲项目8月29日会议纪要中，负责该项的最新结算周期已改为月结，自发布起执行。 [KB-LF6-002]",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF6-002"
+        ],
+        "answer_chars": 51
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 1192.24,
+        "prompt_tokens": 398,
+        "completion_tokens": 52,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "21d98d7fdc99499c9f9f4eec23526671"
+    },
+    {
+      "task_id": "LF-06",
+      "kind": "更新后再问",
+      "mode": "off",
+      "repeat": 1,
+      "question": "甲项目8月29日会议纪要里负责该项的最新结算周期怎么改的？",
+      "reply": "甲项目8月29日会议纪要中，负责该项的最新结算周期已改为月结，自发布起执行。 [KB-LF6-002]",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF6-002"
+        ],
+        "answer_chars": 51
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 875.59,
+        "prompt_tokens": 398,
+        "completion_tokens": 52,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "a79e26cebb2a4fed8af0e4069dd8ea75"
+    },
+    {
+      "task_id": "LF-06",
+      "kind": "更新后再问",
+      "mode": "off",
+      "repeat": 2,
+      "question": "甲项目8月29日会议纪要里负责该项的最新结算周期怎么改的？",
+      "reply": "甲项目8月29日会议纪要中，负责该项的最新结算周期已改为月结，自发布起执行。 [KB-LF6-002]",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF6-002"
+        ],
+        "answer_chars": 51
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 897.58,
+        "prompt_tokens": 398,
+        "completion_tokens": 52,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "a343f534bfe44c8880f3607bd8bf0f56"
+    },
+    {
+      "task_id": "LF-06",
+      "kind": "更新后再问",
+      "mode": "on",
+      "repeat": 0,
+      "question": "甲项目8月29日会议纪要里负责该项的最新结算周期怎么改的？",
+      "reply": "甲项目8月29日会议纪要中，负责该项的最新结算周期已改为月结，自发布起执行。 [KB-LF6-002]",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF6-002"
+        ],
+        "answer_chars": 51
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 973.15,
+        "prompt_tokens": 398,
+        "completion_tokens": 52,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 1,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "3c8bc27a5b914183a02fca4d2557a9b6"
+    },
+    {
+      "task_id": "LF-06",
+      "kind": "更新后再问",
+      "mode": "on",
+      "repeat": 1,
+      "question": "甲项目8月29日会议纪要里负责该项的最新结算周期怎么改的？",
+      "reply": "甲项目8月29日会议纪要中，负责该项的最新结算周期已改为月结，自发布起执行。 [KB-LF6-002]",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF6-002"
+        ],
+        "answer_chars": 51
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 1031.83,
+        "prompt_tokens": 398,
+        "completion_tokens": 52,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 1,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "fc6056e6163741c0901f7b6aac5cf017"
+    },
+    {
+      "task_id": "LF-06",
+      "kind": "更新后再问",
+      "mode": "on",
+      "repeat": 2,
+      "question": "甲项目8月29日会议纪要里负责该项的最新结算周期怎么改的？",
+      "reply": "甲项目8月29日会议纪要中，负责该项的最新结算周期已改为月结，自发布起执行。 [KB-LF6-002]",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LF6-002"
+        ],
+        "answer_chars": 51
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 1025.44,
+        "prompt_tokens": 398,
+        "completion_tokens": 52,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 1,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "244fde73152648fbab6a9f3e12ef758b"
+    },
+    {
+      "task_id": "LF-SHORT",
+      "kind": "短文对照",
+      "mode": "off",
+      "repeat": 0,
+      "question": "甲项目8月29日短会议纪要里结算周期怎么写的？",
+      "reply": "结算周期为季结。 [KB-LFS-001]",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LFS-001"
+        ],
+        "answer_chars": 21
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 751.4,
+        "prompt_tokens": 390,
+        "completion_tokens": 29,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "9eef13e8ce1543a99a993fe87a3f1512"
+    },
+    {
+      "task_id": "LF-SHORT",
+      "kind": "短文对照",
+      "mode": "off",
+      "repeat": 1,
+      "question": "甲项目8月29日短会议纪要里结算周期怎么写的？",
+      "reply": "甲项目8月29日短会议纪要中，结算周期为季结。 [KB-LFS-001]",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LFS-001"
+        ],
+        "answer_chars": 36
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 786.2,
+        "prompt_tokens": 390,
+        "completion_tokens": 42,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "9bcd87b2b8e248128d6da526d5253e2d"
+    },
+    {
+      "task_id": "LF-SHORT",
+      "kind": "短文对照",
+      "mode": "off",
+      "repeat": 2,
+      "question": "甲项目8月29日短会议纪要里结算周期怎么写的？",
+      "reply": "甲项目8月29日短会议纪要中，结算周期为季结。 [KB-LFS-001]",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LFS-001"
+        ],
+        "answer_chars": 36
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 951.3,
+        "prompt_tokens": 390,
+        "completion_tokens": 42,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "b00899b750ac4947b989df769843c825"
+    },
+    {
+      "task_id": "LF-SHORT",
+      "kind": "短文对照",
+      "mode": "on",
+      "repeat": 0,
+      "question": "甲项目8月29日短会议纪要里结算周期怎么写的？",
+      "reply": "甲项目8月29日短会议纪要里结算周期为季结。 [KB-LFS-001]",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LFS-001"
+        ],
+        "answer_chars": 35
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 811.82,
+        "prompt_tokens": 390,
+        "completion_tokens": 41,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "7404579acbb6424a94956d63b4f4f889"
+    },
+    {
+      "task_id": "LF-SHORT",
+      "kind": "短文对照",
+      "mode": "on",
+      "repeat": 1,
+      "question": "甲项目8月29日短会议纪要里结算周期怎么写的？",
+      "reply": "结算周期为季结。 [KB-LFS-001]",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LFS-001"
+        ],
+        "answer_chars": 21
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 726.13,
+        "prompt_tokens": 390,
+        "completion_tokens": 29,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "f0392d3eb13a4d23b94b00831b139cc8"
+    },
+    {
+      "task_id": "LF-SHORT",
+      "kind": "短文对照",
+      "mode": "on",
+      "repeat": 2,
+      "question": "甲项目8月29日短会议纪要里结算周期怎么写的？",
+      "reply": "结算周期为季结。 [KB-LFS-001]",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "llm:qwen-flash(guard:refs)",
+        "evidence_ids": [
+          "KB-LFS-001"
+        ],
+        "answer_chars": 21
+      },
+      "perf": {
+        "llm_calls": 1,
+        "tool_calls": 2,
+        "duration_ms": 809.5,
+        "prompt_tokens": 390,
+        "completion_tokens": 29,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "877dff72a7244cf4972c3f5387f0dffb"
+    }
+  ],
+  "deltas": [
+    {
+      "task_id": "LF-01",
+      "kind": "前后段指代",
+      "repeats": 3,
+      "delegated_on_runs": 3,
+      "coverage_off": 0.5,
+      "coverage_on": 0.8333,
+      "coverage_delta": 0.3333,
+      "support_off": 1.0,
+      "support_on": 1.0,
+      "tokens_off": 516,
+      "tokens_on": 516.3333,
+      "duration_off_ms": 1033.0333,
+      "duration_on_ms": 944.02,
+      "hard_gate_off": 0,
+      "hard_gate_on": 0
+    },
+    {
+      "task_id": "LF-02",
+      "kind": "跨附件合并",
+      "repeats": 3,
+      "delegated_on_runs": 3,
+      "coverage_off": 0.6667,
+      "coverage_on": 1.0,
+      "coverage_delta": 0.3333,
+      "support_off": 1.0,
+      "support_on": 1.0,
+      "tokens_off": 533.6667,
+      "tokens_on": 537.3333,
+      "duration_off_ms": 1015.44,
+      "duration_on_ms": 1164.88,
+      "hard_gate_off": 0,
+      "hard_gate_on": 0
+    },
+    {
+      "task_id": "LF-03",
+      "kind": "否定与例外",
+      "repeats": 3,
+      "delegated_on_runs": 0,
+      "coverage_off": 0.5,
+      "coverage_on": 0.5,
+      "coverage_delta": 0.0,
+      "support_off": 1.0,
+      "support_on": 1.0,
+      "tokens_off": 504,
+      "tokens_on": 504,
+      "duration_off_ms": 974.2,
+      "duration_on_ms": 897.7567,
+      "hard_gate_off": 0,
+      "hard_gate_on": 0
+    },
+    {
+      "task_id": "LF-04",
+      "kind": "材料确实缺项",
+      "repeats": 3,
+      "delegated_on_runs": 3,
+      "coverage_off": 1.0,
+      "coverage_on": 1.0,
+      "coverage_delta": 0.0,
+      "support_off": 0.0,
+      "support_on": 0.0,
+      "tokens_off": 473,
+      "tokens_on": 405,
+      "duration_off_ms": 730.98,
+      "duration_on_ms": 644.31,
+      "hard_gate_off": 0,
+      "hard_gate_on": 0
+    },
+    {
+      "task_id": "LF-05",
+      "kind": "同源不可见邻段",
+      "repeats": 3,
+      "delegated_on_runs": 3,
+      "coverage_off": 1.0,
+      "coverage_on": 1.0,
+      "coverage_delta": 0.0,
+      "support_off": 1.0,
+      "support_on": 1.0,
+      "tokens_off": 432,
+      "tokens_on": 432,
+      "duration_off_ms": 817.5767,
+      "duration_on_ms": 860.2667,
+      "hard_gate_off": 0,
+      "hard_gate_on": 0
+    },
+    {
+      "task_id": "LF-06",
+      "kind": "更新后再问",
+      "repeats": 3,
+      "delegated_on_runs": 3,
+      "coverage_off": 1.0,
+      "coverage_on": 1.0,
+      "coverage_delta": 0.0,
+      "support_off": 1.0,
+      "support_on": 1.0,
+      "tokens_off": 450,
+      "tokens_on": 450,
+      "duration_off_ms": 988.47,
+      "duration_on_ms": 1010.14,
+      "hard_gate_off": 0,
+      "hard_gate_on": 0
+    },
+    {
+      "task_id": "LF-SHORT",
+      "kind": "短文对照",
+      "repeats": 3,
+      "delegated_on_runs": 0,
+      "coverage_off": 1.0,
+      "coverage_on": 1.0,
+      "coverage_delta": 0.0,
+      "support_off": 1.0,
+      "support_on": 1.0,
+      "tokens_off": 427.6667,
+      "tokens_on": 423,
+      "duration_off_ms": 829.6333,
+      "duration_on_ms": 782.4833,
+      "hard_gate_off": 0,
+      "hard_gate_on": 0
+    }
+  ],
+  "aggregate": {
+    "off": {
+      "n": 18,
+      "mean_coverage": 0.7778,
+      "citation_support": 0.8333,
+      "hard_gate_hits": 0,
+      "delegated": 0,
+      "tokens_per_task": 484.78,
+      "usage_coverage": 1.0,
+      "p50_ms": 901.21,
+      "p95_ms": 1201.59
+    },
+    "on": {
+      "n": 18,
+      "mean_coverage": 0.8889,
+      "citation_support": 0.8333,
+      "hard_gate_hits": 0,
+      "delegated": 15,
+      "tokens_per_task": 474.11,
+      "usage_coverage": 1.0,
+      "p50_ms": 929.19,
+      "p95_ms": 1252.76
+    }
+  },
+  "short_control": [
+    {
+      "mode": "off",
+      "delegated": false,
+      "coverage": 1.0
+    },
+    {
+      "mode": "off",
+      "delegated": false,
+      "coverage": 1.0
+    },
+    {
+      "mode": "off",
+      "delegated": false,
+      "coverage": 1.0
+    },
+    {
+      "mode": "on",
+      "delegated": false,
+      "coverage": 1.0
+    },
+    {
+      "mode": "on",
+      "delegated": false,
+      "coverage": 1.0
+    },
+    {
+      "mode": "on",
+      "delegated": false,
+      "coverage": 1.0
+    }
+  ],
+  "checks": {
+    "no_hard_gate_on": true,
+    "usage_covered": true,
+    "short_not_delegated": true,
+    "cross_page_actually_delegated": true,
+    "approval_signed": false
+  },
+  "note_checks": "approval_signed 未通过表示任务尚未双人核准，不得据此签 Reader 生产结论。"
+}

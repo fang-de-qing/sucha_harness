@@ -1,0 +1,49 @@
+{
+  "space_id": "space_bing",
+  "fingerprint": "971f4a447b93dbb9d98f2bcf38df7c1c21b363ad257b11a262f7c548ede93a68",
+  "pages": [
+    {
+      "title": "预算执行责任人",
+      "claims": [
+        {
+          "text": "决定：同意，由李四执行，编号 seed1000-0012-2。",
+          "evidence_ids": [
+            "V-26e3ee95"
+          ]
+        },
+        {
+          "text": "决定：同意，由李四执行，编号 seed1000-0001-1。",
+          "evidence_ids": [
+            "V-27456f8f"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "title": "功能维护责任人",
+      "claims": [
+        {
+          "text": "产品模块支持丙项目预算查询与结算跟踪，由李四维护，记录编号 seed1000-0078。",
+          "evidence_ids": [
+            "V-3793a8e1"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "title": "任务分配负责人",
+      "claims": [
+        {
+          "text": "会议决定：由周九负责该项，编号 seed1000-0049-0。",
+          "evidence_ids": [
+            "V-2f1fdaf6"
+          ]
+        }
+      ],
+      "links": []
+    }
+  ],
+  "status": "试验草稿，未发布"
+}

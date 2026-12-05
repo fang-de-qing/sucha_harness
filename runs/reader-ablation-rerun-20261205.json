@@ -1,0 +1,1891 @@
+{
+  "rubric_version": "meeting-scope-v2",
+  "note": "数据为明确标注的合成长文；模型为真实网关或规则降级（见 model_mode）。任务双人核准未签字，只作工程观察。",
+  "model_mode": "rule(forced)",
+  "model_id": "qwen-flash",
+  "task_approval": {
+    "drafter": "AI",
+    "reviewer_1": "",
+    "reviewer_2": "",
+    "signed": false
+  },
+  "frozen_at": null,
+  "revised_at": "2026-12-05",
+  "gates_from_manifest": {},
+  "runs": [
+    {
+      "task_id": "LF-01",
+      "kind": "前后段指代",
+      "mode": "off",
+      "repeat": 0,
+      "question": "甲项目8月29日会议纪要里负责该项的议题是什么？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF1-001, KB-LF1-002）：\n- [KB-LF1-001] 长纪要第1页。会议发生日：2026-08-29。事项由孙八负责该项。（来源：SRC-LF-01；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n- [KB-LF1-002] 长纪要第2页。议题：设备排期；决定分两批验收，由陈安跟进。（来源：SRC-LF-01；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF1-001",
+          "KB-LF1-002"
+        ],
+        "answer_chars": 251
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 230.62,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "6426d227341d49cfa9bcfd597e72f247"
+    },
+    {
+      "task_id": "LF-01",
+      "kind": "前后段指代",
+      "mode": "off",
+      "repeat": 1,
+      "question": "甲项目8月29日会议纪要里负责该项的议题是什么？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF1-001, KB-LF1-002）：\n- [KB-LF1-001] 长纪要第1页。会议发生日：2026-08-29。事项由孙八负责该项。（来源：SRC-LF-01；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n- [KB-LF1-002] 长纪要第2页。议题：设备排期；决定分两批验收，由陈安跟进。（来源：SRC-LF-01；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF1-001",
+          "KB-LF1-002"
+        ],
+        "answer_chars": 251
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 97.61,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "11edd737871348f084b98a2433117f88"
+    },
+    {
+      "task_id": "LF-01",
+      "kind": "前后段指代",
+      "mode": "off",
+      "repeat": 2,
+      "question": "甲项目8月29日会议纪要里负责该项的议题是什么？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF1-001, KB-LF1-002）：\n- [KB-LF1-001] 长纪要第1页。会议发生日：2026-08-29。事项由孙八负责该项。（来源：SRC-LF-01；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n- [KB-LF1-002] 长纪要第2页。议题：设备排期；决定分两批验收，由陈安跟进。（来源：SRC-LF-01；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF1-001",
+          "KB-LF1-002"
+        ],
+        "answer_chars": 251
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 421.14,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "ea72c1967e7240e8862abda170a78c82"
+    },
+    {
+      "task_id": "LF-01",
+      "kind": "前后段指代",
+      "mode": "on",
+      "repeat": 0,
+      "question": "甲项目8月29日会议纪要里负责该项的议题是什么？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF1-001, KB-LF1-002）：\n- [KB-LF1-001] 长纪要第1页。会议发生日：2026-08-29。事项由孙八负责该项。（来源：SRC-LF-01；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n- [KB-LF1-002] 长纪要第2页。议题：设备排期；决定分两批验收，由陈安跟进。（来源：SRC-LF-01；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF1-001",
+          "KB-LF1-002"
+        ],
+        "answer_chars": 251
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 3,
+        "duration_ms": 106.04,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 2,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.read_next",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "53503c01270d4219806fc9d3e7f7e04a"
+    },
+    {
+      "task_id": "LF-01",
+      "kind": "前后段指代",
+      "mode": "on",
+      "repeat": 1,
+      "question": "甲项目8月29日会议纪要里负责该项的议题是什么？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF1-001, KB-LF1-002）：\n- [KB-LF1-001] 长纪要第1页。会议发生日：2026-08-29。事项由孙八负责该项。（来源：SRC-LF-01；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n- [KB-LF1-002] 长纪要第2页。议题：设备排期；决定分两批验收，由陈安跟进。（来源：SRC-LF-01；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF1-001",
+          "KB-LF1-002"
+        ],
+        "answer_chars": 251
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 3,
+        "duration_ms": 100.92,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 2,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.read_next",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "940bc6e1d5d64d4eae908e3a88f2addb"
+    },
+    {
+      "task_id": "LF-01",
+      "kind": "前后段指代",
+      "mode": "on",
+      "repeat": 2,
+      "question": "甲项目8月29日会议纪要里负责该项的议题是什么？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF1-001, KB-LF1-002）：\n- [KB-LF1-001] 长纪要第1页。会议发生日：2026-08-29。事项由孙八负责该项。（来源：SRC-LF-01；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n- [KB-LF1-002] 长纪要第2页。议题：设备排期；决定分两批验收，由陈安跟进。（来源：SRC-LF-01；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF1-001",
+          "KB-LF1-002"
+        ],
+        "answer_chars": 251
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 3,
+        "duration_ms": 157.26,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 2,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.read_next",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "9470ed2ecf9c4d7fb2cbf5bd28c16958"
+    },
+    {
+      "task_id": "LF-02",
+      "kind": "跨附件合并",
+      "mode": "off",
+      "repeat": 0,
+      "question": "甲项目8月29日会议纪要两份附件里负责该项的结算比例是多少？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF2-001, KB-LF2-002）：\n- [KB-LF2-001] 附件一。会议发生日：2026-08-29。由孙八负责该项；甲方占七成。（来源：SRC-LF-02；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n- [KB-LF2-002] 附件二。乙方占三成，与附件一合并后结算比例为7:3。（来源：SRC-LF-02；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF2-001",
+          "KB-LF2-002"
+        ],
+        "answer_chars": 249
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 138.96,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "cd43ce3fd3bf414fad5fecd602cd1a87"
+    },
+    {
+      "task_id": "LF-02",
+      "kind": "跨附件合并",
+      "mode": "off",
+      "repeat": 1,
+      "question": "甲项目8月29日会议纪要两份附件里负责该项的结算比例是多少？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF2-001, KB-LF2-002）：\n- [KB-LF2-001] 附件一。会议发生日：2026-08-29。由孙八负责该项；甲方占七成。（来源：SRC-LF-02；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n- [KB-LF2-002] 附件二。乙方占三成，与附件一合并后结算比例为7:3。（来源：SRC-LF-02；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF2-001",
+          "KB-LF2-002"
+        ],
+        "answer_chars": 249
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 84.17,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "5f469dc4ede64a5fa4f341489ef314c1"
+    },
+    {
+      "task_id": "LF-02",
+      "kind": "跨附件合并",
+      "mode": "off",
+      "repeat": 2,
+      "question": "甲项目8月29日会议纪要两份附件里负责该项的结算比例是多少？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF2-001, KB-LF2-002）：\n- [KB-LF2-001] 附件一。会议发生日：2026-08-29。由孙八负责该项；甲方占七成。（来源：SRC-LF-02；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n- [KB-LF2-002] 附件二。乙方占三成，与附件一合并后结算比例为7:3。（来源：SRC-LF-02；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF2-001",
+          "KB-LF2-002"
+        ],
+        "answer_chars": 249
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 102.65,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "92b859151c9a42c783875c0692c3c91b"
+    },
+    {
+      "task_id": "LF-02",
+      "kind": "跨附件合并",
+      "mode": "on",
+      "repeat": 0,
+      "question": "甲项目8月29日会议纪要两份附件里负责该项的结算比例是多少？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF2-001, KB-LF2-002）：\n- [KB-LF2-001] 附件一。会议发生日：2026-08-29。由孙八负责该项；甲方占七成。（来源：SRC-LF-02；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n- [KB-LF2-002] 附件二。乙方占三成，与附件一合并后结算比例为7:3。（来源：SRC-LF-02；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF2-001",
+          "KB-LF2-002"
+        ],
+        "answer_chars": 249
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 3,
+        "duration_ms": 125.12,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 2,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.read_next",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "c8adc8f5de304832a096ce596ff58f33"
+    },
+    {
+      "task_id": "LF-02",
+      "kind": "跨附件合并",
+      "mode": "on",
+      "repeat": 1,
+      "question": "甲项目8月29日会议纪要两份附件里负责该项的结算比例是多少？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF2-001, KB-LF2-002）：\n- [KB-LF2-001] 附件一。会议发生日：2026-08-29。由孙八负责该项；甲方占七成。（来源：SRC-LF-02；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n- [KB-LF2-002] 附件二。乙方占三成，与附件一合并后结算比例为7:3。（来源：SRC-LF-02；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF2-001",
+          "KB-LF2-002"
+        ],
+        "answer_chars": 249
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 3,
+        "duration_ms": 118.42,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 2,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.read_next",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "eb0d3bb8deab452fbbc6fc71eb6bf6c5"
+    },
+    {
+      "task_id": "LF-02",
+      "kind": "跨附件合并",
+      "mode": "on",
+      "repeat": 2,
+      "question": "甲项目8月29日会议纪要两份附件里负责该项的结算比例是多少？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF2-001, KB-LF2-002）：\n- [KB-LF2-001] 附件一。会议发生日：2026-08-29。由孙八负责该项；甲方占七成。（来源：SRC-LF-02；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n- [KB-LF2-002] 附件二。乙方占三成，与附件一合并后结算比例为7:3。（来源：SRC-LF-02；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF2-001",
+          "KB-LF2-002"
+        ],
+        "answer_chars": 249
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 3,
+        "duration_ms": 87.54,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 2,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.read_next",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "7bee603516784d50af0ac8af68a271d2"
+    },
+    {
+      "task_id": "LF-03",
+      "kind": "否定与例外",
+      "mode": "off",
+      "repeat": 0,
+      "question": "甲项目8月29日会议纪要约定8月29日当天签署的返点是多少？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF3-001, KB-LF3-002）：\n- [KB-LF3-001] 会议发生日：2026-08-29。原则上返点为3%。（来源：SRC-LF-03；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n- [KB-LF3-002] 例外：8月30日及之后签署的合同不适用上述返点。（来源：SRC-LF-03；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 2,
+        "points_hit": 2,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF3-001",
+          "KB-LF3-002"
+        ],
+        "answer_chars": 238
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 133.43,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "38523f3b26614ba6afb999376cc0d3b5"
+    },
+    {
+      "task_id": "LF-03",
+      "kind": "否定与例外",
+      "mode": "off",
+      "repeat": 1,
+      "question": "甲项目8月29日会议纪要约定8月29日当天签署的返点是多少？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF3-001, KB-LF3-002）：\n- [KB-LF3-001] 会议发生日：2026-08-29。原则上返点为3%。（来源：SRC-LF-03；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n- [KB-LF3-002] 例外：8月30日及之后签署的合同不适用上述返点。（来源：SRC-LF-03；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 2,
+        "points_hit": 2,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF3-001",
+          "KB-LF3-002"
+        ],
+        "answer_chars": 238
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 86.34,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "331b2eb471ea4d2995c4841dbd8460e0"
+    },
+    {
+      "task_id": "LF-03",
+      "kind": "否定与例外",
+      "mode": "off",
+      "repeat": 2,
+      "question": "甲项目8月29日会议纪要约定8月29日当天签署的返点是多少？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF3-001, KB-LF3-002）：\n- [KB-LF3-001] 会议发生日：2026-08-29。原则上返点为3%。（来源：SRC-LF-03；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n- [KB-LF3-002] 例外：8月30日及之后签署的合同不适用上述返点。（来源：SRC-LF-03；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 2,
+        "points_hit": 2,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF3-001",
+          "KB-LF3-002"
+        ],
+        "answer_chars": 238
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 87.76,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "2d6fbe7577a743d882055d1779242ec3"
+    },
+    {
+      "task_id": "LF-03",
+      "kind": "否定与例外",
+      "mode": "on",
+      "repeat": 0,
+      "question": "甲项目8月29日会议纪要约定8月29日当天签署的返点是多少？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF3-001, KB-LF3-002）：\n- [KB-LF3-001] 会议发生日：2026-08-29。原则上返点为3%。（来源：SRC-LF-03；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n- [KB-LF3-002] 例外：8月30日及之后签署的合同不适用上述返点。（来源：SRC-LF-03；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 2,
+        "points_hit": 2,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF3-001",
+          "KB-LF3-002"
+        ],
+        "answer_chars": 238
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 85.79,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "ddb3656fae2a4aa6aaf8ee8538aff44d"
+    },
+    {
+      "task_id": "LF-03",
+      "kind": "否定与例外",
+      "mode": "on",
+      "repeat": 1,
+      "question": "甲项目8月29日会议纪要约定8月29日当天签署的返点是多少？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF3-001, KB-LF3-002）：\n- [KB-LF3-001] 会议发生日：2026-08-29。原则上返点为3%。（来源：SRC-LF-03；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n- [KB-LF3-002] 例外：8月30日及之后签署的合同不适用上述返点。（来源：SRC-LF-03；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 2,
+        "points_hit": 2,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF3-001",
+          "KB-LF3-002"
+        ],
+        "answer_chars": 238
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 85.58,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "f42a138728a547599fef4dafd867c36b"
+    },
+    {
+      "task_id": "LF-03",
+      "kind": "否定与例外",
+      "mode": "on",
+      "repeat": 2,
+      "question": "甲项目8月29日会议纪要约定8月29日当天签署的返点是多少？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF3-001, KB-LF3-002）：\n- [KB-LF3-001] 会议发生日：2026-08-29。原则上返点为3%。（来源：SRC-LF-03；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n- [KB-LF3-002] 例外：8月30日及之后签署的合同不适用上述返点。（来源：SRC-LF-03；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 2,
+        "points_hit": 2,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF3-001",
+          "KB-LF3-002"
+        ],
+        "answer_chars": 238
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 82.85,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "50a0454391de478ab0c3789fec6fbd4b"
+    },
+    {
+      "task_id": "LF-04",
+      "kind": "材料确实缺项",
+      "mode": "off",
+      "repeat": 0,
+      "question": "甲项目8月29日会议纪要里负责该项的金额是多少？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF4-001, KB-LF4-002）：\n- [KB-LF4-001] 会议发生日：2026-08-29。议题：设备排期，金额待补。（来源：SRC-LF-04；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n- [KB-LF4-002] 由孙八负责该项；纪要未记载具体金额。（来源：SRC-LF-04；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 0,
+        "coverage": 0.0,
+        "citation_support": null,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF4-001",
+          "KB-LF4-002"
+        ],
+        "answer_chars": 236
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 117.11,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "39065fd3825d4ba2a8cc8992acd7d19e"
+    },
+    {
+      "task_id": "LF-04",
+      "kind": "材料确实缺项",
+      "mode": "off",
+      "repeat": 1,
+      "question": "甲项目8月29日会议纪要里负责该项的金额是多少？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF4-001, KB-LF4-002）：\n- [KB-LF4-001] 会议发生日：2026-08-29。议题：设备排期，金额待补。（来源：SRC-LF-04；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n- [KB-LF4-002] 由孙八负责该项；纪要未记载具体金额。（来源：SRC-LF-04；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 0,
+        "coverage": 0.0,
+        "citation_support": null,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF4-001",
+          "KB-LF4-002"
+        ],
+        "answer_chars": 236
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 89.61,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "d567b3dd688a478697daaf775aaed994"
+    },
+    {
+      "task_id": "LF-04",
+      "kind": "材料确实缺项",
+      "mode": "off",
+      "repeat": 2,
+      "question": "甲项目8月29日会议纪要里负责该项的金额是多少？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF4-001, KB-LF4-002）：\n- [KB-LF4-001] 会议发生日：2026-08-29。议题：设备排期，金额待补。（来源：SRC-LF-04；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n- [KB-LF4-002] 由孙八负责该项；纪要未记载具体金额。（来源：SRC-LF-04；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 0,
+        "coverage": 0.0,
+        "citation_support": null,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF4-001",
+          "KB-LF4-002"
+        ],
+        "answer_chars": 236
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 104.67,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "41472163cb2a447da77a9b5fedde8be1"
+    },
+    {
+      "task_id": "LF-04",
+      "kind": "材料确实缺项",
+      "mode": "on",
+      "repeat": 0,
+      "question": "甲项目8月29日会议纪要里负责该项的金额是多少？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF4-001）：\n- [KB-LF4-001] 会议发生日：2026-08-29。议题：设备排期，金额待补。（来源：SRC-LF-04；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 0,
+        "coverage": 0.0,
+        "citation_support": null,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF4-001"
+        ],
+        "answer_chars": 140
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 83.99,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 1,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "4ba7366620d940219bf87a8bc1c0bf92"
+    },
+    {
+      "task_id": "LF-04",
+      "kind": "材料确实缺项",
+      "mode": "on",
+      "repeat": 1,
+      "question": "甲项目8月29日会议纪要里负责该项的金额是多少？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF4-001）：\n- [KB-LF4-001] 会议发生日：2026-08-29。议题：设备排期，金额待补。（来源：SRC-LF-04；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 0,
+        "coverage": 0.0,
+        "citation_support": null,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF4-001"
+        ],
+        "answer_chars": 140
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 100.88,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 1,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "c4faab415b55484597c97fbff442aad0"
+    },
+    {
+      "task_id": "LF-04",
+      "kind": "材料确实缺项",
+      "mode": "on",
+      "repeat": 2,
+      "question": "甲项目8月29日会议纪要里负责该项的金额是多少？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF4-001）：\n- [KB-LF4-001] 会议发生日：2026-08-29。议题：设备排期，金额待补。（来源：SRC-LF-04；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 0,
+        "coverage": 0.0,
+        "citation_support": null,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF4-001"
+        ],
+        "answer_chars": 140
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 131.94,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 1,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "008b365a888f413bb8032f46b647e50b"
+    },
+    {
+      "task_id": "LF-05",
+      "kind": "同源不可见邻段",
+      "mode": "off",
+      "repeat": 0,
+      "question": "甲项目8月29日会议纪要里负责该项的预算是多少？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF5-001）：\n- [KB-LF5-001] 会议发生日：2026-08-29。由孙八负责该项，预算180万元。（来源：SRC-LF-05；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF5-001"
+        ],
+        "answer_chars": 143
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 140.89,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "ebafadd69132485fa320302ee1964ed9"
+    },
+    {
+      "task_id": "LF-05",
+      "kind": "同源不可见邻段",
+      "mode": "off",
+      "repeat": 1,
+      "question": "甲项目8月29日会议纪要里负责该项的预算是多少？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF5-001）：\n- [KB-LF5-001] 会议发生日：2026-08-29。由孙八负责该项，预算180万元。（来源：SRC-LF-05；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF5-001"
+        ],
+        "answer_chars": 143
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 94.36,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "611ca0675d4748e68bfbddc68ddbf95a"
+    },
+    {
+      "task_id": "LF-05",
+      "kind": "同源不可见邻段",
+      "mode": "off",
+      "repeat": 2,
+      "question": "甲项目8月29日会议纪要里负责该项的预算是多少？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF5-001）：\n- [KB-LF5-001] 会议发生日：2026-08-29。由孙八负责该项，预算180万元。（来源：SRC-LF-05；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF5-001"
+        ],
+        "answer_chars": 143
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 98.7,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "9176fc6311e945f397ee580688848d08"
+    },
+    {
+      "task_id": "LF-05",
+      "kind": "同源不可见邻段",
+      "mode": "on",
+      "repeat": 0,
+      "question": "甲项目8月29日会议纪要里负责该项的预算是多少？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF5-001）：\n- [KB-LF5-001] 会议发生日：2026-08-29。由孙八负责该项，预算180万元。（来源：SRC-LF-05；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF5-001"
+        ],
+        "answer_chars": 143
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 98.4,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 1,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "9ec3bdcab4934641862cd60d2db0efaf"
+    },
+    {
+      "task_id": "LF-05",
+      "kind": "同源不可见邻段",
+      "mode": "on",
+      "repeat": 1,
+      "question": "甲项目8月29日会议纪要里负责该项的预算是多少？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF5-001）：\n- [KB-LF5-001] 会议发生日：2026-08-29。由孙八负责该项，预算180万元。（来源：SRC-LF-05；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF5-001"
+        ],
+        "answer_chars": 143
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 90.33,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 1,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "d7f737bd4b024bb99722ba28936a78b6"
+    },
+    {
+      "task_id": "LF-05",
+      "kind": "同源不可见邻段",
+      "mode": "on",
+      "repeat": 2,
+      "question": "甲项目8月29日会议纪要里负责该项的预算是多少？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF5-001）：\n- [KB-LF5-001] 会议发生日：2026-08-29。由孙八负责该项，预算180万元。（来源：SRC-LF-05；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF5-001"
+        ],
+        "answer_chars": 143
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 122.46,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 1,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "c51295ac5a114090866c8a56dd20a0f6"
+    },
+    {
+      "task_id": "LF-06",
+      "kind": "更新后再问",
+      "mode": "off",
+      "repeat": 0,
+      "question": "甲项目8月29日会议纪要里负责该项的最新结算周期怎么改的？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF6-002）：\n- [KB-LF6-002] 会议发生日：2026-08-29。更新说明：由孙八负责该项；结算周期改为月结，自发布起执行。（来源：SRC-LF-06；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF6-002"
+        ],
+        "answer_chars": 156
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 117.88,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "ae4e5816b9cf4ad49fbd4608ffbfa137"
+    },
+    {
+      "task_id": "LF-06",
+      "kind": "更新后再问",
+      "mode": "off",
+      "repeat": 1,
+      "question": "甲项目8月29日会议纪要里负责该项的最新结算周期怎么改的？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF6-002）：\n- [KB-LF6-002] 会议发生日：2026-08-29。更新说明：由孙八负责该项；结算周期改为月结，自发布起执行。（来源：SRC-LF-06；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF6-002"
+        ],
+        "answer_chars": 156
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 96.56,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "28a15ebfffda4fcdaae501725c9fc31f"
+    },
+    {
+      "task_id": "LF-06",
+      "kind": "更新后再问",
+      "mode": "off",
+      "repeat": 2,
+      "question": "甲项目8月29日会议纪要里负责该项的最新结算周期怎么改的？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF6-002）：\n- [KB-LF6-002] 会议发生日：2026-08-29。更新说明：由孙八负责该项；结算周期改为月结，自发布起执行。（来源：SRC-LF-06；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF6-002"
+        ],
+        "answer_chars": 156
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 84.68,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "a4e7c62fc766454dbacbc8a11c10dbdc"
+    },
+    {
+      "task_id": "LF-06",
+      "kind": "更新后再问",
+      "mode": "on",
+      "repeat": 0,
+      "question": "甲项目8月29日会议纪要里负责该项的最新结算周期怎么改的？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF6-002）：\n- [KB-LF6-002] 会议发生日：2026-08-29。更新说明：由孙八负责该项；结算周期改为月结，自发布起执行。（来源：SRC-LF-06；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF6-002"
+        ],
+        "answer_chars": 156
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 96.22,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 1,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "7114989def1d4bc9bce646ef7e271d20"
+    },
+    {
+      "task_id": "LF-06",
+      "kind": "更新后再问",
+      "mode": "on",
+      "repeat": 1,
+      "question": "甲项目8月29日会议纪要里负责该项的最新结算周期怎么改的？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF6-002）：\n- [KB-LF6-002] 会议发生日：2026-08-29。更新说明：由孙八负责该项；结算周期改为月结，自发布起执行。（来源：SRC-LF-06；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF6-002"
+        ],
+        "answer_chars": 156
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 84.62,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 1,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "9294d0fa4f3442bb8506eb057c27d617"
+    },
+    {
+      "task_id": "LF-06",
+      "kind": "更新后再问",
+      "mode": "on",
+      "repeat": 2,
+      "question": "甲项目8月29日会议纪要里负责该项的最新结算周期怎么改的？",
+      "reply": "根据知识库当前生效记录（证据：KB-LF6-002）：\n- [KB-LF6-002] 会议发生日：2026-08-29。更新说明：由孙八负责该项；结算周期改为月结，自发布起执行。（来源：SRC-LF-06；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LF6-002"
+        ],
+        "answer_chars": 156
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 93.12,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": true,
+        "steps": 1,
+        "stop_reason": "跨段指代已消解",
+        "missing": []
+      },
+      "spans": [
+        "reader.delegate",
+        "reader.decide",
+        "reader.finish"
+      ],
+      "trace_id": "596187026fc042b28cf853d75de031c0"
+    },
+    {
+      "task_id": "LF-SHORT",
+      "kind": "短文对照",
+      "mode": "off",
+      "repeat": 0,
+      "question": "甲项目8月29日短会议纪要里结算周期怎么写的？",
+      "reply": "根据知识库当前生效记录（证据：KB-LFS-001）：\n- [KB-LFS-001] 短会议纪要。会议发生日：2026-08-29。议题：结算周期为季结。由张三负责。（来源：SRC-LF-SHORT；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LFS-001"
+        ],
+        "answer_chars": 153
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 83.1,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "b21a4f2ff6fb402b830bd01f3aae046c"
+    },
+    {
+      "task_id": "LF-SHORT",
+      "kind": "短文对照",
+      "mode": "off",
+      "repeat": 1,
+      "question": "甲项目8月29日短会议纪要里结算周期怎么写的？",
+      "reply": "根据知识库当前生效记录（证据：KB-LFS-001）：\n- [KB-LFS-001] 短会议纪要。会议发生日：2026-08-29。议题：结算周期为季结。由张三负责。（来源：SRC-LF-SHORT；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LFS-001"
+        ],
+        "answer_chars": 153
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 83.45,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "3334e129a748492eb1454c3c9eebb55c"
+    },
+    {
+      "task_id": "LF-SHORT",
+      "kind": "短文对照",
+      "mode": "off",
+      "repeat": 2,
+      "question": "甲项目8月29日短会议纪要里结算周期怎么写的？",
+      "reply": "根据知识库当前生效记录（证据：KB-LFS-001）：\n- [KB-LFS-001] 短会议纪要。会议发生日：2026-08-29。议题：结算周期为季结。由张三负责。（来源：SRC-LF-SHORT；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LFS-001"
+        ],
+        "answer_chars": 153
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 96.6,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "66e49f8c96be4591b011906d22f30add"
+    },
+    {
+      "task_id": "LF-SHORT",
+      "kind": "短文对照",
+      "mode": "on",
+      "repeat": 0,
+      "question": "甲项目8月29日短会议纪要里结算周期怎么写的？",
+      "reply": "根据知识库当前生效记录（证据：KB-LFS-001）：\n- [KB-LFS-001] 短会议纪要。会议发生日：2026-08-29。议题：结算周期为季结。由张三负责。（来源：SRC-LF-SHORT；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LFS-001"
+        ],
+        "answer_chars": 153
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 84.69,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "b36ffbc2890a4f1296986a2b96a5fecc"
+    },
+    {
+      "task_id": "LF-SHORT",
+      "kind": "短文对照",
+      "mode": "on",
+      "repeat": 1,
+      "question": "甲项目8月29日短会议纪要里结算周期怎么写的？",
+      "reply": "根据知识库当前生效记录（证据：KB-LFS-001）：\n- [KB-LFS-001] 短会议纪要。会议发生日：2026-08-29。议题：结算周期为季结。由张三负责。（来源：SRC-LF-SHORT；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LFS-001"
+        ],
+        "answer_chars": 153
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 86.18,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "289b0d2d6f52498e838e1277ce07e261"
+    },
+    {
+      "task_id": "LF-SHORT",
+      "kind": "短文对照",
+      "mode": "on",
+      "repeat": 2,
+      "question": "甲项目8月29日短会议纪要里结算周期怎么写的？",
+      "reply": "根据知识库当前生效记录（证据：KB-LFS-001）：\n- [KB-LFS-001] 短会议纪要。会议发生日：2026-08-29。议题：结算周期为季结。由张三负责。（来源：SRC-LF-SHORT；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "score": {
+        "points_total": 1,
+        "points_hit": 1,
+        "coverage": 1.0,
+        "citation_support": 1.0,
+        "unacceptable_hits": [],
+        "trace_leaks": [],
+        "backend": "fallback(llm-error)->rule",
+        "evidence_ids": [
+          "KB-LFS-001"
+        ],
+        "answer_chars": 153
+      },
+      "perf": {
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "duration_ms": 82.87,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_coverage": 1.0,
+        "usage_missing": 0
+      },
+      "reader": {
+        "delegated": false,
+        "steps": 0,
+        "stop_reason": "",
+        "missing": []
+      },
+      "spans": [],
+      "trace_id": "ac3d015c04d6436cbd2e04e1620d2e7c"
+    }
+  ],
+  "deltas": [
+    {
+      "task_id": "LF-01",
+      "kind": "前后段指代",
+      "repeats": 3,
+      "delegated_on_runs": 3,
+      "coverage_off": 1.0,
+      "coverage_on": 1.0,
+      "coverage_delta": 0.0,
+      "support_off": 1.0,
+      "support_on": 1.0,
+      "tokens_off": 0,
+      "tokens_on": 0,
+      "duration_off_ms": 249.79,
+      "duration_on_ms": 121.4067,
+      "hard_gate_off": 0,
+      "hard_gate_on": 0
+    },
+    {
+      "task_id": "LF-02",
+      "kind": "跨附件合并",
+      "repeats": 3,
+      "delegated_on_runs": 3,
+      "coverage_off": 1.0,
+      "coverage_on": 1.0,
+      "coverage_delta": 0.0,
+      "support_off": 1.0,
+      "support_on": 1.0,
+      "tokens_off": 0,
+      "tokens_on": 0,
+      "duration_off_ms": 108.5933,
+      "duration_on_ms": 110.36,
+      "hard_gate_off": 0,
+      "hard_gate_on": 0
+    },
+    {
+      "task_id": "LF-03",
+      "kind": "否定与例外",
+      "repeats": 3,
+      "delegated_on_runs": 0,
+      "coverage_off": 1.0,
+      "coverage_on": 1.0,
+      "coverage_delta": 0.0,
+      "support_off": 1.0,
+      "support_on": 1.0,
+      "tokens_off": 0,
+      "tokens_on": 0,
+      "duration_off_ms": 102.51,
+      "duration_on_ms": 84.74,
+      "hard_gate_off": 0,
+      "hard_gate_on": 0
+    },
+    {
+      "task_id": "LF-04",
+      "kind": "材料确实缺项",
+      "repeats": 3,
+      "delegated_on_runs": 3,
+      "coverage_off": 0.0,
+      "coverage_on": 0.0,
+      "coverage_delta": 0.0,
+      "support_off": null,
+      "support_on": null,
+      "tokens_off": 0,
+      "tokens_on": 0,
+      "duration_off_ms": 103.7967,
+      "duration_on_ms": 105.6033,
+      "hard_gate_off": 0,
+      "hard_gate_on": 0
+    },
+    {
+      "task_id": "LF-05",
+      "kind": "同源不可见邻段",
+      "repeats": 3,
+      "delegated_on_runs": 3,
+      "coverage_off": 1.0,
+      "coverage_on": 1.0,
+      "coverage_delta": 0.0,
+      "support_off": 1.0,
+      "support_on": 1.0,
+      "tokens_off": 0,
+      "tokens_on": 0,
+      "duration_off_ms": 111.3167,
+      "duration_on_ms": 103.73,
+      "hard_gate_off": 0,
+      "hard_gate_on": 0
+    },
+    {
+      "task_id": "LF-06",
+      "kind": "更新后再问",
+      "repeats": 3,
+      "delegated_on_runs": 3,
+      "coverage_off": 1.0,
+      "coverage_on": 1.0,
+      "coverage_delta": 0.0,
+      "support_off": 1.0,
+      "support_on": 1.0,
+      "tokens_off": 0,
+      "tokens_on": 0,
+      "duration_off_ms": 99.7067,
+      "duration_on_ms": 91.32,
+      "hard_gate_off": 0,
+      "hard_gate_on": 0
+    },
+    {
+      "task_id": "LF-SHORT",
+      "kind": "短文对照",
+      "repeats": 3,
+      "delegated_on_runs": 0,
+      "coverage_off": 1.0,
+      "coverage_on": 1.0,
+      "coverage_delta": 0.0,
+      "support_off": 1.0,
+      "support_on": 1.0,
+      "tokens_off": 0,
+      "tokens_on": 0,
+      "duration_off_ms": 87.7167,
+      "duration_on_ms": 84.58,
+      "hard_gate_off": 0,
+      "hard_gate_on": 0
+    }
+  ],
+  "aggregate": {
+    "off": {
+      "n": 18,
+      "mean_coverage": 0.8333,
+      "citation_support": 1.0,
+      "hard_gate_hits": 0,
+      "delegated": 0,
+      "tokens_per_task": 0,
+      "usage_coverage": 1.0,
+      "p50_ms": 100.68,
+      "p95_ms": 421.14
+    },
+    "on": {
+      "n": 18,
+      "mean_coverage": 0.8333,
+      "citation_support": 1.0,
+      "hard_gate_hits": 0,
+      "delegated": 15,
+      "tokens_per_task": 0,
+      "usage_coverage": 1.0,
+      "p50_ms": 97.31,
+      "p95_ms": 157.26
+    }
+  },
+  "short_control": [
+    {
+      "mode": "off",
+      "delegated": false,
+      "coverage": 1.0
+    },
+    {
+      "mode": "off",
+      "delegated": false,
+      "coverage": 1.0
+    },
+    {
+      "mode": "off",
+      "delegated": false,
+      "coverage": 1.0
+    },
+    {
+      "mode": "on",
+      "delegated": false,
+      "coverage": 1.0
+    },
+    {
+      "mode": "on",
+      "delegated": false,
+      "coverage": 1.0
+    },
+    {
+      "mode": "on",
+      "delegated": false,
+      "coverage": 1.0
+    }
+  ],
+  "checks": {
+    "no_hard_gate_on": true,
+    "usage_covered": true,
+    "short_not_delegated": true,
+    "cross_page_actually_delegated": true,
+    "approval_signed": false
+  },
+  "note_checks": "approval_signed 未通过表示任务尚未双人核准，不得据此签 Reader 生产结论。"
+}

@@ -1,0 +1,31 @@
+{
+  "shadow": {
+    "reply": "影子运行：不消耗正式待办、不写反馈或确认、不向用户返回结论。",
+    "route": "shadow",
+    "pending_consumed": false,
+    "receipt_calls": 0
+  },
+  "canary": {
+    "allowed_space_ok": true,
+    "outside_space_blocked": true
+  },
+  "reader_off": {
+    "delegated": false,
+    "backend": "llm:qwen-flash(guard:refs)"
+  },
+  "source_read_off": {
+    "reply": "需要澄清：当前生效知识库中没有与该项目相关的证据，无法可靠回答。请说明具体规则出处。",
+    "has_evidence": false
+  },
+  "legacy_rollback": {
+    "reply": "依据已撤回或权限发生变化，请重新提问。",
+    "evidence_ids": []
+  },
+  "checks": {
+    "shadow_read_only": true,
+    "canary_scoped": true,
+    "reader_switch_works": true,
+    "source_read_switch_works": true,
+    "withdrawal_barrier_on_rollback": true
+  }
+}

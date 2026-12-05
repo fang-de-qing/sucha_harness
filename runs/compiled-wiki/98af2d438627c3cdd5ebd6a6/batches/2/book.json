@@ -1,0 +1,104 @@
+{
+  "space_id": "space_bing",
+  "fingerprint": "fe50ebfad47b95af49403b057e1809c96306764c230ae3fab96f61fe7a33e256",
+  "pages": [
+    {
+      "title": "丙项目方案预算",
+      "claims": [
+        {
+          "text": "丙项目方案预算 180 万元，2025-01-06 启动，负责人李四，记录编号 seed1000-0073。",
+          "evidence_ids": [
+            "V-3fedb26a"
+          ]
+        },
+        {
+          "text": "丙项目方案预算 280 万元，2025-05-10 启动，负责人周九，记录编号 seed1000-0057。",
+          "evidence_ids": [
+            "V-47cb6ee3"
+          ]
+        },
+        {
+          "text": "丙项目方案预算 240 万元，2025-12-20 启动，负责人赵六，记录编号 seed1000-0024。",
+          "evidence_ids": [
+            "V-4c1a4a82"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "title": "项目负责人复核",
+      "claims": [
+        {
+          "text": "本条记录需经项目负责人复核后归档。",
+          "evidence_ids": [
+            "V-3fedb26a",
+            "V-4c1a4a82"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "title": "项目启动时间",
+      "claims": [
+        {
+          "text": "2025-01-06 启动",
+          "evidence_ids": [
+            "V-3fedb26a"
+          ]
+        },
+        {
+          "text": "2025-05-10 启动",
+          "evidence_ids": [
+            "V-47cb6ee3"
+          ]
+        },
+        {
+          "text": "2025-12-20 启动",
+          "evidence_ids": [
+            "V-4c1a4a82"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "title": "项目负责人",
+      "claims": [
+        {
+          "text": "负责人李四",
+          "evidence_ids": [
+            "V-3fedb26a"
+          ]
+        },
+        {
+          "text": "负责人周九",
+          "evidence_ids": [
+            "V-47cb6ee3"
+          ]
+        },
+        {
+          "text": "负责人赵六",
+          "evidence_ids": [
+            "V-4c1a4a82"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "title": "会议决议负责人",
+      "claims": [
+        {
+          "text": "由孙八负责该项，编号 seed1000-0048-1。",
+          "evidence_ids": [
+            "V-45adcb0d"
+          ]
+        }
+      ],
+      "links": []
+    }
+  ],
+  "status": "试验草稿，未发布"
+}

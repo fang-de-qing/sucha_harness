@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 680 900" width="680" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>手写控制流图</title>
+<desc>六个阶段主链：意图识别、路由、规则计划、只读工具执行、五闸裁决、成文或补查；右侧为每步做什么与存什么；左侧为补查回边。</desc>
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif; }
+  .th { font-size: 14px; font-weight: 500; }
+  .ts { font-size: 12px; font-weight: 400; }
+  .box { fill: #ffffff; stroke: #d1d9e0; stroke-width: 0.5; }
+  .arr { fill: none; stroke: #8c959f; stroke-width: 1.5; marker-end: url(#arrowhead); }
+</style>
+<defs>
+<marker id="arrowhead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M2 1L8 5L2 9" fill="none" stroke="#8c959f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</marker>
+</defs>
+
+<text class="th" x="40" y="48" fill="#1f2328">手写控制流 · 每步做什么、存什么</text>
+
+<g>
+<rect x="70" y="76" width="240" height="56" rx="8" stroke-width="0.5" fill="#ddf4ff" stroke="#54aeff"/>
+<text class="th" x="190" y="96" text-anchor="middle" dominant-baseline="central" fill="#0969da">意图识别</text>
+<text class="ts" x="190" y="114" text-anchor="middle" dominant-baseline="central" fill="#0550ae">判断用户想干什么</text>
+</g>
+<rect class="box" x="340" y="76" width="300" height="124" rx="8"/>
+<text class="ts" x="352" y="98" fill="#1f2328">读问题，认出意图和场景标签</text>
+<text class="ts" x="352" y="116" fill="#1f2328">5 类意图：查来源影响 / 追问 / 查历史 / 查规则 / 普通</text>
+<text class="ts" x="352" y="134" fill="#1f2328">实现：关键词 + 正则，不用向量</text>
+<text class="ts" x="352" y="152" fill="#1f2328">存：intent 问题类型 / scenario 场景</text>
+<text class="ts" x="352" y="170" fill="#1f2328">存：asked_project 问题里提到的项目</text>
+
+<line class="arr" x1="190" y1="134" x2="190" y2="204"/>
+
+<g>
+<rect x="70" y="208" width="240" height="56" rx="8" stroke-width="0.5" fill="#ddf4ff" stroke="#54aeff"/>
+<text class="th" x="190" y="228" text-anchor="middle" dominant-baseline="central" fill="#0969da">路由</text>
+<text class="ts" x="190" y="246" text-anchor="middle" dominant-baseline="central" fill="#0550ae">去哪查、以什么身份查</text>
+</g>
+<rect class="box" x="340" y="208" width="300" height="124" rx="8"/>
+<text class="ts" x="352" y="230" fill="#1f2328">空间 space_id 决定去哪个项目查</text>
+<text class="ts" x="352" y="248" fill="#1f2328">不从问题文字猜项目</text>
+<text class="ts" x="352" y="266" fill="#1f2328">问题提到别的项目 → 提示切换空间</text>
+<text class="ts" x="352" y="284" fill="#1f2328">存：space_id 当前空间</text>
+<text class="ts" x="352" y="302" fill="#1f2328">存：asked_project 被空间锁定值覆盖</text>
+
+<line class="arr" x1="190" y1="266" x2="190" y2="336"/>
+
+<g>
+<rect x="70" y="340" width="240" height="56" rx="8" stroke-width="0.5" fill="#ddf4ff" stroke="#54aeff"/>
+<text class="th" x="190" y="360" text-anchor="middle" dominant-baseline="central" fill="#0969da">规则计划</text>
+<text class="ts" x="190" y="378" text-anchor="middle" dominant-baseline="central" fill="#0550ae">按意图挑工具，不写死名字</text>
+</g>
+<rect class="box" x="340" y="340" width="300" height="124" rx="8"/>
+<text class="ts" x="352" y="362" fill="#1f2328">wiki_search 读主题页 · knowledge_search 兜底</text>
+<text class="ts" x="352" y="380" fill="#1f2328">另有列空间、来源反查、读手册三个备用工具</text>
+<text class="ts" x="352" y="398" fill="#1f2328">三道关：已注册 / 参数合法 / ≤3 步</text>
+<text class="ts" x="352" y="416" fill="#1f2328">存：plan 本轮工具清单</text>
+<text class="ts" x="352" y="434" fill="#1f2328">补查时这里会被改写</text>
+
+<line class="arr" x1="190" y1="398" x2="190" y2="468"/>
+
+<g>
+<rect x="70" y="472" width="240" height="56" rx="8" stroke-width="0.5" fill="#ddf4ff" stroke="#54aeff"/>
+<text class="th" x="190" y="492" text-anchor="middle" dominant-baseline="central" fill="#0969da">只读工具执行</text>
+<text class="ts" x="190" y="510" text-anchor="middle" dominant-baseline="central" fill="#0550ae">取数并复核，不改数据</text>
+</g>
+<rect class="box" x="340" y="472" width="300" height="124" rx="8"/>
+<text class="ts" x="352" y="494" fill="#1f2328">串行执行，每步留痕：成败、耗时、参数</text>
+<text class="ts" x="352" y="512" fill="#1f2328">工具内先过滤，执行器校验只读 + 30 秒超时</text>
+<text class="ts" x="352" y="530" fill="#1f2328">宿主用 MySQL 复核当期生效，失败就清空</text>
+<text class="ts" x="352" y="548" fill="#1f2328">存：tool_results 每步的执行记录</text>
+<text class="ts" x="352" y="566" fill="#1f2328">存：rounds 已执行轮数 +1</text>
+
+<line class="arr" x1="190" y1="530" x2="190" y2="600"/>
+
+<g>
+<rect x="70" y="604" width="240" height="56" rx="8" stroke-width="0.5" fill="#ddf4ff" stroke="#54aeff"/>
+<text class="th" x="190" y="624" text-anchor="middle" dominant-baseline="central" fill="#0969da">五闸裁决</text>
+<text class="ts" x="190" y="642" text-anchor="middle" dominant-baseline="central" fill="#0550ae">证据能不能用</text>
+</g>
+<rect class="box" x="340" y="604" width="300" height="124" rx="8"/>
+<text class="ts" x="352" y="626" fill="#1f2328">五道闸按顺序检查：有无 / 对齐 / 范围 / 类型 / 冲突</text>
+<text class="ts" x="352" y="644" fill="#1f2328">存：evidence 证据 / verdict 裁决结论</text>
+<text class="ts" x="352" y="662" fill="#1f2328">存：sufficient 够答 / retryable 能否补查</text>
+<text class="ts" x="352" y="680" fill="#1f2328">冲突的两条都列出、不替提问者选</text>
+<text class="ts" x="352" y="698" fill="#9a6700">冲突 / 草案 / 跨空间 → 澄清，0 次大模型</text>
+
+<line class="arr" x1="190" y1="662" x2="190" y2="732"/>
+
+<g>
+<rect x="70" y="736" width="240" height="56" rx="8" stroke-width="0.5" fill="#ddf4ff" stroke="#54aeff"/>
+<text class="th" x="190" y="756" text-anchor="middle" dominant-baseline="central" fill="#0969da">成文或补查</text>
+<text class="ts" x="190" y="774" text-anchor="middle" dominant-baseline="central" fill="#0550ae">循环末端调模型</text>
+</g>
+<rect class="box" x="340" y="736" width="300" height="124" rx="8"/>
+<text class="ts" x="352" y="758" fill="#1f2328">够答 → 调模型写答案，引用带证据编号</text>
+<text class="ts" x="352" y="776" fill="#1f2328">认输 / 引用无效 → 澄清；模型出错 → 规则成文</text>
+<text class="ts" x="352" y="794" fill="#1f2328">存：reply 回答 / backend 答案来源</text>
+<text class="ts" x="352" y="812" fill="#1f2328">不够且 retryable=true → 改写 plan，回第 3 步</text>
+
+<path class="arr" d="M70 764 H52 V368 H66"/>
+<text class="ts" x="76" y="562" fill="#59636e">retryable=true</text>
+<text class="ts" x="76" y="578" fill="#59636e">→ 换面补查</text>
+
+</svg>

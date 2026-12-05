@@ -1,0 +1,21 @@
+{
+  "id": "ingest",
+  "version": "1.0.0",
+  "kind": "handler",
+  "allowed_tools": [
+    "llm_compile"
+  ],
+  "steps": [
+    "固定正式证据快照",
+    "归并主题并摘录原文",
+    "校验引用与覆盖",
+    "提交待审核发布草稿"
+  ],
+  "output_contract": [
+    "pages"
+  ],
+  "budget": {
+    "max_batch_rows": 4,
+    "max_batch_chars": 16000
+  }
+}

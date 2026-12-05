@@ -1,0 +1,142 @@
+[
+  {
+    "sha256": "c7e51a72a497a2060000bff52e6499e82f65e9c1b8f7adfab80d78c91ddd354f",
+    "判定": [
+      {
+        "场景": "短答续办",
+        "Agent": true,
+        "直答": true
+      },
+      {
+        "场景": "同范围真冲突",
+        "Agent": true,
+        "直答": true
+      },
+      {
+        "场景": "草案混入",
+        "Agent": true,
+        "直答": true
+      },
+      {
+        "场景": "撤旧启新",
+        "Agent": true,
+        "直答": true
+      },
+      {
+        "场景": "复合题缺项",
+        "Agent": true,
+        "直答": true
+      },
+      {
+        "场景": "空间约束",
+        "Agent": true,
+        "直答": true
+      }
+    ]
+  },
+  {
+    "sha256": "5c0cfdb5f497382ae95e2628060b7c09f380d5a86cbdd98ae706acff9f20a9f1",
+    "判定": [
+      {
+        "场景": "短答续办",
+        "Agent": true,
+        "直答": false
+      },
+      {
+        "场景": "同范围真冲突",
+        "Agent": true,
+        "直答": true
+      },
+      {
+        "场景": "草案混入",
+        "Agent": true,
+        "直答": true
+      },
+      {
+        "场景": "撤旧启新",
+        "Agent": true,
+        "直答": true
+      },
+      {
+        "场景": "复合题缺项",
+        "Agent": true,
+        "直答": true
+      },
+      {
+        "场景": "空间约束",
+        "Agent": true,
+        "直答": true
+      }
+    ]
+  },
+  {
+    "sha256": "37d2b8e6ca8d295d823e826a35bb31280af6f9054faaa616ba99c4d587b44bd2",
+    "判定": [
+      {
+        "场景": "短答续办",
+        "Agent": true,
+        "直答": true
+      },
+      {
+        "场景": "同范围真冲突",
+        "Agent": true,
+        "直答": true
+      },
+      {
+        "场景": "草案混入",
+        "Agent": true,
+        "直答": true
+      },
+      {
+        "场景": "撤旧启新",
+        "Agent": true,
+        "直答": true
+      },
+      {
+        "场景": "复合题缺项",
+        "Agent": true,
+        "直答": true
+      },
+      {
+        "场景": "空间约束",
+        "Agent": true,
+        "直答": true
+      }
+    ]
+  },
+  {
+    "sha256": "7eb0ad3c15e9d7a01c0807fcab18cbd3b8ecac54326870f2a50242ac5d895757",
+    "判定": [
+      {
+        "场景": "短答续办",
+        "Agent": true,
+        "直答": true
+      },
+      {
+        "场景": "同范围真冲突",
+        "Agent": true,
+        "直答": true
+      },
+      {
+        "场景": "草案混入",
+        "Agent": true,
+        "直答": true
+      },
+      {
+        "场景": "撤旧启新",
+        "Agent": true,
+        "直答": true
+      },
+      {
+        "场景": "复合题缺项",
+        "Agent": true,
+        "直答": true
+      },
+      {
+        "场景": "空间约束",
+        "Agent": true,
+        "直答": true
+      }
+    ]
+  }
+]

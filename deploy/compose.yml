@@ -1,0 +1,39 @@
+services:
+  harness:
+    build:
+      context: ..
+    image: local/wiki-harness:acceptance
+    ports: ["127.0.0.1:18776:8765"]
+    user: "10001:10001"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    pids_limit: 96
+    mem_limit: 512m
+    cpus: 1.0
+    init: true
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    tmpfs: ["/tmp:rw,noexec,nosuid,nodev,size=32m"]
+    volumes: ["wiki_runs:/srv/wiki/runs"]
+    secrets: [principals]
+    environment:
+      AGENT_PRINCIPALS_FILE: /run/secrets/principals
+      MYSQL__DSN: ${MYSQL__DSN:-}
+      LLM__BASE_URL: ${LLM__BASE_URL:-}
+      LLM__API_KEY: ${LLM__API_KEY:-}
+      LLM__MODEL: ${LLM__MODEL:-}
+      DEMO_DB: ${DEMO_DB:-team_knowledge_demo}
+    networks: [sandbox]
+networks:
+  sandbox:
+    internal: true
+volumes:
+  wiki_runs: {}
+secrets:
+  principals:
+    file: ${AGENT_PRINCIPALS_FILE:?必须指定身份令牌摘要文件}

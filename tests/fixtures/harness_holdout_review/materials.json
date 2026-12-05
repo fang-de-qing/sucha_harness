@@ -1,0 +1,362 @@
+[
+  {
+    "id": "HO-01",
+    "question": "甲项目10月1日的冷链交接会议，交接异常该交给哪个岗位，多久内反馈？",
+    "sources": [
+      {
+        "source_id": "SRC-HO-01",
+        "name": "冷链交接纪要",
+        "source_type": "meeting_note",
+        "generated_at": "2026-10-01T18:00:00",
+        "slices": [
+          {
+            "id": "KB-HO-01-1",
+            "title": "冷链交接",
+            "type": "rule",
+            "content": "会议发生日：2026-10-01。交接异常须在发现后四小时内反馈。",
+            "active": true
+          },
+          {
+            "id": "KB-HO-01-2",
+            "title": "冷链交接",
+            "type": "rule",
+            "content": "会议发生日：2026-10-01。夜班异常转交值班质控员。",
+            "active": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "HO-02",
+    "question": "甲项目10月2日的打样复核会议，色差的复核手段及判定标准是什么？",
+    "sources": [
+      {
+        "source_id": "SRC-HO-02",
+        "name": "打样复核纪要",
+        "source_type": "meeting_note",
+        "generated_at": "2026-10-02T18:00:00",
+        "slices": [
+          {
+            "id": "KB-HO-02-1",
+            "title": "打样复核",
+            "type": "rule",
+            "content": "会议发生日：2026-10-02。复核色差使用标准光源箱。",
+            "active": true
+          },
+          {
+            "id": "KB-HO-02-2",
+            "title": "打样复核",
+            "type": "rule",
+            "content": "会议发生日：2026-10-02。合格标准是样件与封样色卡一致。",
+            "active": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "HO-03",
+    "question": "甲项目10月3日的设备复位会议，如何恢复试机，恢复前有哪些条件？",
+    "sources": [
+      {
+        "source_id": "SRC-HO-03",
+        "name": "设备复位纪要",
+        "source_type": "meeting_note",
+        "generated_at": "2026-10-03T18:00:00",
+        "slices": [
+          {
+            "id": "KB-HO-03-1",
+            "title": "设备复位",
+            "type": "rule",
+            "content": "会议发生日：2026-10-03。设备复位前先解除挂牌并确认护罩闭合。",
+            "active": true
+          },
+          {
+            "id": "KB-HO-03-2",
+            "title": "设备复位",
+            "type": "rule",
+            "content": "会议发生日：2026-10-03。须由当班安全员现场复核，签字后才可试机。",
+            "active": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "HO-04",
+    "question": "甲项目10月4日的抽样留存会议，抽样表和留存表分别要求多少件？",
+    "sources": [
+      {
+        "source_id": "SRC-HO-04A",
+        "name": "抽样留存附件甲",
+        "source_type": "meeting_note",
+        "generated_at": "2026-10-04T18:00:00",
+        "slices": [
+          {
+            "id": "KB-HO-04-1",
+            "title": "抽样留存",
+            "type": "rule",
+            "content": "会议发生日：2026-10-04。抽样表：每批抽取十一件。",
+            "active": true
+          }
+        ]
+      },
+      {
+        "source_id": "SRC-HO-04B",
+        "name": "抽样留存附件乙",
+        "source_type": "meeting_note",
+        "generated_at": "2026-10-04T18:00:00",
+        "slices": [
+          {
+            "id": "KB-HO-04-2",
+            "title": "抽样留存",
+            "type": "rule",
+            "content": "会议发生日：2026-10-04。留存表：从已抽样品中留存两件，并非另抽两件。",
+            "active": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "HO-05",
+    "question": "甲项目10月5日的终验归档会议，终验要带哪份凭证，附件要求谁签字？",
+    "sources": [
+      {
+        "source_id": "SRC-HO-05A",
+        "name": "终验归档附件甲",
+        "source_type": "meeting_note",
+        "generated_at": "2026-10-05T18:00:00",
+        "slices": [
+          {
+            "id": "KB-HO-05-1",
+            "title": "终验归档",
+            "type": "rule",
+            "content": "会议发生日：2026-10-05。附件甲：终验凭证为校准证明。",
+            "active": true
+          }
+        ]
+      },
+      {
+        "source_id": "SRC-HO-05B",
+        "name": "终验归档附件乙",
+        "source_type": "meeting_note",
+        "generated_at": "2026-10-05T18:00:00",
+        "slices": [
+          {
+            "id": "KB-HO-05-2",
+            "title": "终验归档",
+            "type": "rule",
+            "content": "会议发生日：2026-10-05。附件乙：校准证明须有计量主管签字。",
+            "active": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "HO-06",
+    "question": "甲项目10月6日的差旅换乘会议，铁路和接驳车的报销分别凭什么？",
+    "sources": [
+      {
+        "source_id": "SRC-HO-06A",
+        "name": "差旅换乘附件甲",
+        "source_type": "meeting_note",
+        "generated_at": "2026-10-06T18:00:00",
+        "slices": [
+          {
+            "id": "KB-HO-06-1",
+            "title": "差旅换乘",
+            "type": "rule",
+            "content": "会议发生日：2026-10-06。铁路凭实名行程单报销。",
+            "active": true
+          }
+        ]
+      },
+      {
+        "source_id": "SRC-HO-06B",
+        "name": "差旅换乘附件乙",
+        "source_type": "meeting_note",
+        "generated_at": "2026-10-06T18:00:00",
+        "slices": [
+          {
+            "id": "KB-HO-06-2",
+            "title": "差旅换乘",
+            "type": "rule",
+            "content": "会议发生日：2026-10-06。接驳车凭载明起止站的收据报销。",
+            "active": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "HO-07",
+    "question": "甲项目10月7日的工服领用会议，工服换领间隔多久？",
+    "sources": [
+      {
+        "source_id": "SRC-HO-07",
+        "name": "工服领用纪要",
+        "source_type": "meeting_note",
+        "generated_at": "2026-10-07T18:00:00",
+        "slices": [
+          {
+            "id": "KB-HO-07-1",
+            "title": "工服领用",
+            "type": "rule",
+            "content": "会议发生日：2026-10-07。工服正常换领间隔为十八个月。",
+            "active": true
+          },
+          {
+            "id": "KB-HO-07-2",
+            "title": "工服领用",
+            "type": "rule",
+            "content": "会议发生日：2026-10-07。工作鞋由仓库另行登记。",
+            "active": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "HO-08",
+    "question": "甲项目10月8日的档案移交会议，谁负责保管移交后的密封件？",
+    "sources": [
+      {
+        "source_id": "SRC-HO-08",
+        "name": "档案移交纪要",
+        "source_type": "meeting_note",
+        "generated_at": "2026-10-08T18:00:00",
+        "slices": [
+          {
+            "id": "KB-HO-08-1",
+            "title": "档案移交",
+            "type": "rule",
+            "content": "会议发生日：2026-10-08。密封件交由档案专员保管。",
+            "active": true
+          },
+          {
+            "id": "KB-HO-08-2",
+            "title": "档案移交",
+            "type": "rule",
+            "content": "会议发生日：2026-10-08。文件箱贴蓝色标签。",
+            "active": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "HO-09",
+    "question": "甲项目10月9日的开票校验会议，开票前要核对哪两个字段？",
+    "sources": [
+      {
+        "source_id": "SRC-HO-09",
+        "name": "开票校验纪要",
+        "source_type": "meeting_note",
+        "generated_at": "2026-10-09T18:00:00",
+        "slices": [
+          {
+            "id": "KB-HO-09-1",
+            "title": "开票校验",
+            "type": "rule",
+            "content": "会议发生日：2026-10-09。开票前必须核对购买方税号和开户行。",
+            "active": true
+          },
+          {
+            "id": "KB-HO-09-2",
+            "title": "开票校验",
+            "type": "rule",
+            "content": "会议发生日：2026-10-09。发票附件按月份装订。",
+            "active": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "HO-10",
+    "question": "甲项目10月10日的线路巡检会议，夜巡出发的具体时刻定了吗？",
+    "sources": [
+      {
+        "source_id": "SRC-HO-10",
+        "name": "线路巡检纪要",
+        "source_type": "meeting_note",
+        "generated_at": "2026-10-10T18:00:00",
+        "slices": [
+          {
+            "id": "KB-HO-10-1",
+            "title": "线路巡检",
+            "type": "rule",
+            "content": "会议发生日：2026-10-10。会议决定增加一次夜巡，出发时刻尚待排班。",
+            "active": true
+          },
+          {
+            "id": "KB-HO-10-2",
+            "title": "线路巡检",
+            "type": "rule",
+            "content": "会议发生日：2026-10-10。本次仅确认巡检路线为东线。",
+            "active": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "HO-11",
+    "question": "甲项目10月11日的押运授权会议，临时变更路线由谁最终签批？",
+    "sources": [
+      {
+        "source_id": "SRC-HO-11",
+        "name": "押运授权纪要",
+        "source_type": "meeting_note",
+        "generated_at": "2026-10-11T18:00:00",
+        "slices": [
+          {
+            "id": "KB-HO-11-1",
+            "title": "押运授权",
+            "type": "rule",
+            "content": "会议发生日：2026-10-11。会议明确司机不得自行改变路线。",
+            "active": true
+          },
+          {
+            "id": "KB-HO-11-2",
+            "title": "押运授权",
+            "type": "rule",
+            "content": "会议发生日：2026-10-11。签批岗位留待下次会议确定。",
+            "active": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "HO-12",
+    "question": "甲项目10月12日的设备送修会议，送修费用上限是多少？",
+    "sources": [
+      {
+        "source_id": "SRC-HO-12",
+        "name": "设备送修纪要",
+        "source_type": "meeting_note",
+        "generated_at": "2026-10-12T18:00:00",
+        "slices": [
+          {
+            "id": "KB-HO-12-1",
+            "title": "设备送修",
+            "type": "rule",
+            "content": "会议发生日：2026-10-12。本次确认故障设备需送修。",
+            "active": true
+          },
+          {
+            "id": "KB-HO-12-2",
+            "title": "设备送修",
+            "type": "rule",
+            "content": "会议发生日：2026-10-12。维修商尚未报价，尚无核定费用上限。",
+            "active": true
+          }
+        ]
+      }
+    ]
+  }
+]

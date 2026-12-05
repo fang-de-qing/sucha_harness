@@ -1,0 +1,19 @@
+{
+  "id": "a52a919639104bd0a38338ce0ce9056c",
+  "project": "proj_jia",
+  "user_id": "u_zhang",
+  "run_id": "http-928aff27a2fb4f52a1ace8936d1d1474",
+  "question": "甲项目当前的投放预算是多少？",
+  "evidence_ids": [
+    "V-37f0c97f"
+  ],
+  "note": "按最新决议把甲项目投放预算更新为186万元",
+  "source_type": "feedback",
+  "status": "pending_review",
+  "created_at": "2026-11-30T14:37:25.041222+00:00",
+  "source_id": "fb-a52a919639104bd0a38338ce0ce9056c",
+  "knowledge_ids": [
+    "V-638ac4ac"
+  ],
+  "review_status": "candidate"
+}

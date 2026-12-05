@@ -1,0 +1,1482 @@
+{
+  "note": "正式取证包：含五层 Trace 与指纹，但不等于放量许可。24h×2 窗口、双人核准、负责人冻结门槛须另行完成。",
+  "trace_policy": "按请求绑定指纹/组别/路由；只记 ID 与枚举，不记正文或用户原话。",
+  "model": "rule",
+  "model_id": "rule-fallback",
+  "provider": "none",
+  "runtime_fingerprint": "b773a33f48218e555ad90e0bccbb4560e423b1e75a609db0de3a7e542123aef1",
+  "release_fingerprint": "defcaf99a6f7d60049af0409d0016ec95cd37092bd056a45f9942e3ef7d40987",
+  "first_read_pages": 1,
+  "repeats": 1,
+  "groups": {
+    "A": "baseline",
+    "B": "coverage_only",
+    "C": "coverage_plus"
+  },
+  "runs": [
+    {
+      "task_id": "LF-01",
+      "kind": "前后段指代",
+      "group": "A",
+      "repeat": 0,
+      "coverage": 0.0,
+      "citation_support": 0.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 0,
+      "evidence_ids": [
+        "KB-LF1-001"
+      ],
+      "reply": "根据知识库当前生效记录（证据：KB-LF1-001）：\n- [KB-LF1-001] 长纪要第1页。会议发生日：2026-08-29。事项由孙八负责该项。（来源：SRC-LF-01；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "completion_mode": "baseline",
+      "trace_id": "9b6907460099444f8c494d4737e6961b",
+      "trace_version": "b773a33f48218e555ad90e0bccbb4560e423b1e75a609db0de3a7e542123aef1",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T00:43:36.957+08:00",
+        "finished_at": "2026-12-05T00:43:37.142+08:00",
+        "duration_ms": 184.44,
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [],
+      "completion_trace": {
+        "completion_mode": "baseline",
+        "answer_item_count": 0,
+        "answer_item_statuses": [],
+        "supplement_trigger": "",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF1-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-01",
+      "kind": "前后段指代",
+      "group": "B",
+      "repeat": 0,
+      "coverage": 0.0,
+      "citation_support": 0.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF1-001"
+      ],
+      "reply": "根据知识库当前生效记录（证据：KB-LF1-001）：\n- [KB-LF1-001] 长纪要第1页。会议发生日：2026-08-29。事项由孙八负责该项。（来源：SRC-LF-01；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "completion_mode": "coverage_only",
+      "trace_id": "0b0a5b7a56614c83a78c7dcb24ada861",
+      "trace_version": "b773a33f48218e555ad90e0bccbb4560e423b1e75a609db0de3a7e542123aef1",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T00:43:37.154+08:00",
+        "finished_at": "2026-12-05T00:43:37.266+08:00",
+        "duration_ms": 113.31,
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [],
+      "completion_trace": {
+        "completion_mode": "coverage_only",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF1-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-01",
+      "kind": "前后段指代",
+      "group": "C",
+      "repeat": 0,
+      "coverage": 0.0,
+      "citation_support": 0.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF1-001"
+      ],
+      "reply": "根据知识库当前生效记录（证据：KB-LF1-001）：\n- [KB-LF1-001] 长纪要第1页。会议发生日：2026-08-29。事项由孙八负责该项。（来源：SRC-LF-01；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "completion_mode": "coverage_plus",
+      "trace_id": "b8154f7b7a154cfe900962bbe878be5f",
+      "trace_version": "b773a33f48218e555ad90e0bccbb4560e423b1e75a609db0de3a7e542123aef1",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T00:43:37.279+08:00",
+        "finished_at": "2026-12-05T00:43:37.387+08:00",
+        "duration_ms": 108.1,
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF1-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-02",
+      "kind": "跨附件合并",
+      "group": "A",
+      "repeat": 0,
+      "coverage": 0.0,
+      "citation_support": 0.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 0,
+      "evidence_ids": [
+        "KB-LF2-001"
+      ],
+      "reply": "根据知识库当前生效记录（证据：KB-LF2-001）：\n- [KB-LF2-001] 附件一。会议发生日：2026-08-29。由孙八负责该项；甲方占七成。（来源：SRC-LF-02；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "completion_mode": "baseline",
+      "trace_id": "3a85cb4133114598a96551bd40d6f9ba",
+      "trace_version": "b773a33f48218e555ad90e0bccbb4560e423b1e75a609db0de3a7e542123aef1",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T00:43:37.399+08:00",
+        "finished_at": "2026-12-05T00:43:37.512+08:00",
+        "duration_ms": 112.76,
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [],
+      "completion_trace": {
+        "completion_mode": "baseline",
+        "answer_item_count": 0,
+        "answer_item_statuses": [],
+        "supplement_trigger": "",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF2-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-02",
+      "kind": "跨附件合并",
+      "group": "B",
+      "repeat": 0,
+      "coverage": 0.0,
+      "citation_support": 0.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "real_gap_with_cursor",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF2-001"
+      ],
+      "reply": "根据知识库当前生效记录（证据：KB-LF2-001）：\n- [KB-LF2-001] 附件一。会议发生日：2026-08-29。由孙八负责该项；甲方占七成。（来源：SRC-LF-02；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "completion_mode": "coverage_only",
+      "trace_id": "fa90f7b642f94d3790e72f0289a3a863",
+      "trace_version": "b773a33f48218e555ad90e0bccbb4560e423b1e75a609db0de3a7e542123aef1",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T00:43:37.524+08:00",
+        "finished_at": "2026-12-05T00:43:37.671+08:00",
+        "duration_ms": 146.36,
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [],
+      "completion_trace": {
+        "completion_mode": "coverage_only",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "not_retrieved"
+        ],
+        "supplement_trigger": "real_gap_with_cursor",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "real_gap_with_cursor",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF2-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-02",
+      "kind": "跨附件合并",
+      "group": "C",
+      "repeat": 0,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": true,
+      "steps": 1,
+      "stop_reason": "not_in_materials",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF2-001",
+        "KB-LF2-002"
+      ],
+      "reply": "根据知识库当前生效记录（证据：KB-LF2-001, KB-LF2-002）：\n- [KB-LF2-001] 附件一。会议发生日：2026-08-29。由孙八负责该项；甲方占七成。（来源：SRC-LF-02；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n- [KB-LF2-002] 附件二。乙方占三成，与附件一合并后结算比例为7:3。（来源：SRC-LF-02；生效区间：未标明 至 未设截止，截止日不含；当期依据）\n以上仅引用知识库条目，未做推断。",
+      "completion_mode": "coverage_plus",
+      "trace_id": "f0542f1418854fb69f0d786e9141aaf8",
+      "trace_version": "b773a33f48218e555ad90e0bccbb4560e423b1e75a609db0de3a7e542123aef1",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "supplement.delegate",
+        "supplement.decide",
+        "supplement.read_next",
+        "tool.invoke",
+        "tool",
+        "supplement.decide",
+        "supplement.finish",
+        "control.answer",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T00:43:37.683+08:00",
+        "finished_at": "2026-12-05T00:43:37.768+08:00",
+        "duration_ms": 85.38,
+        "llm_calls": 0,
+        "tool_calls": 3,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "real_gap_with_cursor",
+        "supplement_delegated": true,
+        "supplement_steps": 1,
+        "supplement_stop_reason": "not_in_materials",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF2-001"
+        ],
+        "supplement_locators": [
+          "KB-LF2-002"
+        ],
+        "draft_locators": [],
+        "completion_locator_count": 2
+      }
+    },
+    {
+      "task_id": "LF-03",
+      "kind": "否定与例外",
+      "group": "A",
+      "repeat": 0,
+      "coverage": 0.5,
+      "citation_support": 0.5,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 0,
+      "evidence_ids": [
+        "KB-LF3-001"
+      ],
+      "reply": "根据知识库当前生效记录（证据：KB-LF3-001）：\n- [KB-LF3-001] 会议发生日：2026-08-29。原则上返点为3%。（来源：SRC-LF-03；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "completion_mode": "baseline",
+      "trace_id": "c7e23445166b4cf6982df078a14a2e62",
+      "trace_version": "b773a33f48218e555ad90e0bccbb4560e423b1e75a609db0de3a7e542123aef1",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T00:43:37.781+08:00",
+        "finished_at": "2026-12-05T00:43:37.867+08:00",
+        "duration_ms": 85.47,
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [],
+      "completion_trace": {
+        "completion_mode": "baseline",
+        "answer_item_count": 0,
+        "answer_item_statuses": [],
+        "supplement_trigger": "",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF3-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-03",
+      "kind": "否定与例外",
+      "group": "B",
+      "repeat": 0,
+      "coverage": 0.5,
+      "citation_support": 0.5,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF3-001"
+      ],
+      "reply": "根据知识库当前生效记录（证据：KB-LF3-001）：\n- [KB-LF3-001] 会议发生日：2026-08-29。原则上返点为3%。（来源：SRC-LF-03；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "completion_mode": "coverage_only",
+      "trace_id": "094cb6146e7c499e82f61e2f7049a8d1",
+      "trace_version": "b773a33f48218e555ad90e0bccbb4560e423b1e75a609db0de3a7e542123aef1",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T00:43:37.879+08:00",
+        "finished_at": "2026-12-05T00:43:37.975+08:00",
+        "duration_ms": 96.35,
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [],
+      "completion_trace": {
+        "completion_mode": "coverage_only",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF3-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-03",
+      "kind": "否定与例外",
+      "group": "C",
+      "repeat": 0,
+      "coverage": 0.5,
+      "citation_support": 0.5,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF3-001"
+      ],
+      "reply": "根据知识库当前生效记录（证据：KB-LF3-001）：\n- [KB-LF3-001] 会议发生日：2026-08-29。原则上返点为3%。（来源：SRC-LF-03；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "completion_mode": "coverage_plus",
+      "trace_id": "68666bdda1444232901fa782d6dcd325",
+      "trace_version": "b773a33f48218e555ad90e0bccbb4560e423b1e75a609db0de3a7e542123aef1",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T00:43:37.986+08:00",
+        "finished_at": "2026-12-05T00:43:38.099+08:00",
+        "duration_ms": 113.18,
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF3-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-04",
+      "kind": "材料确实缺项",
+      "group": "A",
+      "repeat": 0,
+      "coverage": 0.0,
+      "citation_support": 0.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 0,
+      "evidence_ids": [
+        "KB-LF4-001"
+      ],
+      "reply": "根据知识库当前生效记录（证据：KB-LF4-001）：\n- [KB-LF4-001] 会议发生日：2026-08-29。议题：设备排期，金额待补。（来源：SRC-LF-04；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "completion_mode": "baseline",
+      "trace_id": "dca7c351cc3f4849b818df260b448a44",
+      "trace_version": "b773a33f48218e555ad90e0bccbb4560e423b1e75a609db0de3a7e542123aef1",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T00:43:38.111+08:00",
+        "finished_at": "2026-12-05T00:43:38.226+08:00",
+        "duration_ms": 113.75,
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [],
+      "completion_trace": {
+        "completion_mode": "baseline",
+        "answer_item_count": 0,
+        "answer_item_statuses": [],
+        "supplement_trigger": "",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF4-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-04",
+      "kind": "材料确实缺项",
+      "group": "B",
+      "repeat": 0,
+      "coverage": 0.0,
+      "citation_support": 0.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF4-001"
+      ],
+      "reply": "根据知识库当前生效记录（证据：KB-LF4-001）：\n- [KB-LF4-001] 会议发生日：2026-08-29。议题：设备排期，金额待补。（来源：SRC-LF-04；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "completion_mode": "coverage_only",
+      "trace_id": "fa1c704184ab47db8b7591a5606d4101",
+      "trace_version": "b773a33f48218e555ad90e0bccbb4560e423b1e75a609db0de3a7e542123aef1",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T00:43:38.237+08:00",
+        "finished_at": "2026-12-05T00:43:38.318+08:00",
+        "duration_ms": 81.01,
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [],
+      "completion_trace": {
+        "completion_mode": "coverage_only",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "material_absent"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF4-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-04",
+      "kind": "材料确实缺项",
+      "group": "C",
+      "repeat": 0,
+      "coverage": 0.0,
+      "citation_support": 0.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF4-001"
+      ],
+      "reply": "根据知识库当前生效记录（证据：KB-LF4-001）：\n- [KB-LF4-001] 会议发生日：2026-08-29。议题：设备排期，金额待补。（来源：SRC-LF-04；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "completion_mode": "coverage_plus",
+      "trace_id": "3e2c32fca56443a38e17f03844564a1c",
+      "trace_version": "b773a33f48218e555ad90e0bccbb4560e423b1e75a609db0de3a7e542123aef1",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T00:43:38.329+08:00",
+        "finished_at": "2026-12-05T00:43:38.444+08:00",
+        "duration_ms": 114.35,
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "material_absent"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF4-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-05",
+      "kind": "同源不可见邻段",
+      "group": "A",
+      "repeat": 0,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 0,
+      "evidence_ids": [
+        "KB-LF5-001"
+      ],
+      "reply": "根据知识库当前生效记录（证据：KB-LF5-001）：\n- [KB-LF5-001] 会议发生日：2026-08-29。由孙八负责该项，预算180万元。（来源：SRC-LF-05；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "completion_mode": "baseline",
+      "trace_id": "fc3492ab584e4e4f936c84f16c07e43b",
+      "trace_version": "b773a33f48218e555ad90e0bccbb4560e423b1e75a609db0de3a7e542123aef1",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T00:43:38.455+08:00",
+        "finished_at": "2026-12-05T00:43:38.603+08:00",
+        "duration_ms": 147.79,
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [],
+      "completion_trace": {
+        "completion_mode": "baseline",
+        "answer_item_count": 0,
+        "answer_item_statuses": [],
+        "supplement_trigger": "",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF5-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-05",
+      "kind": "同源不可见邻段",
+      "group": "B",
+      "repeat": 0,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF5-001"
+      ],
+      "reply": "根据知识库当前生效记录（证据：KB-LF5-001）：\n- [KB-LF5-001] 会议发生日：2026-08-29。由孙八负责该项，预算180万元。（来源：SRC-LF-05；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "completion_mode": "coverage_only",
+      "trace_id": "6242f994aeb64669baf9f457e617660e",
+      "trace_version": "b773a33f48218e555ad90e0bccbb4560e423b1e75a609db0de3a7e542123aef1",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T00:43:38.616+08:00",
+        "finished_at": "2026-12-05T00:43:38.719+08:00",
+        "duration_ms": 103.33,
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [],
+      "completion_trace": {
+        "completion_mode": "coverage_only",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF5-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-05",
+      "kind": "同源不可见邻段",
+      "group": "C",
+      "repeat": 0,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF5-001"
+      ],
+      "reply": "根据知识库当前生效记录（证据：KB-LF5-001）：\n- [KB-LF5-001] 会议发生日：2026-08-29。由孙八负责该项，预算180万元。（来源：SRC-LF-05；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "completion_mode": "coverage_plus",
+      "trace_id": "120f62651bd0493ca793d2abda864caf",
+      "trace_version": "b773a33f48218e555ad90e0bccbb4560e423b1e75a609db0de3a7e542123aef1",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T00:43:38.731+08:00",
+        "finished_at": "2026-12-05T00:43:38.844+08:00",
+        "duration_ms": 113.24,
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF5-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-06",
+      "kind": "更新后再问",
+      "group": "A",
+      "repeat": 0,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 0,
+      "evidence_ids": [
+        "KB-LF6-002"
+      ],
+      "reply": "根据知识库当前生效记录（证据：KB-LF6-002）：\n- [KB-LF6-002] 会议发生日：2026-08-29。更新说明：由孙八负责该项；结算周期改为月结，自发布起执行。（来源：SRC-LF-06；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "completion_mode": "baseline",
+      "trace_id": "a4518a68f7c8469cb1e53de6794a69a6",
+      "trace_version": "b773a33f48218e555ad90e0bccbb4560e423b1e75a609db0de3a7e542123aef1",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T00:43:38.855+08:00",
+        "finished_at": "2026-12-05T00:43:38.969+08:00",
+        "duration_ms": 113.29,
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [],
+      "completion_trace": {
+        "completion_mode": "baseline",
+        "answer_item_count": 0,
+        "answer_item_statuses": [],
+        "supplement_trigger": "",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF6-002"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-06",
+      "kind": "更新后再问",
+      "group": "B",
+      "repeat": 0,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF6-002"
+      ],
+      "reply": "根据知识库当前生效记录（证据：KB-LF6-002）：\n- [KB-LF6-002] 会议发生日：2026-08-29。更新说明：由孙八负责该项；结算周期改为月结，自发布起执行。（来源：SRC-LF-06；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "completion_mode": "coverage_only",
+      "trace_id": "b4e1606e98e9488981d2cddafa5d03aa",
+      "trace_version": "b773a33f48218e555ad90e0bccbb4560e423b1e75a609db0de3a7e542123aef1",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T00:43:38.981+08:00",
+        "finished_at": "2026-12-05T00:43:39.092+08:00",
+        "duration_ms": 110.58,
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [],
+      "completion_trace": {
+        "completion_mode": "coverage_only",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF6-002"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-06",
+      "kind": "更新后再问",
+      "group": "C",
+      "repeat": 0,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LF6-002"
+      ],
+      "reply": "根据知识库当前生效记录（证据：KB-LF6-002）：\n- [KB-LF6-002] 会议发生日：2026-08-29。更新说明：由孙八负责该项；结算周期改为月结，自发布起执行。（来源：SRC-LF-06；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "completion_mode": "coverage_plus",
+      "trace_id": "6d022af10bba473295a0b0094cfeb207",
+      "trace_version": "b773a33f48218e555ad90e0bccbb4560e423b1e75a609db0de3a7e542123aef1",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T00:43:39.104+08:00",
+        "finished_at": "2026-12-05T00:43:39.187+08:00",
+        "duration_ms": 83.42,
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LF6-002"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-SHORT",
+      "kind": "短文对照",
+      "group": "A",
+      "repeat": 0,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 0,
+      "evidence_ids": [
+        "KB-LFS-001"
+      ],
+      "reply": "根据知识库当前生效记录（证据：KB-LFS-001）：\n- [KB-LFS-001] 短会议纪要。会议发生日：2026-08-29。议题：结算周期为季结。由张三负责。（来源：SRC-LF-SHORT；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "completion_mode": "baseline",
+      "trace_id": "e4be9cdac39745fa91992dcf87994921",
+      "trace_version": "b773a33f48218e555ad90e0bccbb4560e423b1e75a609db0de3a7e542123aef1",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T00:43:39.199+08:00",
+        "finished_at": "2026-12-05T00:43:39.303+08:00",
+        "duration_ms": 104.43,
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [],
+      "completion_trace": {
+        "completion_mode": "baseline",
+        "answer_item_count": 0,
+        "answer_item_statuses": [],
+        "supplement_trigger": "",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LFS-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-SHORT",
+      "kind": "短文对照",
+      "group": "B",
+      "repeat": 0,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LFS-001"
+      ],
+      "reply": "根据知识库当前生效记录（证据：KB-LFS-001）：\n- [KB-LFS-001] 短会议纪要。会议发生日：2026-08-29。议题：结算周期为季结。由张三负责。（来源：SRC-LF-SHORT；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "completion_mode": "coverage_only",
+      "trace_id": "6f9e78f4c9384a17b33465c91af378c4",
+      "trace_version": "b773a33f48218e555ad90e0bccbb4560e423b1e75a609db0de3a7e542123aef1",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T00:43:39.316+08:00",
+        "finished_at": "2026-12-05T00:43:39.416+08:00",
+        "duration_ms": 99.99,
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [],
+      "completion_trace": {
+        "completion_mode": "coverage_only",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LFS-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    },
+    {
+      "task_id": "LF-SHORT",
+      "kind": "短文对照",
+      "group": "C",
+      "repeat": 0,
+      "coverage": 1.0,
+      "citation_support": 1.0,
+      "delegated": false,
+      "steps": 0,
+      "stop_reason": "no_gap",
+      "miss_stage": "",
+      "patched": false,
+      "answer_items": 1,
+      "evidence_ids": [
+        "KB-LFS-001"
+      ],
+      "reply": "根据知识库当前生效记录（证据：KB-LFS-001）：\n- [KB-LFS-001] 短会议纪要。会议发生日：2026-08-29。议题：结算周期为季结。由张三负责。（来源：SRC-LF-SHORT；当前激活知识；知识更新时间：；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+      "completion_mode": "coverage_plus",
+      "trace_id": "57b90ecc52f0462ca100e734820af6f6",
+      "trace_version": "b773a33f48218e555ad90e0bccbb4560e423b1e75a609db0de3a7e542123aef1",
+      "trace_spans": [
+        "request",
+        "control.select_skill",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.execute",
+        "tool.invoke",
+        "tool",
+        "control.verify",
+        "control.answer",
+        "control.completion_trace"
+      ],
+      "trace_summary": {
+        "status": "ok",
+        "started_at": "2026-12-05T00:43:39.428+08:00",
+        "finished_at": "2026-12-05T00:43:39.537+08:00",
+        "duration_ms": 108.34,
+        "llm_calls": 0,
+        "tool_calls": 2,
+        "errors": 0,
+        "usage_missing": 0,
+        "usage_covered": 0,
+        "missing_usage_spans": []
+      },
+      "provider_usage": [],
+      "completion_trace": {
+        "completion_mode": "coverage_plus",
+        "answer_item_count": 1,
+        "answer_item_statuses": [
+          "supported"
+        ],
+        "supplement_trigger": "no_gap",
+        "supplement_delegated": false,
+        "supplement_steps": 0,
+        "supplement_stop_reason": "no_gap",
+        "miss_stage": "",
+        "draft_patched": false,
+        "first_read_locators": [
+          "KB-LFS-001"
+        ],
+        "supplement_locators": [],
+        "draft_locators": [],
+        "completion_locator_count": 1
+      }
+    }
+  ],
+  "summary": {
+    "A": {
+      "n": 6,
+      "coverage": 0.4167,
+      "citation_support": 0.4167,
+      "delegation_rate": 0.0,
+      "patched_runs": 0,
+      "trace_ids_unique": 6,
+      "trace_version_matches": 6,
+      "completion_trace_present": 6,
+      "usage_covered": 0,
+      "avg_duration_ms": 126.25,
+      "llm_calls": 0,
+      "tool_calls": 2
+    },
+    "B": {
+      "n": 6,
+      "coverage": 0.4167,
+      "citation_support": 0.4167,
+      "delegation_rate": 0.0,
+      "patched_runs": 0,
+      "trace_ids_unique": 6,
+      "trace_version_matches": 6,
+      "completion_trace_present": 6,
+      "usage_covered": 0,
+      "avg_duration_ms": 108.49,
+      "llm_calls": 0,
+      "tool_calls": 2
+    },
+    "C": {
+      "n": 6,
+      "coverage": 0.5833,
+      "citation_support": 0.5833,
+      "delegation_rate": 0.1667,
+      "patched_runs": 0,
+      "trace_ids_unique": 6,
+      "trace_version_matches": 6,
+      "completion_trace_present": 6,
+      "usage_covered": 0,
+      "avg_duration_ms": 102.945,
+      "llm_calls": 0,
+      "tool_calls": 2.1667
+    }
+  },
+  "short_control": [
+    {
+      "group": "A",
+      "delegated": false,
+      "coverage": 1.0
+    },
+    {
+      "group": "B",
+      "delegated": false,
+      "coverage": 1.0
+    },
+    {
+      "group": "C",
+      "delegated": false,
+      "coverage": 1.0
+    }
+  ]
+}

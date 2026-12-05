@@ -1,0 +1,46 @@
+{
+  "real": {
+    "http_dual_turn": {
+      "file": "runs\\handoff-20261204-2154\\02-http-dual-turn.json",
+      "sha256": "a19464922608128344d5921b9ddf3a147260a0af210bbdf3357975eaa38e3c8f",
+      "passed": 11,
+      "total": 11,
+      "candidates": [
+        "SRC-JIA-M01",
+        "SRC-JIA-M02"
+      ],
+      "selected": "SRC-JIA-M02"
+    },
+    "note": "真实 MySQL + 容器内 HTTP，已归档；本脚本只校验哈希，不重跑、不覆盖。"
+  },
+  "substitute": {
+    "withdrawal_barrier": {
+      "before_passages": 1,
+      "after_ok": false,
+      "after_passages": 0
+    },
+    "concurrent_users": [
+      {
+        "trace_id": "f776904a1d7b41f5b68bdd498f2a4715",
+        "reply_chars": 69
+      },
+      {
+        "trace_id": "d2ceb7c5806e4d93a7021d7a3b6736b5",
+        "reply_chars": 39
+      }
+    ],
+    "leak_counts": {
+      "model_input": 0,
+      "final_answer": 0,
+      "runtime_logs": 0,
+      "trace_payload": 0
+    },
+    "note": "内存替身：撤回时序用发布快照切换模拟，未在真实栈复现并发提交边界。"
+  },
+  "checks": {
+    "prior_real_http_pass": true,
+    "withdrawal_blocks_stale_read": true,
+    "concurrent_traces_distinct": true,
+    "no_cross_space_leak": true
+  }
+}

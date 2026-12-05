@@ -1,0 +1,62 @@
+{
+  "检查": {
+    "全部Python语法": "通过",
+    "index.html组合脚本语法": "通过",
+    "wiki.html组合脚本语法": "通过",
+    "业务代码无已取消功能引用": "通过"
+  },
+  "备份": "D:\\harmes\\byte-challenge\\runs\\backups\\代码清理前-20261201-173748.zip",
+  "删除文件": [
+    "app/agent/harness/split.py",
+    "app/capability/vector_index.py",
+    "app/capability/vector_search.py",
+    "app/controller/server_stdlib.py",
+    "app/service/governed_knowledge.py",
+    "scripts/backfill_source_revisions.py",
+    "scripts/migrate_sources.py",
+    "tests/five_sources/run.py",
+    "tests/run_five_sources.py",
+    "tests/test_vector_search.py"
+  ],
+  "新增文件": [
+    "tests/support/__init__.py",
+    "tests/support/governed_knowledge.py",
+    "tests/test_frontend_contract.py"
+  ],
+  "修改文件": [
+    "app/agent/harness/control.py",
+    "app/agent/harness/planner.py",
+    "app/agent/harness/tools/knowledge.py",
+    "app/agent/harness/tools/spec.py",
+    "app/agent/workflow/pipeline.py",
+    "app/capability/knowledge_store.py",
+    "app/capability/retriever.py",
+    "app/config/settings.py",
+    "app/controller/mcp_stdio.py",
+    "app/controller/server.py",
+    "app/main.py",
+    "app/model/contracts.py",
+    "app/service/ingest_service.py",
+    "app/service/knowledge_db.py",
+    "app/service/source_lifecycle.py",
+    "app/service/space_service.py",
+    "app/service/trace_store.py",
+    "app/service/wiki.py",
+    "app/service/wiki_knowledge.py",
+    "scripts/seed_documents.py",
+    "tests/accept_simple_knowledge.py",
+    "tests/accept_wiki_closed_loop.py",
+    "tests/eval_negative.py",
+    "tests/eval_wiki_live.py",
+    "tests/test_boundary_revision.py",
+    "tests/test_governed_knowledge.py",
+    "tests/test_harness.py",
+    "tests/test_harness_repairs.py",
+    "tests/test_wiki_knowledge.py",
+    "tests/test_wiki_only.py",
+    "web/index.html",
+    "web/wiki-explorer.js",
+    "web/wiki.html"
+  ],
+  "代码净减少字节": 68050
+}

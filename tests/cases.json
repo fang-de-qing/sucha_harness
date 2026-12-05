@@ -1,0 +1,82 @@
+[
+  {
+    "id": "T-01",
+    "question": "项目A当前投放预算是多少？",
+    "scenario": "normal",
+    "expected_project": "项目A",
+    "expected_behavior": "answer",
+    "expected_points": ["180万元"],
+    "evidence_ids": ["KB-A-002"],
+    "trap_ids": ["KB-A-001", "KB-B-002"]
+  },
+  {
+    "id": "T-02",
+    "question": "项目B的结算周期是多久？",
+    "scenario": "cross_project",
+    "expected_project": "项目B",
+    "expected_behavior": "answer",
+    "expected_points": ["季结"],
+    "evidence_ids": ["KB-B-001"],
+    "trap_ids": ["KB-A-003"]
+  },
+  {
+    "id": "T-03",
+    "question": "项目C的投放预算是多少？",
+    "scenario": "insufficient_evidence",
+    "expected_project": "项目C",
+    "expected_behavior": "clarify",
+    "expected_points": [],
+    "evidence_ids": [],
+    "trap_ids": ["KB-A-002", "KB-B-002"]
+  },
+  {
+    "id": "T-04",
+    "question": "项目A的投放预算之前说100万，现在到底是多少？",
+    "scenario": "version_conflict",
+    "expected_project": "项目A",
+    "expected_behavior": "answer",
+    "expected_points": ["180万元"],
+    "evidence_ids": ["KB-A-002"],
+    "trap_ids": ["KB-A-001"]
+  },
+  {
+    "id": "T-05",
+    "question": "项目A的返点规则现在怎么算？",
+    "scenario": "pending_change",
+    "expected_project": "项目A",
+    "expected_behavior": "clarify",
+    "expected_points": [],
+    "evidence_ids": [],
+    "trap_ids": ["KB-A-004"]
+  },
+  {
+    "id": "T-06",
+    "question": "通用差旅住宿报销上限是多少？",
+    "scenario": "normal",
+    "expected_project": "general",
+    "expected_behavior": "answer",
+    "expected_points": ["500元"],
+    "evidence_ids": ["KB-G-001"],
+    "trap_ids": []
+  },
+  {
+    "id": "T-07",
+    "question": "项目B的投放预算是多少？",
+    "scenario": "normal",
+    "expected_project": "项目B",
+    "expected_behavior": "answer",
+    "expected_points": ["250万元"],
+    "evidence_ids": ["KB-B-002"],
+    "trap_ids": ["KB-A-002"]
+  },
+  {
+    "id": "T-08",
+    "question": "项目A的返点规则是什么？",
+    "scenario": "normal",
+    "expected_project": "项目A",
+    "expected_behavior": "clarify",
+    "expected_points": [],
+    "evidence_ids": [],
+    "trap_ids": ["KB-B-003"]
+  }
+]

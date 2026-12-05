@@ -1,0 +1,27 @@
+# 机密：模型 key 只存本地，绝不进版本库
+.env
+.env.*
+
+# WorkBuddy 工作记忆与会话配置，不进版本库
+.workbuddy/
+
+# Python 运行产物
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# 运行日志按需提交（提交材料用），如不需要可取消下一行注释
+# runs/
+
+# 原文快照：本地数据，不进版本库
+data/snapshots/
+
+# 本地改造备份含业务原文，不提交
+runs/backups/
+
+# 受限审计轨迹：含提问与回答原文，不进版本库（README/附录均未引用）
+runs/traces/
+
+# 派生主题整理稿可能含项目资料
+data/wiki/

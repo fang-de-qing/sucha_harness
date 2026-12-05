@@ -1,0 +1,27 @@
+{
+  "id": "bef211473811496791995f8e496a7887",
+  "project": "proj_jia",
+  "user_id": "u_wang",
+  "run_id": "http-499ddc81cb0d4dd09dc59a5624932214",
+  "question": "甲项目流萤试点限额0c651是多少？",
+  "evidence_ids": [
+    "V-ebf757de"
+  ],
+  "note": "甲项目流萤试点限额为842万元。",
+  "source_type": "feedback",
+  "knowledge_type": "feedback",
+  "status": "resolved",
+  "created_at": "2026-12-01T02:49:58.747485+00:00",
+  "source_id": "fb-bef211473811496791995f8e496a7887",
+  "knowledge_ids": [
+    "V-3c85e041"
+  ],
+  "review_status": "candidate",
+  "regression_run_id": "regression-87c2f37e559a432091b45107b9793728",
+  "regression_passed": true,
+  "regression_reply": "甲项目流萤试点限额0c651是多少？：甲项目流萤试点限额为842万元。 [V-3c85e041]",
+  "regression_evidence_ids": [
+    "V-3c85e041"
+  ],
+  "regression_by": "u_wang"
+}

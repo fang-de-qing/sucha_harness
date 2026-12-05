@@ -1,0 +1,15 @@
+{
+  "ready": {
+    "status": "ready"
+  },
+  "trace": "ecfa738d271c41fa8bd4c3672da6fd23",
+  "tool_calls": 1,
+  "latency_ms": 700.49,
+  "citations": [
+    "proof"
+  ],
+  "forbidden": 403,
+  "reply": "根据知识库当前生效记录（证据：proof）：\n- [proof] 验收采购额度为37万元。（来源：验收原件；当前激活知识；知识更新时间：2026-12-03 03:11:58.182607；文档生成时间：未知；以上时间不是生效日期）\n以上仅引用知识库条目，未做推断。",
+  "app_hash": "936f24baefac5fb17a88c93806b38b35580bec9ae23e5d37e7fa687146f689cd",
+  "image": "sha256:bc94ae2f5cdf72b0c24cc982f95ec7d297b958c0b2b1166333ac3c0af4eb5035"
+}

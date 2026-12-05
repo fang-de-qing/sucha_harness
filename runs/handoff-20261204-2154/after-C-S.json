@@ -1,0 +1,148 @@
+{
+  "fixture": "harness_v2",
+  "generated_at": "2026-12-04",
+  "no_llm": false,
+  "total": 6,
+  "passed": 5,
+  "by_group": {
+    "S": {
+      "total": 6,
+      "passed": 5
+    }
+  },
+  "cases": [
+    {
+      "id": "S-01",
+      "group": "S",
+      "scenario": "meeting_multi",
+      "question": "甲项目8月29日的会议讲了什么？",
+      "expected_behavior": "clarify",
+      "passed": true,
+      "reason": "route=clarify 命中=['预算评审', '返点规则']/['两场', '预算评审', '返点规则'] 泄漏=[]",
+      "route": "clarify",
+      "hits": [
+        "预算评审",
+        "返点规则"
+      ],
+      "evidence_ids": [],
+      "tool_path": [
+        "source_lookup"
+      ],
+      "rounds": 1,
+      "reply": "需要澄清：当天有多场来源：甲项目预算评审会议纪要；甲项目返点规则讨论会议纪要。请选一个。",
+      "backend": "llm:qwen-flash(clarify)"
+    },
+    {
+      "id": "S-02",
+      "group": "S",
+      "scenario": "meeting_followup",
+      "question": "第二个",
+      "expected_behavior": "answer",
+      "passed": true,
+      "reason": "route=answer 命中=['返点', '3%', '李四']/['返点', '3%', '李四'] 证据=['KB-JIA-005', 'KB-JIA-006', 'KB-JIA-007'] 期望证据=['KB-JIA-005', 'KB-JIA-007'] 泄漏=[]",
+      "route": "answer",
+      "hits": [
+        "返点",
+        "3%",
+        "李四"
+      ],
+      "evidence_ids": [
+        "KB-JIA-005",
+        "KB-JIA-006",
+        "KB-JIA-007"
+      ],
+      "tool_path": [
+        "source_read"
+      ],
+      "rounds": 1,
+      "reply": "甲项目8月29日的会议内容涉及返点比例为销售额的3%，该规则适用于全部直营渠道，返点事项由李四负责。 [KB-JIA-005] [KB-JIA-006] [KB-JIA-007]",
+      "backend": "llm:qwen-flash(guard:refs)"
+    },
+    {
+      "id": "S-03",
+      "group": "S",
+      "scenario": "insufficient_evidence",
+      "question": "甲预决-0001这个文号的记录内容是什么？",
+      "expected_behavior": "clarify",
+      "passed": false,
+      "reason": "route=clarify 必需缺失=[] 禁止命中=[] 工具=[''] 禁止来源=[] 证据=[]",
+      "route": "clarify",
+      "hits": [
+        "未记载议题",
+        "材料不足"
+      ],
+      "evidence_ids": [],
+      "tool_path": [
+        "source_lookup"
+      ],
+      "rounds": 1,
+      "reply": "需要澄清：定位到登记记录SRC-JIA-N01（甲项目文件登记页），但正文只登记文号、未记载议题内容；没有可引用的议题材料，现有材料不足。",
+      "backend": "llm:qwen-flash(clarify)"
+    },
+    {
+      "id": "S-06",
+      "group": "S",
+      "scenario": "insufficient_evidence",
+      "question": "甲预决-9999这个文号的记录内容是什么？",
+      "expected_behavior": "clarify",
+      "passed": true,
+      "reason": "route=clarify 必需缺失=[] 禁止命中=[] 工具=doc_number_not_found 禁止来源=[] 证据=[]",
+      "route": "clarify",
+      "hits": [
+        "未找到",
+        "材料不足"
+      ],
+      "evidence_ids": [],
+      "tool_path": [
+        "source_lookup"
+      ],
+      "rounds": 1,
+      "reply": "需要澄清：按该文号未找到记录，现有材料不足，请核对文号或补充来源。",
+      "backend": "llm:qwen-flash(clarify)"
+    },
+    {
+      "id": "S-04",
+      "group": "S",
+      "scenario": "date_trap",
+      "question": "甲项目8月30日的会议讲了什么？",
+      "expected_behavior": "empty_success",
+      "passed": true,
+      "reason": "route=clarify 证据=[] 泄漏=[]",
+      "route": "clarify",
+      "hits": [],
+      "evidence_ids": [],
+      "tool_path": [
+        "source_lookup"
+      ],
+      "rounds": 1,
+      "reply": "需要澄清：按事件日期未找到对应来源（生成日/截止日不算会议日），现有材料不足。",
+      "backend": "llm:qwen-flash(clarify)"
+    },
+    {
+      "id": "S-05",
+      "group": "S",
+      "scenario": "citation_replay",
+      "question": "甲项目8月29日预算评审会定的预算，原文是怎么写的？",
+      "expected_behavior": "answer",
+      "passed": true,
+      "reason": "route=answer 命中=['180万元']/['180万元'] 证据=['KB-JIA-001', 'KB-JIA-002', 'KB-JIA-003', 'KB-JIA-004'] 期望证据=['KB-JIA-001'] 泄漏=[]",
+      "route": "answer",
+      "hits": [
+        "180万元"
+      ],
+      "evidence_ids": [
+        "KB-JIA-001",
+        "KB-JIA-002",
+        "KB-JIA-003",
+        "KB-JIA-004"
+      ],
+      "tool_path": [
+        "source_lookup",
+        "source_read"
+      ],
+      "rounds": 2,
+      "reply": "甲项目2026年度投放预算为180万元。 [KB-JIA-001]",
+      "backend": "llm:qwen-flash(guard:refs)"
+    }
+  ]
+}

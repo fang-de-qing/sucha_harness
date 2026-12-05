@@ -1,0 +1,25 @@
+{
+  "id": "lint",
+  "version": "1.0.0",
+  "kind": "handler",
+  "allowed_tools": [
+    "read_pages",
+    "check_structure"
+  ],
+  "steps": [
+    "取得当前可见发布投影",
+    "检查引用覆盖与关系",
+    "生成可追溯问题",
+    "负责人确认或忽略"
+  ],
+  "output_contract": [
+    "findings",
+    "errors",
+    "model_calls"
+  ],
+  "budget": {
+    "max_model_calls": 0
+  },
+  "review_after_days": 180,
+  "expected_topics": []
+}

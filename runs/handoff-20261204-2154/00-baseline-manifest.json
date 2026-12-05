@@ -1,0 +1,104 @@
+{
+  "generated_at": "2026-12-04T21:55:39",
+  "baseline": {
+    "total": 20,
+    "passed": 20,
+    "by_group": {
+      "F": {
+        "total": 5,
+        "passed": 5
+      },
+      "S": {
+        "total": 5,
+        "passed": 5
+      },
+      "C": {
+        "total": 5,
+        "passed": 5
+      },
+      "G": {
+        "total": 5,
+        "passed": 5
+      }
+    },
+    "no_llm": false
+  },
+  "files": {
+    "app/agent/harness/control.py": {
+      "sha256": "c4a713425e5580b955b16938d33b74fb1f2deb38d2277d5c0683d68b0fe4a4ff",
+      "bytes": 41450
+    },
+    "app/agent/harness/tools/source.py": {
+      "sha256": "b40894b98e0c6cb4214c3dc6d1c7acf8968db4e3cd2a5b3b251b6b8b1a2b20ad",
+      "bytes": 8517
+    },
+    "app/agent/harness/tools/knowledge.py": {
+      "sha256": "a83f8b5001a855ab2129844f8a83c9c47e36185e502e87b252b126e665b76171",
+      "bytes": 5615
+    },
+    "app/agent/harness/tools/registry.py": {
+      "sha256": "1627c71652a912c7d015f4b1a3aff67b6e5825130cf63738943df5f1601007d5",
+      "bytes": 9349
+    },
+    "app/agent/harness/skills/router.py": {
+      "sha256": "49869d30d7067b349d7653cfc84933543ce4b4d5781186f839605807bd0f80af",
+      "bytes": 4824
+    },
+    "app/agent/harness/skills/source_trace.py": {
+      "sha256": "85a1b986649297c5ad8faea4822776f102c31a6f4c48fa534d09cea3d6332b85",
+      "bytes": 2754
+    },
+    "app/agent/harness/skills/compare.py": {
+      "sha256": "a79b3dcbf5895cd796e23d14272e71c0a9b036a05ba31e48d276cb51d3255fc7",
+      "bytes": 2361
+    },
+    "app/agent/harness/skills/catalog.py": {
+      "sha256": "3abfbd305a2eb5f4c1758c7099cc579c6e036b51d78d79a5f1d697578c900235",
+      "bytes": 2977
+    },
+    "tests/eval_harness_v2.py": {
+      "sha256": "6610b522fedc8b11f12bc23c6840a7b80317f63059f529e2cfe33d5df0d6765b",
+      "bytes": 15838
+    },
+    "tests/test_simple_knowledge.py": {
+      "sha256": "b2c3b328ebbc9d24c62c7adf5c19d23a41b038ad2e3d1df71a9f89d5565370f3",
+      "bytes": 19581
+    },
+    "tests/fixtures/harness_v2/sources.json": {
+      "sha256": "e030c26ae2f63eb22dc37c12e206472b46d7a9345b66f5c4a8b8cae812c666d3",
+      "bytes": 8771
+    },
+    "tests/fixtures/harness_v2/cases.json": {
+      "sha256": "de5a97f313891d38d5f3ecdb47b2a84122141829aef0d4ad2dede4430e50a798",
+      "bytes": 10946
+    },
+    "tests/fixtures/harness_v2/_generate.py": {
+      "sha256": "d0400bc6bb8cc52f1cd96415420a557f39c48c65095c586cbf9a43ee0760094d",
+      "bytes": 8388
+    },
+    "runs/harness-v2-acceptance-final.json": {
+      "sha256": "f87570690fb410f3195fd435723f74b19548997f665755b8200e65d7e5ed4cf9",
+      "bytes": 15378
+    },
+    "Harness验收报告-改造前后对比.md": {
+      "sha256": "306caa781b4a9d17abfb51c6d6537cfd16543a8dd4409e5dc4d36825d29e24c0",
+      "bytes": 5485
+    },
+    "app\\agent\\harness\\skills\\clarify_confirm\\SKILL.md": {
+      "sha256": "7578ec878ae2e1f87e1622de6938042d182979c0fcd401166651d419c2b1fb62",
+      "bytes": 1623
+    },
+    "app\\agent\\harness\\skills\\compare\\SKILL.md": {
+      "sha256": "e7426fb53898d259c13e813b6b006e8759304bf0b0606610468f94aa121198b8",
+      "bytes": 1286
+    },
+    "app\\agent\\harness\\skills\\fact_answer\\SKILL.md": {
+      "sha256": "2cef66f210d9e9be9dbbe898336c44a7af23a5924bbc96e17610376e1e993289",
+      "bytes": 1254
+    },
+    "app\\agent\\harness\\skills\\source_trace\\SKILL.md": {
+      "sha256": "be780265fae33c2eb605dfddeff63e8679999dbf933f7e7e63b8c854f95f514e",
+      "bytes": 1824
+    }
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "created_at": "2026-12-04T23:41:11+08:00",
+  "candidate": {
+    "fingerprint": "e594516c7592cb8016818b41aeeee9048a37a417ed7324fc73c4ba8e37cf6637",
+    "release_fingerprint": "f0d5851a72cddd595391067a9a2933d8e1288e6998310556c20ab04547aa412b",
+    "container_verifiable_groups": [
+      "application_py",
+      "skill_markdown",
+      "worker_markdown",
+      "governance",
+      "config_json"
+    ],
+    "groups": {
+      "application_py": {
+        "app/__init__.py": "c0600767cc9eb820427aa8c4fd394c90e1312e2d1906c39bde1020c5439d397d",
+        "app/agent/__init__.py": "c0600767cc9eb820427aa8c4fd394c90e1312e2d1906c39bde1020c5439d397d",
+        "app/agent/harness/__init__.py": "62de71d237011d59ffdd6af9f57428e8a35d424d873089324fbfb366436f83d3",
+        "app/agent/harness/control.py": "463165fd584ae7b7193d3899d3104cf8d080cfd7b28f1f6ed291f807c4cd0639",
+        "app/agent/harness/coverage.py": "2ee392101a076f4e703fc4c71627ee4958c80c61a286011bdfa03bc4f1502211",
+        "app/agent/harness/intent.py": "6f3a1fa88c39187fc6be72b1dcb812f1be36869616e0b09c8d83bddda908bdcc",
+        "app/agent/harness/planner.py": "00a11ccf0ade30ccbfff0d8f43d7191a3ec710d263d1db7ea0a4316c1097c786",
+        "app/agent/harness/scope.py": "d85030557c222868f808f668493938023eb001f3f44becb116216bcc73fe2c4a",
+        "app/agent/harness/skills/__init__.py": "e1ebb628ba65b67960eb6d1fd91b98ebb4b535a600e2954b40bf970692605b5c",
+        "app/agent/harness/skills/catalog.py": "c06746105148d1129fd525341927e7d6c7f05dfb7f7ae07d32cd9d12204d28e1",
+        "app/agent/harness/skills/compare.py": "a79b3dcbf5895cd796e23d14272e71c0a9b036a05ba31e48d276cb51d3255fc7",
+        "app/agent/harness/skills/prompts.py": "f23e812bae176dca59d0c788a22357e89dc25a70efae671c139e8be9e05700cb",
+        "app/agent/harness/skills/router.py": "51d4d2cffab262fa367194c0536825078071a7abcd8b233b62eecf1101b0e579",
+        "app/agent/harness/skills/source_impact.py": "58ae841c075fbb7e5ac741ab54b2b3cf644a435efd399b9c0e7b69969db0ba4c",
+        "app/agent/harness/skills/source_trace.py": "854eba3f513479ace1e126373ca394dc2ec3f11b7ffacdc42de5555de963a282",
+        "app/agent/harness/state.py": "b03819a6022c88d5fb4d4953e23a97f2764e6762d0276537164d85014f721864",
+        "app/agent/harness/tools/__init__.py": "6e061ca921df682bdcf0239071ee69242f4440eecb47ef3bd5a5bae3fdb9b93a",
+        "app/agent/harness/tools/identity.py": "f25235fc6e5d556be4ca2af92cbea1615881bccd72fa82c8459938f8543e3ac6",
+        "app/agent/harness/tools/knowledge.py": "a83f8b5001a855ab2129844f8a83c9c47e36185e502e87b252b126e665b76171",
+        "app/agent/harness/tools/registry.py": "830ab6bb5dc8a041fd7b51b9a81fc21c9f39f04d6c743501b56e26d6406d8fa0",
+        "app/agent/harness/tools/source.py": "052ccf05af8fd8081036f2c164434a45c22f877ff108973f362b9ada95245bf4",
+        "app/agent/harness/tools/spec.py": "561912a690b3997753955478ee68ee3682a76f88c4edb2cccfb0a88a4eb58f39",
+        "app/agent/harness/workers/__init__.py": "09fe02728956887833b8976751f008fe25505c0d04289eb752d30daf2f3125a9",
+        "app/agent/harness/workers/reader.py": "b2fe669d03479f8e2cb6eb7b77e3d472a4749b6ea188c1b9f7888fe151a8f879",
+        "app/agent/workflow/__init__.py": "c0600767cc9eb820427aa8c4fd394c90e1312e2d1906c39bde1020c5439d397d",
+        "app/agent/workflow/answer.py": "a4587f638304a5687979f4fe2218bbabd3c18a871b4bfe529d3556bd8cecd6d8",
+        "app/agent/workflow/feedback.py": "2d8ec615899d84fc0269943b0e8ed85ddefbf02f5c983e184889f4fcc7f2b8f7",
+        "app/agent/workflow/final_prompt.py": "bb38347edba4f483bb6f53bc7f843689b5a1c514289adacf0a2a29dd67260191",
+        "app/agent/workflow/pipeline.py": "06b607c7debef9785517ead33d3cd5b760d0d16053159548992d6ea648c99821",
+        "app/agent/workflow/regress.py": "6841afedae54a6862c4b712f77d57a228d1f362ba9d75cac81ea7418704bbd1e",
+        "app/agent/workflow/retrieve.py": "805396cfd3b98bebbe705103a85f0a0891bbf09f815ef185936bc2e15e668476",
+        "app/agent/workflow/state.py": "984411d532a1abc0b8e6a49c16fa28cd86f2a79a7dfb61e171dacdbefbc7cbce",
+        "app/agent/workflow/triage.py": "ca175153f546249fe6e2b43506c0cf6c7d0ae95f8b29463367434d5937671ddd",
+        "app/agent/workflow/verify.py": "50da847e6bf798d3174c0bd2518d1c0e396e268e7c0237e61b06609944ecea2e",
+        "app/capability/__init__.py": "c0600767cc9eb820427aa8c4fd394c90e1312e2d1906c39bde1020c5439d397d",
+        "app/capability/knowledge_store.py": "b7791ee34ffd3585ab42b066d01f19f04a48a2a4a936284392eb23e90e7cb7e7",
+        "app/capability/llm.py": "17b481e59f36972c6c32f6e062ee8a80a00d293ed56db6f3fdeb92e637db2022",
+        "app/capability/retriever.py": "75fb1c10952a8da30b29f0d9831e71d3e5dd2dd846946a942cecb64de1e6412b",
+        "app/cli.py": "eb474810ac7a563372cd1bbd2b449e2e72d2640aee89bcc73f1f26fc1ac72a48",
+        "app/config/__init__.py": "c0600767cc9eb820427aa8c4fd394c90e1312e2d1906c39bde1020c5439d397d",
+        "app/config/provenance.py": "d7591f55b383b31ba8d4a8b939fe27be95f516d66a8a2e939f64206e7e6f5c7b",
+        "app/config/rollout.py": "7d414e378acf57ab5fe848a5c8319bbcbcd330fb6c40f7b570f5f2de755d781e",
+        "app/config/settings.py": "b625e0c0871cbc13395b5e464546c5c4c859a073ef0550d695fda4359000350b",
+        "app/controller/__init__.py": "c0600767cc9eb820427aa8c4fd394c90e1312e2d1906c39bde1020c5439d397d",
+        "app/controller/mcp_stdio.py": "5777ea9c20dd840ffbafeb7b6a78d80f5d99c5b10579fcaf5cbf6059941abc4c",
+        "app/controller/production.py": "c8388ecffaa3ae1210c28a50d3a10c924c8778c34c38c55884af0ff39bf7465a",
+        "app/controller/server.py": "3b34cc322dc110c073210735267603497d02230ca4fa1cc09d82e592bf9b454f",
+        "app/main.py": "8a0239cf10a86caa77421437359c9e1519ef56c4781f28468e85a5897e03f24d",
+        "app/model/__init__.py": "c0600767cc9eb820427aa8c4fd394c90e1312e2d1906c39bde1020c5439d397d",
+        "app/model/contracts.py": "d7a6571966a62fb2340a08acdf683f738e69f100e234191048e1549787c31327",
+        "app/model/dto.py": "a25eeca34e2b4f146f25beda8f8e0155b84da3908c4e562565c0b3deea0e7f11",
+        "app/model/limits.py": "ec10c1101b68769643f8221b8025fe62a1db5281059956434ee5db4227f9df15",
+        "app/service/__init__.py": "c0600767cc9eb820427aa8c4fd394c90e1312e2d1906c39bde1020c5439d397d",
+        "app/service/compiled_wiki.py": "a005a4291f380dceb77ba8e9b9112d8ba31922491165972956a843448388f762",
+        "app/service/eval_service.py": "63c50cfc9f4b4e73ef6ebbed150adadf7138ae460e8f584efb0b4e51d80529f9",
+        "app/service/feedback_store.py": "82134f59606b0b870a3ec710ee9166750385abf6a8af7ff24efe267d5bcc1284",
+        "app/service/ingest_service.py": "470218641bc277e1ef9a2e1a45f834c14562531837154b9620e394e2e18dacc8",
+        "app/service/knowledge_db.py": "24b149ae95e461697cf1b175a3fb472f044632e3299c0017a3c4d00ef3cd3def",
+        "app/service/llm_wiki_compiler.py": "b0059b9fee719f08a40e5389cb7956f32ef932bc63e35be3a7eca563328a3eb7",
+        "app/service/member_service.py": "74f22155e2d24cadbec6d4697ae4e2483c2ad4a9ca6ca6fc8d5def502f59c0e6",
+        "app/service/review_service.py": "8e475c469fc38bc021714ef5794d4771374d5defeb3e8b4c1adac0729b90151f",
+        "app/service/session_store.py": "6ec9c8fa4f2a1efe73dd924f9441149381e279fc94c3338eb2f40df51add83ae",
+        "app/service/source_lifecycle.py": "8506d89fb159735a72ae552edd2d6717cbfc7a24e828386586a6f58d318f01f4",
+        "app/service/space_service.py": "66097bbcbf9459ec079a44264806c1c4f1704944bc72b7dc8023b43cf051a984",
+        "app/service/telemetry.py": "55eefb2f94b975a79296e15f8bda296137af444c5d53c16b50100da42971e6f1",
+        "app/service/trace_store.py": "08cd81f3bd96a52e1a63c953635d2fd5094d4fdb113dd04ed9d146718c0838d3",
+        "app/service/upload_service.py": "748e9ad8a410b16d8a41f8abbafc6303047944848eb57150ee1eff4c7b206cc5",
+        "app/service/wiki.py": "b6c406a1f867b06cdc18c14fc4a81be9ba5a71339ec39b4a16e1fc0447ed1486",
+        "app/service/wiki_activation.py": "fc6856843dab2c879fa1ed415ae9814db13aec57393354cd30df0a45421740cb",
+        "app/service/wiki_answers.py": "cde74184ccb88acb37ad5c4ee2967e9102caa45465c1a8f8c4f72bddc6db4b8b",
+        "app/service/wiki_answers_schema.py": "25819458762f05e5267f52908b29d72c76cbec55e410e4c6d7712db115f7f93e",
+        "app/service/wiki_artifacts.py": "a1018da1b0a82b6fe1f5d51f36fe58ff13b1e5c0ffa4e3da1ec8696726645b21",
+        "app/service/wiki_deletion.py": "2a3f4dbe8eac3f27176270a813444e30367e9dfd1a3edc8b9138715b6559c440",
+        "app/service/wiki_delta.py": "65169c8cff7da1867e3ae2dc0a750d3b94387900a3b719f1e328d34bacd697b9",
+        "app/service/wiki_explore.py": "214837dc8ea5ec255a381fdbc98e1c6c99bb3049a02a5c6f7744329032168e2c",
+        "app/service/wiki_governance.py": "1166c36b6f8c36510a34eff5eda66057cad5ac26e63ad59144b69e4d07d08845",
+        "app/service/wiki_knowledge.py": "9745951f64a5b529322bd8d6c1e25a45b8a7467f6861430e73957b0fe2a33fc3",
+        "app/service/wiki_lint.py": "29f6409329bc3b294c60c9c25ec6061594b658e3a6f5301daa5a19da4cea3a30",
+        "app/service/wiki_manifest.py": "ea8bae7e6f732d5e7807472bc2145c6b5b51b48e78ede27661706c7a05811c65",
+        "app/service/wiki_reader.py": "443d05ed123617f04bf50d33ce7aaad5abb3bd242a91321cf998553ab8a7d567",
+        "app/service/wiki_release_store.py": "9f88e16dd76a0fc9ce2429e213e9978c7cf34b5e60a5645ca975449ad2decc58",
+        "app/store/__init__.py": "c0600767cc9eb820427aa8c4fd394c90e1312e2d1906c39bde1020c5439d397d",
+        "app/store/mysql_client.py": "e857493773e1cc0be8a22a414fce7d2597fd1ee9072922bdaaf7ec8d44b76b48",
+        "app/store/runlog.py": "4d45475fdd0586b5ae2226813172829d41171707ec3806fb2afd28bffb5a1627"
+      },
+      "skill_markdown": {
+        "app/agent/harness/skills/clarify_confirm/SKILL.md": "7578ec878ae2e1f87e1622de6938042d182979c0fcd401166651d419c2b1fb62",
+        "app/agent/harness/skills/compare/SKILL.md": "e7426fb53898d259c13e813b6b006e8759304bf0b0606610468f94aa121198b8",
+        "app/agent/harness/skills/fact_answer/SKILL.md": "2cef66f210d9e9be9dbbe898336c44a7af23a5924bbc96e17610376e1e993289",
+        "app/agent/harness/skills/source_trace/SKILL.md": "be780265fae33c2eb605dfddeff63e8679999dbf933f7e7e63b8c854f95f514e"
+      },
+      "worker_markdown": {},
+      "governance": {
+        "knowledge/governance/compiler.md": "bdd63c0b0a3471a5e4a2770d370b6cc2b3fc4497c16b2ee1a56f8d55e7eea167",
+        "knowledge/governance/schema.md": "51f35522d7b0c7149fbcdfefad4e524cab415d5640f3b96653572388e4e0d1a7",
+        "knowledge/governance/skills/ingest/SKILL.md": "ad18a4103a3555d8148709b44602fffb0bf44fdc5606caafc3e01575a5d62e8f",
+        "knowledge/governance/skills/lint/SKILL.md": "0720e381b7b9eee7c49ac8fab48de7af6cf4bb50746918782b96b6f4f92131d5",
+        "knowledge/governance/skills/query/SKILL.md": "8b540512652b3a7a787dae3689f8189481cadf0ecbb27c78b662dd8506a8b1b1"
+      },
+      "config_json": {
+        "config/bootstrap.json": "5e087ddc6ad1d7702b37d1ebf5bdba47dd1bf74d17b8434153112f29f19d7995"
+      },
+      "harness_fixtures": {
+        "tests/fixtures/harness_v2/cases.json": "a3a37f84656dacb6fab2527a9af4146536a5ec52f651f005f2196a40104893c9",
+        "tests/fixtures/harness_v2/sources.json": "e030c26ae2f63eb22dc37c12e206472b46d7a9345b66f5c4a8b8cae812c666d3"
+      },
+      "harness_scorer": {
+        "tests/eval_harness_v2.py": "f4e077bdd07420a75b8eb68e1452efd4b918dcaa92dec5e91242ba68f3ff49d9"
+      },
+      "reader_test": {
+        "tests/test_harness_reader.py": "ff191e1b73e5210caea40a6b5e2cd33c9f4152c55e6f3da02f8c2cd67c84eaaf"
+      },
+      "trace_audit": {
+        "tests/trace_audit.py": "e1e156ebf3537c1744e8b2942da5116cd53c7cd567559cce6fbf9b9d9fc327db"
+      },
+      "reader_ablation": {
+        "tests/eval_reader_ablation.py": "15b7a9cf741ca488672dbb55af935a8f216cad0cbe3d2a6c007a55072059a938"
+      },
+      "paired_driver": {
+        "tests/eval_paired_agent_model.py": "d0e31906c150e33d46e659b7975f2fed17f93e3c5a9b9181984f0d164663360e"
+      },
+      "release_ops": {
+        "tests/accept_release_ops.py": "680923bf50e3d5e7d16d699029cdd820cc7483e9615c0d3bb6a4bbc1aafcc929"
+      },
+      "longform_fixtures": {
+        "tests/fixtures/harness_longform/tasks.json": "817a841091591e868146e3ea174f55b71c5b46f3065f9c4259a9b384fbcc975a"
+      },
+      "release_script": {
+        "scripts/release_freeze.py": "613264651a46e67274a7a15f64dad08a1e5901cd1884f85a350d269683541291"
+      },
+      "deploy": {
+        "deploy/compose.yml": "703e9eb2b12ce40358fabd79a37c7c1282a03305bb7201ea2950ec8b143f9d93"
+      },
+      "deploy_lock": {
+        "deploy/requirements-linux.lock": "68a47e2894ab7e614ba8874beaec17061f04862ee85ef7a89c19a0019d643d75"
+      },
+      "image_recipe": {
+        "Dockerfile": "da58704081ff231baf55035465d8a71795cbf4e24a999e6de9284dedc4cc6f65"
+      },
+      "docker_ignore": {
+        ".dockerignore": "f462650b8e64983e0546a934ae38de47de5e7a4d7a19bc087137da5ae6147f44"
+      }
+    },
+    "environment": {
+      "switches": {
+        "RETRIEVAL__WIKI_ONLY": "true",
+        "RETRIEVAL__HARD_FILTER": "",
+        "RETRIEVAL__TOP_K": "",
+        "LLM__TRUST_ENV": "false",
+        "LLM__TEMPERATURE": "0.1",
+        "LLM__TIMEOUT": ""
+      },
+      "model": {
+        "configured": true,
+        "id": "qwen-flash",
+        "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+        "sampling": {
+          "temperature": 0.1,
+          "timeout_seconds": 20.0
+        }
+      },
+      "retrieval": {
+        "backend": "keyword",
+        "top_k": 3,
+        "hard_filter": true
+      }
+    }
+  },
+  "release_fingerprint": "f0d5851a72cddd595391067a9a2933d8e1288e6998310556c20ab04547aa412b",
+  "image": {
+    "tag": "local/wiki-harness:acceptance",
+    "id": "sha256:974008dfdcba4c499ce43a333a27abf9b2a4b4c6be1927d6fefad278518a568f",
+    "inspect_error": ""
+  },
+  "container_fingerprint": {
+    "checked": true,
+    "fingerprint": "e594516c7592cb8016818b41aeeee9048a37a417ed7324fc73c4ba8e37cf6637",
+    "match": true,
+    "error": ""
+  },
+  "model_probe": {
+    "real_model": true,
+    "probe_reply_ok": true,
+    "duration_ms": 559.86,
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 1
+    },
+    "usage_missing": 0
+  },
+  "trial_order": [
+    "version_freeze",
+    "trace_audit",
+    "reader_ablation",
+    "paired_agent_vs_model",
+    "concurrency_isolation",
+    "container_smoke",
+    "rollback_drill",
+    "signoff"
+  ],
+  "data_snapshot": {
+    "harness_fixture": "tests/fixtures/harness_v2",
+    "frozen_20_20": "runs/handoff-20261204-2154/00-frozen-20-20.json",
+    "long_form_fixture": "tests/fixtures/harness_longform",
+    "note": "长文任务冻结后才可跑消融；不在消融后再改题。"
+  },
+  "pre_registered_gates": {
+    "owner": "待负责人签字",
+    "observation_window": "同一候选指纹内连续 2 轮，间隔 ≥ 24h",
+    "key_point_coverage_min": 0.85,
+    "citation_support_min": 1.0,
+    "hard_gate_violations_max": 0,
+    "request_p95_ms_max": 15000,
+    "tokens_per_task_max": 6000,
+    "usage_coverage_min": 1.0,
+    "note": "未取得真实用量时不得折算成本；样本 < 8 只报观察值，不写生产 SLA。"
+  },
+  "secrets_policy": "禁写 .env、令牌、请求正文、私有答卷；只记标识与摘要。"
+}

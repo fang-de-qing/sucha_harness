@@ -1,0 +1,119 @@
+[
+  {
+    "id": "甲期限",
+    "project": "甲",
+    "source_type": "project_plan",
+    "knowledge_type": "rule",
+    "topic": "星港普通活动提审期限",
+    "source_name": "星港上线方案（正式版）",
+    "content": "本期排期适用于普通活动。星港普通活动须提前3天提审；试点活动沿用单独细则。"
+  },
+  {
+    "id": "乙期限",
+    "project": "乙",
+    "source_type": "project_plan",
+    "knowledge_type": "rule",
+    "topic": "星港普通活动提审期限",
+    "source_name": "乙组上线排期",
+    "content": "乙组排期已和排班表核对。星港普通活动须提前5天提审，不跟随甲组调整。"
+  },
+  {
+    "id": "试点旧",
+    "project": "甲",
+    "source_type": "project_plan",
+    "knowledge_type": "rule",
+    "topic": "星港试点提审期限",
+    "source_name": "星港试点实施细则",
+    "content": "星港试点活动须提前4天提审。"
+  },
+  {
+    "id": "试点新",
+    "project": "甲",
+    "source_type": "meeting_note",
+    "knowledge_type": "rule",
+    "topic": "星港试点提审期限",
+    "source_name": "试点调整会纪要",
+    "content": "主持：普通场次不在议程内。\n最终决定：从12月7日起，仅星港试点活动改为提前2天提审。"
+  },
+  {
+    "id": "系统能力",
+    "project": "甲",
+    "source_type": "product_doc",
+    "knowledge_type": "operation",
+    "topic": "星港后台提交窗口",
+    "source_name": "星港后台使用说明",
+    "content": "后台提交窗口在活动前2天仍可点击提交。系统校验的是表单完整性，不校验项目排期。"
+  },
+  {
+    "id": "期限聊天",
+    "project": "甲",
+    "source_type": "group_chat",
+    "knowledge_type": "progress",
+    "topic": "星港排期讨论",
+    "source_name": "排期群摘录",
+    "content": "小陈：是不是所有活动都改两天？\n负责人：确认本次讨论仅涉及试点，普通场次请查正式排期。"
+  },
+  {
+    "id": "期限复盘",
+    "project": "甲",
+    "source_type": "case",
+    "knowledge_type": "lesson",
+    "topic": "星港历史预热",
+    "source_name": "星港上次复盘",
+    "content": "上次星港普通活动实际上提前7天预热。复盘认为这给素材返工留出了余量，这不是制度要求。"
+  },
+  {
+    "id": "入口旧",
+    "project": "甲",
+    "source_type": "product_doc",
+    "knowledge_type": "operation",
+    "topic": "云帆提审入口",
+    "source_name": "云帆操作手册",
+    "content": "打开工作台，点击青禾台，再提交云帆提审表单。"
+  },
+  {
+    "id": "入口新",
+    "project": "甲",
+    "source_type": "product_doc",
+    "knowledge_type": "operation",
+    "topic": "云帆提审入口",
+    "source_name": "云帆操作手册",
+    "content": "自12月7日起，云帆提审入口迁至白桦台。打开工作台，进入白桦台，点击提交。"
+  },
+  {
+    "id": "乙入口",
+    "project": "乙",
+    "source_type": "product_doc",
+    "knowledge_type": "operation",
+    "topic": "云帆提审入口",
+    "source_name": "乙组工作台指南",
+    "content": "乙项目没有参加迁移。云帆提审入口是松石台。"
+  },
+  {
+    "id": "迁移进展",
+    "project": "甲",
+    "source_type": "meeting_note",
+    "knowledge_type": "progress",
+    "topic": "云帆迁移进展",
+    "source_name": "迁移联调例会",
+    "content": "前端：测试环境已经切换。\n确认云帆迁移进展为联调完成，生产切换仍按发布排期。"
+  },
+  {
+    "id": "迁移聊天",
+    "project": "甲",
+    "source_type": "group_chat",
+    "knowledge_type": "progress",
+    "topic": "云帆灰度名单",
+    "source_name": "值班群摘录",
+    "content": "小林：所有人都看到灰度按钮了吗？\n值班员：确认灰度名单仅有内测组，不是全量上线。"
+  },
+  {
+    "id": "迁移复盘",
+    "project": "甲",
+    "source_type": "case",
+    "knowledge_type": "lesson",
+    "topic": "云帆故障复盘",
+    "source_name": "云帆故障回顾",
+    "content": "上次迁移因缓存失效，值班员临时使用银杏台回退。银杏台不是日常提审入口。"
+  }
+]

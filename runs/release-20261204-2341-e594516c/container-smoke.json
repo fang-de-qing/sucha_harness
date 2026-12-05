@@ -1,0 +1,40 @@
+{
+  "image": {
+    "exit_code": 0,
+    "id": "sha256:974008dfdcba4c499ce43a333a27abf9b2a4b4c6be1927d6fefad278518a568f"
+  },
+  "image_assets": {
+    "exit_code": 0,
+    "data": {
+      "skills": 4,
+      "governance": true,
+      "provenance": true
+    }
+  },
+  "fingerprint": {
+    "exit_code": 0,
+    "value": "e594516c7592cb8016818b41aeeee9048a37a417ed7324fc73c4ba8e37cf6637"
+  },
+  "negative": {
+    "no_token": 401,
+    "forged_token": 401,
+    "self_reported_identity": 403,
+    "oversized_body": 413,
+    "unknown_route": 404
+  },
+  "network_boundary_static": {
+    "internal_network": true,
+    "no_published_db_port": true
+  },
+  "dependency_missing": {
+    "status": "未覆盖（未构造缺依赖镜像）"
+  },
+  "read_only_fs": {
+    "status": "未覆盖（未以只读根文件系统跑通整链）"
+  },
+  "checks": {
+    "image_assets_present": true,
+    "negative_inputs_rejected": true,
+    "network_static_ok": true
+  }
+}

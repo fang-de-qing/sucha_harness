@@ -1,0 +1,19 @@
+{
+  "space_id": "space_bing",
+  "fingerprint": "43a84ab6a99d0144608cb5637a6f45e0d52eb34f50cdf33e4540111f99bfb56c",
+  "pages": [
+    {
+      "title": "丙项目预算决议第0013号",
+      "claims": [
+        {
+          "text": "决定：同意，由王五执行，编号 seed1000-0012-3。",
+          "evidence_ids": [
+            "V-f70f1ae0"
+          ]
+        }
+      ],
+      "links": []
+    }
+  ],
+  "status": "试验草稿，未发布"
+}

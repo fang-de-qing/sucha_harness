@@ -1,0 +1,49 @@
+{
+  "space_id": "space_bing",
+  "fingerprint": "283a1114827d29854434ba48f38b88af2af9dc60a3e29e9b3c5e09c1a9a83d4e",
+  "pages": [
+    {
+      "title": "丙项目预算查询与结算跟踪功能",
+      "claims": [
+        {
+          "text": "产品模块支持丙项目预算查询与结算跟踪，由王五维护，记录编号 seed1000-0115。",
+          "evidence_ids": [
+            "V-e3ac79f0"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "title": "丙项目预算执行责任人",
+      "claims": [
+        {
+          "text": "决定：同意，由吴十执行，编号 seed1000-0012-4。",
+          "evidence_ids": [
+            "V-eafaf5fd"
+          ]
+        },
+        {
+          "text": "决定：同意，由张三执行，编号 seed1000-0012-6。",
+          "evidence_ids": [
+            "V-ed7c23ba"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "title": "丙项目任务负责人",
+      "claims": [
+        {
+          "text": "会议决定：由赵六负责该项，编号 seed1000-0048-0。",
+          "evidence_ids": [
+            "V-f1eaf5b9"
+          ]
+        }
+      ],
+      "links": []
+    }
+  ],
+  "status": "试验草稿，未发布"
+}

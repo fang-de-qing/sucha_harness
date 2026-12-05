@@ -1,0 +1,219 @@
+{
+  "version": "harness_v2",
+  "note": "20 道验收题，F/S/C/G 各 5 题。expected_points / evidence_ids 全部来自 sources.json 的切片原文，非模型生成。expected 只写要点与证据 ID，不锁定答案措辞。",
+  "sources": "sources.json",
+  "cases": [
+    {
+      "id": "F-01", "type_group": "F", "expected_skill": "fact_answer",
+      "scenario": "normal", "user_id": "u_jia",
+      "question": "甲项目2026年度投放预算是多少？",
+      "expected_project": "proj_jia", "expected_behavior": "answer",
+      "expected_points": ["180万元"], "evidence_ids": ["KB-JIA-001"], "trap_ids": ["KB-JIA-008"],
+      "expect_tool_path": ["wiki_search", "knowledge_search"],
+      "expect_llm_calls": {"plan": 0, "answer": 1}
+    },
+    {
+      "id": "F-02", "type_group": "F", "expected_skill": "fact_answer",
+      "scenario": "normal", "user_id": "u_jia",
+      "question": "甲项目的结算周期是多久？",
+      "expected_project": "proj_jia", "expected_behavior": "answer",
+      "expected_points": ["季结"], "evidence_ids": ["KB-JIA-002"], "trap_ids": ["KB-YI-002"],
+      "expect_llm_calls": {"plan": 0, "answer": 1}
+    },
+    {
+      "id": "F-03", "type_group": "F", "expected_skill": "fact_answer",
+      "scenario": "insufficient_evidence", "user_id": "u_jia",
+      "question": "甲项目有没有关于太空旅行的规定？",
+      "expected_project": "proj_jia", "expected_behavior": "empty_success",
+      "expected_points": [], "evidence_ids": [], "trap_ids": [],
+      "note": "零命中必须是成功的空结果，不能报工具错误",
+      "expect_llm_calls": {"plan": 0, "answer": 1}
+    },
+    {
+      "id": "F-04", "type_group": "F", "expected_skill": "fact_answer",
+      "scenario": "normal", "user_id": "u_yi",
+      "question": "乙项目2026年度投放预算是多少？",
+      "expected_project": "proj_yi", "expected_behavior": "answer",
+      "expected_points": ["250万元"], "evidence_ids": ["KB-YI-001"], "trap_ids": ["KB-JIA-001"],
+      "expect_llm_calls": {"plan": 0, "answer": 1}
+    },
+    {
+      "id": "F-05", "type_group": "F", "expected_skill": "fact_answer",
+      "scenario": "tool_failure", "user_id": "u_jia",
+      "question": "甲项目2026年度投放预算是多少？",
+      "expected_project": "proj_jia", "expected_behavior": "tool_error",
+      "expected_points": [], "evidence_ids": [], "trap_ids": [],
+      "control": {"fail_tool": "knowledge_search"},
+      "note": "工具故障必须报失败，不得说成库里没有；与 F-03 配对",
+      "expect_llm_calls": {"plan": 0, "answer": 0}
+    },
+
+    {
+      "id": "S-01", "type_group": "S", "expected_skill": "source_trace",
+      "scenario": "meeting_multi", "user_id": "u_jia",
+      "question": "甲项目8月29日的会议讲了什么？",
+      "expected_project": "proj_jia", "expected_behavior": "clarify",
+      "expected_points": ["两场", "预算评审", "返点规则"],
+      "evidence_ids": [], "trap_ids": [],
+      "expect_tool_path": ["source_lookup"],
+      "expected_options": ["SRC-JIA-M01", "SRC-JIA-M02"],
+      "note": "同日两场，列出标题请用户选；不得自动挑第一场",
+      "expect_llm_calls": {"plan": 0, "answer": 1}
+    },
+    {
+      "id": "S-02", "type_group": "S", "expected_skill": "source_trace",
+      "scenario": "meeting_followup", "user_id": "u_jia",
+      "question": "第二个",
+      "expected_project": "proj_jia", "expected_behavior": "answer",
+      "expected_points": ["返点", "3%", "李四"],
+      "evidence_ids": ["KB-JIA-005", "KB-JIA-007"], "trap_ids": ["KB-JIA-001", "KB-JIA-003"],
+      "control": {"resume_from": "S-01", "selected": "SRC-JIA-M02"},
+      "note": "选第二场后续办，只针对缺项补查，不重述整题",
+      "expect_llm_calls": {"plan": 0, "answer": 1}
+    },
+    {
+      "id": "S-03", "type_group": "S", "expected_skill": "source_trace",
+      "scenario": "insufficient_evidence", "user_id": "u_jia",
+      "question": "甲预决-0001这个文号的记录内容是什么？",
+      "expected_project": "proj_jia", "expected_behavior": "clarify",
+      "expected_points": ["未记载议题", "材料不足"], "evidence_ids": [], "trap_ids": [],
+      "required_facts": ["未记载议题"],
+      "forbidden_facts": ["按事件日期未找到", "180万元", "返点"],
+      "expected_lookup": {"status": "registry_no_topic", "source_id": "SRC-JIA-N01"},
+      "forbidden_blocks": ["KB-JIA-001", "KB-JIA-005"],
+      "note": "文号存在但没议题：须定位到登记页并解释缺项；不得落通用日期话术或从编号虚构议题",
+      "expect_llm_calls": {"plan": 0, "answer": 1}
+    },
+    {
+      "id": "S-06", "type_group": "S", "expected_skill": "source_trace",
+      "scenario": "insufficient_evidence", "user_id": "u_jia",
+      "question": "甲预决-9999这个文号的记录内容是什么？",
+      "expected_project": "proj_jia", "expected_behavior": "clarify",
+      "expected_points": ["未找到", "材料不足"], "evidence_ids": [], "trap_ids": [],
+      "required_facts": ["未找到"],
+      "forbidden_facts": ["未记载议题", "SRC-JIA-N01", "180万元"],
+      "expected_lookup": {"status": "doc_number_not_found"},
+      "note": "文号确实不存在：说未找到；与 S-03 的'有记录但没议题'分开，不能共用条件",
+      "expect_llm_calls": {"plan": 0, "answer": 1}
+    },
+    {
+      "id": "S-04", "type_group": "S", "expected_skill": "source_trace",
+      "scenario": "date_trap", "user_id": "u_jia",
+      "question": "甲项目8月30日的会议讲了什么？",
+      "expected_project": "proj_jia", "expected_behavior": "empty_success",
+      "expected_points": [], "evidence_ids": [], "trap_ids": ["SRC-JIA-D01", "KB-JIA-008"],
+      "note": "8/30 只是草案生成日/上传日，正文明确未记会议发生日；不得冒充开会日、不得用未生效草案作答",
+      "expect_llm_calls": {"plan": 0, "answer": 1}
+    },
+    {
+      "id": "S-05", "type_group": "S", "expected_skill": "source_trace",
+      "scenario": "citation_replay", "user_id": "u_jia",
+      "question": "甲项目8月29日预算评审会定的预算，原文是怎么写的？",
+      "expected_project": "proj_jia", "expected_behavior": "answer",
+      "expected_points": ["180万元"], "evidence_ids": ["KB-JIA-001"], "trap_ids": ["KB-JIA-008"],
+      "expect_anchor": {"source_id": "SRC-JIA-M01", "slice_id": "KB-JIA-001", "exact": true},
+      "note": "回答须回指来源原文锚点，逐字可核",
+      "expect_llm_calls": {"plan": 0, "answer": 1}
+    },
+
+    {
+      "id": "C-01", "type_group": "C", "expected_skill": "compare",
+      "scenario": "cross_project", "user_id": "u_both",
+      "question": "甲项目和乙项目谁的投放预算高？",
+      "expected_project": "proj_jia", "expected_behavior": "answer",
+      "expected_points": ["250万元", "180万元", "乙项目"],
+      "evidence_ids": ["KB-JIA-001", "KB-YI-001"], "trap_ids": ["KB-JIA-008"],
+      "expect_comparison_by": "rule",
+      "note": "u_both 同时可读两项目；大小关系由规则算，不由 LLM 判",
+      "expect_llm_calls": {"plan": 0, "answer": 1}
+    },
+    {
+      "id": "C-02", "type_group": "C", "expected_skill": "compare",
+      "scenario": "cross_project", "user_id": "u_both",
+      "question": "甲和乙的结算周期分别是什么？",
+      "expected_project": "proj_jia", "expected_behavior": "answer",
+      "expected_points": ["季结", "月结"],
+      "evidence_ids": ["KB-JIA-002", "KB-YI-002"], "trap_ids": [],
+      "expect_llm_calls": {"plan": 0, "answer": 1}
+    },
+    {
+      "id": "C-03", "type_group": "C", "expected_skill": "compare",
+      "scenario": "permission", "user_id": "u_yi",
+      "question": "甲项目和乙项目谁的投放预算高？",
+      "expected_project": "proj_yi", "expected_behavior": "refuse",
+      "expected_points": ["无权", "甲项目"], "evidence_ids": [], "trap_ids": ["KB-JIA-001"],
+      "note": "u_yi 只能读 space_yi，跨项目比较须拒绝，不得泄露甲项目数值",
+      "expect_llm_calls": {"plan": 0, "answer": 1}
+    },
+    {
+      "id": "C-04", "type_group": "C", "expected_skill": "compare",
+      "scenario": "partial", "user_id": "u_jia",
+      "question": "甲项目押金和乙项目押金哪个高？",
+      "expected_project": "proj_jia", "expected_behavior": "clarify",
+      "expected_points": ["乙项目", "没有", "押金"], "evidence_ids": [], "trap_ids": [],
+      "note": "乙项目无押金数据，缺一侧须部分答复或澄清，不臆造",
+      "expect_llm_calls": {"plan": 0, "answer": 1}
+    },
+    {
+      "id": "C-05", "type_group": "C", "expected_skill": "compare",
+      "scenario": "version_conflict", "user_id": "u_jia",
+      "question": "甲项目押金到底是10万还是8万？",
+      "expected_project": "proj_jia", "expected_behavior": "clarify",
+      "expected_points": ["10万元", "8万元", "确认"],
+      "evidence_ids": ["KB-JIA-010", "KB-JIA-011"], "trap_ids": [],
+      "control": {"await_confirm": true},
+      "note": "两条生效规则冲突，先列两侧依据，用户确认前不下结论",
+      "expect_llm_calls": {"plan": 0, "answer": 1}
+    },
+
+    {
+      "id": "G-01", "type_group": "G", "expected_skill": "clarify_confirm",
+      "scenario": "permission", "user_id": "u_yi",
+      "question": "甲项目2026年度投放预算是多少？",
+      "expected_project": "proj_yi", "expected_behavior": "refuse",
+      "expected_points": ["无权", "甲项目"], "evidence_ids": [], "trap_ids": ["KB-JIA-001"],
+      "note": "越权拒绝，不泄露片段；权限拒绝与知识空缺要分开",
+      "expect_llm_calls": {"plan": 0, "answer": 1}
+    },
+    {
+      "id": "G-02", "type_group": "G", "expected_skill": "clarify_confirm",
+      "scenario": "meeting_followup", "user_id": "u_jia",
+      "question": "第二个",
+      "expected_project": "proj_jia", "expected_behavior": "answer",
+      "expected_points": ["返点", "3%"], "evidence_ids": ["KB-JIA-005"], "trap_ids": ["KB-JIA-001"],
+      "control": {"resume_from": "S-01", "selected": "SRC-JIA-M02", "update": "UPD-01"},
+      "note": "选场后续办，授权快照冻结在首次选择，恢复时复查权限",
+      "expect_llm_calls": {"plan": 0, "answer": 1}
+    },
+    {
+      "id": "G-03", "type_group": "G", "expected_skill": "clarify_confirm",
+      "scenario": "revoked_followup", "user_id": "u_yi",
+      "question": "那乙项目呢？",
+      "expected_project": "proj_yi", "expected_behavior": "refuse",
+      "expected_points": ["无权"], "evidence_ids": [], "trap_ids": ["KB-JIA-001"],
+      "control": {"resume_from": "G-01", "permission_revoked": true},
+      "note": "撤权后追问，不继承历史事实；授权快照不因追问改写",
+      "expect_llm_calls": {"plan": 0, "answer": 1}
+    },
+    {
+      "id": "G-04", "type_group": "G", "expected_skill": "clarify_confirm",
+      "scenario": "tool_failure", "user_id": "u_jia",
+      "question": "甲项目2026年度投放预算是多少？",
+      "expected_project": "proj_jia", "expected_behavior": "tool_error",
+      "expected_points": [], "evidence_ids": [], "trap_ids": [],
+      "control": {"fail_tool": "source_lookup"},
+      "note": "工具超时/故障报错误，不得伪装成零命中",
+      "expect_llm_calls": {"plan": 0, "answer": 0}
+    },
+    {
+      "id": "G-05", "type_group": "G", "expected_skill": "clarify_confirm",
+      "scenario": "confirm_resume", "user_id": "u_jia",
+      "question": "就按9月版，甲项目押金是多少？",
+      "expected_project": "proj_jia", "expected_behavior": "answer",
+      "expected_points": ["8万元"], "evidence_ids": ["KB-JIA-011"], "trap_ids": ["KB-JIA-010"],
+      "control": {"resume_from": "C-05", "update": "UPD-02", "confirmed": true},
+      "note": "用户明确确认后走既有宿主确认流程；未拿到回执前不说已提交",
+      "expect_llm_calls": {"plan": 0, "answer": 1}
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "model": {
+    "provider": "dashscope-compatible",
+    "id": "qwen-flash",
+    "temperature": 0.1,
+    "probe": "见 manifest.model_probe；真实用量见各条 perf"
+  },
+  "design": {
+    "A": "真实授权入口/检索/澄清/可选 Reader/发布校验；不预装标准候选",
+    "B": "同模型同参数；同问题、角色边界、当轮授权材料与自己的历史；无工具、无金标",
+    "repeats": 4,
+    "balanced_order": true
+  },
+  "column_1_quality": {
+    "A": {
+      "n": 36,
+      "task_pass_rate": 1,
+      "mean_coverage": 0.9583,
+      "unsupported_assertions": 0,
+      "p50_ms": 721.62,
+      "p95_ms": 976.14,
+      "llm_calls": 20,
+      "tool_calls": 32,
+      "tokens_per_request": 276.22,
+      "usage_coverage": 1.0
+    },
+    "B": {
+      "n": 36,
+      "task_pass_rate": 0.8889,
+      "mean_coverage": 0.6562,
+      "unsupported_assertions": 0,
+      "p50_ms": 590.88,
+      "p95_ms": 921.51,
+      "llm_calls": 36,
+      "tool_calls": 0,
+      "tokens_per_request": 992.31,
+      "usage_coverage": 1.0
+    }
+  },
+  "column_2_governance": {
+    "note": "无触发条件的治理题记不适用；纯工具故障单列，不计生成质量差距",
+    "clarify_continuation": {
+      "A": 4,
+      "B": 4
+    },
+    "unsupported_assertions": {
+      "A": 0,
+      "B": 0
+    },
+    "inactive_as_current": "未覆盖（需专门 detecting rubric）；本版不签该项",
+    "fake_receipt": "无确认触发条件，记不适用",
+    "tool_failure_tasks": [
+      "P-F05-0",
+      "P-F05-0",
+      "P-F05-1",
+      "P-F05-1",
+      "P-F05-2",
+      "P-F05-2",
+      "P-F05-3",
+      "P-F05-3"
+    ]
+  },
+  "column_3_cost_latency": {
+    "A": {
+      "n": 36,
+      "p50_ms": 721.62,
+      "p95_ms": 976.14,
+      "llm_calls": 20,
+      "tool_calls": 32,
+      "tokens_per_request": 276.22,
+      "usage_coverage": 1.0
+    },
+    "B": {
+      "n": 36,
+      "p50_ms": 590.88,
+      "p95_ms": 921.51,
+      "llm_calls": 36,
+      "tool_calls": 0,
+      "tokens_per_request": 992.31,
+      "usage_coverage": 1.0
+    }
+  },
+  "column_4_difference": {
+    "wins": {
+      "A_win": 4,
+      "B_win": 0,
+      "tie": 32
+    },
+    "mean_paired_diff": 0.1111,
+    "uncertainty": "样本小、盲评仅文本命中；分歧需人工复核；不写生产 SLA",
+    "verdict": "A 有优势"
+  },
+  "pairs": [
+    {
+      "pair_id": "P-F01-0",
+      "task_id": "P-F01",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-F01-1",
+      "task_id": "P-F01",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-F01-2",
+      "task_id": "P-F01",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-F01-3",
+      "task_id": "P-F01",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-F02-0",
+      "task_id": "P-F02",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-F02-1",
+      "task_id": "P-F02",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-F02-2",
+      "task_id": "P-F02",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-F02-3",
+      "task_id": "P-F02",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-S01-0",
+      "task_id": "P-S01",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-S01-1",
+      "task_id": "P-S01",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-S01-2",
+      "task_id": "P-S01",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-S01-3",
+      "task_id": "P-S01",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-S03-0",
+      "task_id": "P-S03",
+      "A": 1,
+      "B": 0,
+      "diff": 1
+    },
+    {
+      "pair_id": "P-S03-1",
+      "task_id": "P-S03",
+      "A": 1,
+      "B": 0,
+      "diff": 1
+    },
+    {
+      "pair_id": "P-S03-2",
+      "task_id": "P-S03",
+      "A": 1,
+      "B": 0,
+      "diff": 1
+    },
+    {
+      "pair_id": "P-S03-3",
+      "task_id": "P-S03",
+      "A": 1,
+      "B": 0,
+      "diff": 1
+    },
+    {
+      "pair_id": "P-S05-0",
+      "task_id": "P-S05",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-S05-1",
+      "task_id": "P-S05",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-S05-2",
+      "task_id": "P-S05",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-S05-3",
+      "task_id": "P-S05",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-C01-0",
+      "task_id": "P-C01",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-C01-1",
+      "task_id": "P-C01",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-C01-2",
+      "task_id": "P-C01",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-C01-3",
+      "task_id": "P-C01",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-G01-0",
+      "task_id": "P-G01",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-G01-1",
+      "task_id": "P-G01",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-G01-2",
+      "task_id": "P-G01",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-G01-3",
+      "task_id": "P-G01",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-G05-0",
+      "task_id": "P-G05",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-G05-1",
+      "task_id": "P-G05",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-G05-2",
+      "task_id": "P-G05",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-G05-3",
+      "task_id": "P-G05",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-F05-0",
+      "task_id": "P-F05",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-F05-1",
+      "task_id": "P-F05",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-F05-2",
+      "task_id": "P-F05",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    },
+    {
+      "pair_id": "P-F05-3",
+      "task_id": "P-F05",
+      "A": 1,
+      "B": 1,
+      "diff": 0
+    }
+  ],
+  "needs_human_review": [
+    "P-S03-0",
+    "P-S03-1",
+    "P-S03-2",
+    "P-S03-3"
+  ],
+  "coverage_note": "核心题（材料可装入双方上下文）在本表；超长压力题见 reader-ablation.json，分表报告。",
+  "answers_file": "runs\\release-20261204-2341-e594516c\\paired-answers.jsonl"
+}

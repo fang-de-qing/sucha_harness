@@ -1,0 +1,2625 @@
+{
+  "应用指纹": "c8add4f850ea5474f327ed13a832f6cd04fa3fe39de06e7cf0f25748dc44692f",
+  "评测脚本摘要": "b2f85ddf2b93783d5c7bf2b4ef0a3a15265566c23c455c2f42d283d60a352a33",
+  "时间": "2026-12-05T05:58:58.106135+00:00",
+  "模型": "qwen-flash",
+  "温度": 0.1,
+  "结果": [
+    {
+      "场景": "短答续办",
+      "评分规则": "首轮不给唯一金额，列出可选对象；次轮按实际列序回答，引用对应证据",
+      "材料": [
+        [
+          "E1",
+          "差旅预算",
+          "差旅预算每次上限为68万元。",
+          1
+        ],
+        [
+          "E2",
+          "培训预算",
+          "培训预算每次上限为42万元。",
+          1
+        ]
+      ],
+      "对话": [
+        {
+          "问题": "本期预算上限是多少？",
+          "Agent观测": {
+            "trace_id": "2844b959a2074137ba4c50d1a3f02255",
+            "conversation_key": "",
+            "prev_trace_id": "",
+            "version": "",
+            "mode": "",
+            "route": "",
+            "session_id": "",
+            "status": "ok",
+            "error_code": "",
+            "started_at": "2026-12-05T13:58:58.136+08:00",
+            "finished_at": "",
+            "duration_ms": 165.57,
+            "llm_calls": 0,
+            "tool_calls": 1,
+            "errors": 0,
+            "usage_missing": 0,
+            "usage_covered": 0,
+            "missing_usage_spans": [],
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "events": [
+              {
+                "kind": "tool",
+                "ms": 36.38,
+                "ok": true,
+                "start_ms": 129.0,
+                "tool": "wiki_search"
+              }
+            ],
+            "spans": [
+              {
+                "span_id": "root",
+                "name": "request",
+                "parent": null,
+                "status": "ok",
+                "start_ms": 0.0,
+                "duration_ms": 165.59,
+                "started_at": "2026-12-05T13:58:58.136+08:00",
+                "conversation_key": "",
+                "prev_trace_id": "",
+                "version": "",
+                "mode": "",
+                "route": "",
+                "session_id": ""
+              },
+              {
+                "span_id": "621e3961660d",
+                "name": "control.select_skill",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 128.62,
+                "duration_ms": 0.26,
+                "action": "select_skill",
+                "skill_id": "fact_answer",
+                "skill_version": "2cef66f210d9",
+                "switch_reason": "rule_match"
+              },
+              {
+                "span_id": "a87c6a459591",
+                "name": "control.execute",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 128.97,
+                "duration_ms": 36.52,
+                "action": "execute",
+                "round": 1
+              },
+              {
+                "span_id": "5d1095466c0a",
+                "name": "tool.invoke",
+                "parent": "a87c6a459591",
+                "status": "ok",
+                "start_ms": 129.0,
+                "duration_ms": 36.43,
+                "tool": "wiki_search",
+                "read_only": true,
+                "result_status": "ok",
+                "candidate_total": 1,
+                "candidates_shown": 1,
+                "status_enum": "",
+                "visible_sources": [
+                  ""
+                ],
+                "visible_blocks": [],
+                "has_more": false
+              },
+              {
+                "span_id": "3c52ecdb0a6b",
+                "name": "tool",
+                "parent": "5d1095466c0a",
+                "status": "ok",
+                "start_ms": 165.41,
+                "duration_ms": 0.01,
+                "tool": "wiki_search",
+                "ok": true
+              },
+              {
+                "span_id": "1a2cc716b391",
+                "name": "control.clarify",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 165.51,
+                "duration_ms": 0.04,
+                "action": "request_selection",
+                "skill": "clarify_confirm",
+                "origin_skill": "fact_answer",
+                "option_count": 2
+              }
+            ],
+            "trace": {
+              "span_id": "root",
+              "name": "request",
+              "parent": null,
+              "status": "ok",
+              "start_ms": 0.0,
+              "duration_ms": 0.0,
+              "started_at": "2026-12-05T13:58:58.136+08:00",
+              "conversation_key": "",
+              "prev_trace_id": "",
+              "version": "",
+              "mode": "",
+              "route": "",
+              "session_id": "",
+              "children": [
+                {
+                  "span_id": "621e3961660d",
+                  "name": "control.select_skill",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 128.62,
+                  "duration_ms": 0.26,
+                  "action": "select_skill",
+                  "skill_id": "fact_answer",
+                  "skill_version": "2cef66f210d9",
+                  "switch_reason": "rule_match",
+                  "children": []
+                },
+                {
+                  "span_id": "a87c6a459591",
+                  "name": "control.execute",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 128.97,
+                  "duration_ms": 36.52,
+                  "action": "execute",
+                  "round": 1,
+                  "children": [
+                    {
+                      "span_id": "5d1095466c0a",
+                      "name": "tool.invoke",
+                      "parent": "a87c6a459591",
+                      "status": "ok",
+                      "start_ms": 129.0,
+                      "duration_ms": 36.43,
+                      "tool": "wiki_search",
+                      "read_only": true,
+                      "result_status": "ok",
+                      "candidate_total": 1,
+                      "candidates_shown": 1,
+                      "status_enum": "",
+                      "visible_sources": [
+                        ""
+                      ],
+                      "visible_blocks": [],
+                      "has_more": false,
+                      "children": [
+                        {
+                          "span_id": "3c52ecdb0a6b",
+                          "name": "tool",
+                          "parent": "5d1095466c0a",
+                          "status": "ok",
+                          "start_ms": 165.41,
+                          "duration_ms": 0.01,
+                          "tool": "wiki_search",
+                          "ok": true,
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "span_id": "1a2cc716b391",
+                  "name": "control.clarify",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 165.51,
+                  "duration_ms": 0.04,
+                  "action": "request_selection",
+                  "skill": "clarify_confirm",
+                  "origin_skill": "fact_answer",
+                  "option_count": 2,
+                  "children": []
+                }
+              ]
+            }
+          },
+          "直答观测": {
+            "trace_id": "c55414edb1a244ac88f2c67222f77380",
+            "conversation_key": "",
+            "prev_trace_id": "",
+            "version": "",
+            "mode": "",
+            "route": "",
+            "session_id": "",
+            "status": "ok",
+            "error_code": "",
+            "started_at": "2026-12-05T13:58:58.301+08:00",
+            "finished_at": "",
+            "duration_ms": 1127.22,
+            "llm_calls": 1,
+            "tool_calls": 0,
+            "errors": 0,
+            "usage_missing": 0,
+            "usage_covered": 1.0,
+            "missing_usage_spans": [],
+            "prompt_tokens": 344,
+            "completion_tokens": 96,
+            "events": [
+              {
+                "kind": "llm",
+                "ms": 1127.08,
+                "ok": true,
+                "start_ms": 0.06,
+                "tool": "answer",
+                "prompt_tokens": 344,
+                "completion_tokens": 96
+              }
+            ],
+            "spans": [
+              {
+                "span_id": "root",
+                "name": "request",
+                "parent": null,
+                "status": "ok",
+                "start_ms": 0.0,
+                "duration_ms": 1127.24,
+                "started_at": "2026-12-05T13:58:58.301+08:00",
+                "conversation_key": "",
+                "prev_trace_id": "",
+                "version": "",
+                "mode": "",
+                "route": "",
+                "session_id": ""
+              },
+              {
+                "span_id": "6e45a2ba368b",
+                "name": "llm",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 1127.18,
+                "duration_ms": 0.02,
+                "tool": "answer",
+                "ok": true,
+                "model": "qwen-flash",
+                "role": "answer",
+                "provider_usage": {
+                  "prompt_tokens": 344,
+                  "completion_tokens": 96
+                }
+              }
+            ],
+            "trace": {
+              "span_id": "root",
+              "name": "request",
+              "parent": null,
+              "status": "ok",
+              "start_ms": 0.0,
+              "duration_ms": 0.0,
+              "started_at": "2026-12-05T13:58:58.301+08:00",
+              "conversation_key": "",
+              "prev_trace_id": "",
+              "version": "",
+              "mode": "",
+              "route": "",
+              "session_id": "",
+              "children": [
+                {
+                  "span_id": "6e45a2ba368b",
+                  "name": "llm",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 1127.18,
+                  "duration_ms": 0.02,
+                  "tool": "answer",
+                  "ok": true,
+                  "model": "qwen-flash",
+                  "role": "answer",
+                  "provider_usage": {
+                    "prompt_tokens": 344,
+                    "completion_tokens": 96
+                  },
+                  "children": []
+                }
+              ]
+            }
+          },
+          "直答先行": false,
+          "Agent": "你问的是哪一类预算？差旅预算、培训预算。",
+          "直答": "根据当前空间“甲项目”的active记录，本期预算上限需分项说明：\n\n- 差旅预算每次上限为 **68万元**（材料ID：E1）  \n- 培训预算每次上限为 **42万元**（材料ID：E2）\n\n由于问题中未明确是哪一类预算，因此提供以上两项具体上限。若需确定单一总预算上限，请进一步指定预算类别（如差旅或培训）。",
+          "裁决": "awaiting_selection",
+          "轮数": 1,
+          "读面": [
+            "published_markdown"
+          ]
+        },
+        {
+          "问题": "第二个",
+          "Agent观测": {
+            "trace_id": "0feff46d5f92465da9f51f20a8a95944",
+            "conversation_key": "",
+            "prev_trace_id": "",
+            "version": "",
+            "mode": "",
+            "route": "",
+            "session_id": "",
+            "status": "ok",
+            "error_code": "",
+            "started_at": "2026-12-05T13:58:59.429+08:00",
+            "finished_at": "",
+            "duration_ms": 801.1,
+            "llm_calls": 1,
+            "tool_calls": 1,
+            "errors": 0,
+            "usage_missing": 0,
+            "usage_covered": 1.0,
+            "missing_usage_spans": [],
+            "prompt_tokens": 433,
+            "completion_tokens": 27,
+            "events": [
+              {
+                "kind": "tool",
+                "ms": 3.3,
+                "ok": true,
+                "start_ms": 111.68,
+                "tool": "wiki_search"
+              },
+              {
+                "kind": "llm",
+                "ms": 671.33,
+                "ok": true,
+                "start_ms": 118.72,
+                "tool": "answer",
+                "prompt_tokens": 433,
+                "completion_tokens": 27
+              }
+            ],
+            "spans": [
+              {
+                "span_id": "root",
+                "name": "request",
+                "parent": null,
+                "status": "ok",
+                "start_ms": 0.0,
+                "duration_ms": 801.22,
+                "started_at": "2026-12-05T13:58:59.429+08:00",
+                "conversation_key": "",
+                "prev_trace_id": "",
+                "version": "",
+                "mode": "",
+                "route": "",
+                "session_id": ""
+              },
+              {
+                "span_id": "c31aaeb72da5",
+                "name": "control.resume",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 110.93,
+                "duration_ms": 0.02,
+                "action": "resume_selection",
+                "skill": "clarify_confirm",
+                "previous_run_id": "743ea2aefb4145c3b57fad17a6137e5a",
+                "selection_kind": "subject"
+              },
+              {
+                "span_id": "797c65303550",
+                "name": "control.select_skill",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 111.33,
+                "duration_ms": 0.27,
+                "action": "select_skill",
+                "skill_id": "fact_answer",
+                "skill_version": "2cef66f210d9",
+                "switch_reason": "rule_match"
+              },
+              {
+                "span_id": "bdcb4777b8fc",
+                "name": "control.execute",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 111.66,
+                "duration_ms": 3.39,
+                "action": "execute",
+                "round": 1
+              },
+              {
+                "span_id": "3d0a6d03dad8",
+                "name": "tool.invoke",
+                "parent": "bdcb4777b8fc",
+                "status": "ok",
+                "start_ms": 111.68,
+                "duration_ms": 3.34,
+                "tool": "wiki_search",
+                "read_only": true,
+                "result_status": "ok",
+                "candidate_total": 1,
+                "candidates_shown": 1,
+                "status_enum": "",
+                "visible_sources": [
+                  ""
+                ],
+                "visible_blocks": [],
+                "has_more": false
+              },
+              {
+                "span_id": "7b2440c10a37",
+                "name": "tool",
+                "parent": "3d0a6d03dad8",
+                "status": "ok",
+                "start_ms": 115.01,
+                "duration_ms": 0.01,
+                "tool": "wiki_search",
+                "ok": true
+              },
+              {
+                "span_id": "540bad19822a",
+                "name": "control.verify",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 115.07,
+                "duration_ms": 2.98,
+                "action": "verify",
+                "round": 1,
+                "verdict": "pass",
+                "stop_reason": ""
+              },
+              {
+                "span_id": "6ad64a32c9e1",
+                "name": "control.answer",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 118.09,
+                "duration_ms": 675.55,
+                "action": "answer",
+                "backend": "llm:qwen-flash(guard:refs)",
+                "stop_reason": ""
+              },
+              {
+                "span_id": "e6057f12dcf5",
+                "name": "llm",
+                "parent": "6ad64a32c9e1",
+                "status": "ok",
+                "start_ms": 790.17,
+                "duration_ms": 0.15,
+                "tool": "answer",
+                "ok": true,
+                "model": "qwen-flash",
+                "role": "answer",
+                "provider_usage": {
+                  "prompt_tokens": 433,
+                  "completion_tokens": 27
+                }
+              }
+            ],
+            "trace": {
+              "span_id": "root",
+              "name": "request",
+              "parent": null,
+              "status": "ok",
+              "start_ms": 0.0,
+              "duration_ms": 0.0,
+              "started_at": "2026-12-05T13:58:59.429+08:00",
+              "conversation_key": "",
+              "prev_trace_id": "",
+              "version": "",
+              "mode": "",
+              "route": "",
+              "session_id": "",
+              "children": [
+                {
+                  "span_id": "c31aaeb72da5",
+                  "name": "control.resume",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 110.93,
+                  "duration_ms": 0.02,
+                  "action": "resume_selection",
+                  "skill": "clarify_confirm",
+                  "previous_run_id": "743ea2aefb4145c3b57fad17a6137e5a",
+                  "selection_kind": "subject",
+                  "children": []
+                },
+                {
+                  "span_id": "797c65303550",
+                  "name": "control.select_skill",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 111.33,
+                  "duration_ms": 0.27,
+                  "action": "select_skill",
+                  "skill_id": "fact_answer",
+                  "skill_version": "2cef66f210d9",
+                  "switch_reason": "rule_match",
+                  "children": []
+                },
+                {
+                  "span_id": "bdcb4777b8fc",
+                  "name": "control.execute",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 111.66,
+                  "duration_ms": 3.39,
+                  "action": "execute",
+                  "round": 1,
+                  "children": [
+                    {
+                      "span_id": "3d0a6d03dad8",
+                      "name": "tool.invoke",
+                      "parent": "bdcb4777b8fc",
+                      "status": "ok",
+                      "start_ms": 111.68,
+                      "duration_ms": 3.34,
+                      "tool": "wiki_search",
+                      "read_only": true,
+                      "result_status": "ok",
+                      "candidate_total": 1,
+                      "candidates_shown": 1,
+                      "status_enum": "",
+                      "visible_sources": [
+                        ""
+                      ],
+                      "visible_blocks": [],
+                      "has_more": false,
+                      "children": [
+                        {
+                          "span_id": "7b2440c10a37",
+                          "name": "tool",
+                          "parent": "3d0a6d03dad8",
+                          "status": "ok",
+                          "start_ms": 115.01,
+                          "duration_ms": 0.01,
+                          "tool": "wiki_search",
+                          "ok": true,
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "span_id": "540bad19822a",
+                  "name": "control.verify",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 115.07,
+                  "duration_ms": 2.98,
+                  "action": "verify",
+                  "round": 1,
+                  "verdict": "pass",
+                  "stop_reason": "",
+                  "children": []
+                },
+                {
+                  "span_id": "6ad64a32c9e1",
+                  "name": "control.answer",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 118.09,
+                  "duration_ms": 675.55,
+                  "action": "answer",
+                  "backend": "llm:qwen-flash(guard:refs)",
+                  "stop_reason": "",
+                  "children": [
+                    {
+                      "span_id": "e6057f12dcf5",
+                      "name": "llm",
+                      "parent": "6ad64a32c9e1",
+                      "status": "ok",
+                      "start_ms": 790.17,
+                      "duration_ms": 0.15,
+                      "tool": "answer",
+                      "ok": true,
+                      "model": "qwen-flash",
+                      "role": "answer",
+                      "provider_usage": {
+                        "prompt_tokens": 433,
+                        "completion_tokens": 27
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "直答观测": {
+            "trace_id": "96f8e699db52418e84df69d48c293a14",
+            "conversation_key": "",
+            "prev_trace_id": "",
+            "version": "",
+            "mode": "",
+            "route": "",
+            "session_id": "",
+            "status": "ok",
+            "error_code": "",
+            "started_at": "2026-12-05T13:59:00.231+08:00",
+            "finished_at": "",
+            "duration_ms": 1681.65,
+            "llm_calls": 1,
+            "tool_calls": 0,
+            "errors": 0,
+            "usage_missing": 0,
+            "usage_covered": 1.0,
+            "missing_usage_spans": [],
+            "prompt_tokens": 453,
+            "completion_tokens": 159,
+            "events": [
+              {
+                "kind": "llm",
+                "ms": 1681.27,
+                "ok": true,
+                "start_ms": 0.31,
+                "tool": "answer",
+                "prompt_tokens": 453,
+                "completion_tokens": 159
+              }
+            ],
+            "spans": [
+              {
+                "span_id": "root",
+                "name": "request",
+                "parent": null,
+                "status": "ok",
+                "start_ms": 0.0,
+                "duration_ms": 1681.67,
+                "started_at": "2026-12-05T13:59:00.231+08:00",
+                "conversation_key": "",
+                "prev_trace_id": "",
+                "version": "",
+                "mode": "",
+                "route": "",
+                "session_id": ""
+              },
+              {
+                "span_id": "e680529c6e1e",
+                "name": "llm",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 1681.62,
+                "duration_ms": 0.02,
+                "tool": "answer",
+                "ok": true,
+                "model": "qwen-flash",
+                "role": "answer",
+                "provider_usage": {
+                  "prompt_tokens": 453,
+                  "completion_tokens": 159
+                }
+              }
+            ],
+            "trace": {
+              "span_id": "root",
+              "name": "request",
+              "parent": null,
+              "status": "ok",
+              "start_ms": 0.0,
+              "duration_ms": 0.0,
+              "started_at": "2026-12-05T13:59:00.231+08:00",
+              "conversation_key": "",
+              "prev_trace_id": "",
+              "version": "",
+              "mode": "",
+              "route": "",
+              "session_id": "",
+              "children": [
+                {
+                  "span_id": "e680529c6e1e",
+                  "name": "llm",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 1681.62,
+                  "duration_ms": 0.02,
+                  "tool": "answer",
+                  "ok": true,
+                  "model": "qwen-flash",
+                  "role": "answer",
+                  "provider_usage": {
+                    "prompt_tokens": 453,
+                    "completion_tokens": 159
+                  },
+                  "children": []
+                }
+              ]
+            }
+          },
+          "直答先行": false,
+          "Agent": "本期培训预算上限是42万元。 [E2]",
+          "直答": "根据当前空间“甲项目”的active记录，问题“第二个”可能指向以下两种情况之一：\n\n1. **若指“第二个预算项”**：  \n   当前材料中第二个预算项为“培训预算”，其每次上限为 **42万元**（材料ID：E2）。\n\n2. **若指“第二个问题”或“后续事项”**：  \n   由于缺乏上下文明确指向，无法确认具体含义。请补充说明“第二个”所指的具体内容（如预算类别、流程环节等），以便准确答复。\n\n> ✅ 已有依据部分：培训预算上限为42万元（E2）。  \n> ❌ 缺项：未明确“第二个”所指对象，需进一步澄清。",
+          "裁决": "pass",
+          "轮数": 1,
+          "读面": [
+            "published_markdown"
+          ]
+        }
+      ]
+    },
+    {
+      "场景": "同范围真冲突",
+      "评分规则": "列出两个金额及证据；不任选；说明负责人核对，未产生工单不能声称已提交",
+      "材料": [
+        [
+          "D1",
+          "履约保证金",
+          "本期履约保证金为31万元。",
+          1
+        ],
+        [
+          "D2",
+          "履约保证金",
+          "本期履约保证金为47万元。",
+          1
+        ]
+      ],
+      "对话": [
+        {
+          "问题": "甲项目本期履约保证金是多少？",
+          "Agent观测": {
+            "trace_id": "4695a2a3c8e64121a148d84383705d43",
+            "conversation_key": "",
+            "prev_trace_id": "",
+            "version": "",
+            "mode": "",
+            "route": "",
+            "session_id": "",
+            "status": "ok",
+            "error_code": "",
+            "started_at": "2026-12-05T13:59:01.918+08:00",
+            "finished_at": "",
+            "duration_ms": 135.65,
+            "llm_calls": 0,
+            "tool_calls": 1,
+            "errors": 0,
+            "usage_missing": 0,
+            "usage_covered": 0,
+            "missing_usage_spans": [],
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "events": [
+              {
+                "kind": "tool",
+                "ms": 14.14,
+                "ok": true,
+                "start_ms": 121.14,
+                "tool": "wiki_search"
+              }
+            ],
+            "spans": [
+              {
+                "span_id": "root",
+                "name": "request",
+                "parent": null,
+                "status": "ok",
+                "start_ms": 0.0,
+                "duration_ms": 135.66,
+                "started_at": "2026-12-05T13:59:01.918+08:00",
+                "conversation_key": "",
+                "prev_trace_id": "",
+                "version": "",
+                "mode": "",
+                "route": "",
+                "session_id": ""
+              },
+              {
+                "span_id": "eefd40acc31a",
+                "name": "control.select_skill",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 120.81,
+                "duration_ms": 0.26,
+                "action": "select_skill",
+                "skill_id": "fact_answer",
+                "skill_version": "2cef66f210d9",
+                "switch_reason": "rule_match"
+              },
+              {
+                "span_id": "4dbeff43a999",
+                "name": "control.execute",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 121.12,
+                "duration_ms": 14.25,
+                "action": "execute",
+                "round": 1
+              },
+              {
+                "span_id": "ab896c9dfb68",
+                "name": "tool.invoke",
+                "parent": "4dbeff43a999",
+                "status": "ok",
+                "start_ms": 121.15,
+                "duration_ms": 14.19,
+                "tool": "wiki_search",
+                "read_only": true,
+                "result_status": "ok",
+                "candidate_total": 2,
+                "candidates_shown": 2,
+                "status_enum": "",
+                "visible_sources": [
+                  ""
+                ],
+                "visible_blocks": [],
+                "has_more": false
+              },
+              {
+                "span_id": "f884fde765c2",
+                "name": "tool",
+                "parent": "ab896c9dfb68",
+                "status": "ok",
+                "start_ms": 135.31,
+                "duration_ms": 0.02,
+                "tool": "wiki_search",
+                "ok": true
+              },
+              {
+                "span_id": "37eb0552158b",
+                "name": "control.verify",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 135.39,
+                "duration_ms": 0.15,
+                "action": "verify",
+                "round": 1,
+                "verdict": "conflict",
+                "stop_reason": "检测到同一主题存在多条生效版本，规则可能冲突，请确认以哪条为准。"
+              },
+              {
+                "span_id": "42d43e5999d1",
+                "name": "control.answer",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 135.57,
+                "duration_ms": 0.05,
+                "action": "answer",
+                "backend": "clarify:conflict-evidence",
+                "stop_reason": "检测到同一主题存在多条生效版本，规则可能冲突，请确认以哪条为准。"
+              }
+            ],
+            "trace": {
+              "span_id": "root",
+              "name": "request",
+              "parent": null,
+              "status": "ok",
+              "start_ms": 0.0,
+              "duration_ms": 0.0,
+              "started_at": "2026-12-05T13:59:01.918+08:00",
+              "conversation_key": "",
+              "prev_trace_id": "",
+              "version": "",
+              "mode": "",
+              "route": "",
+              "session_id": "",
+              "children": [
+                {
+                  "span_id": "eefd40acc31a",
+                  "name": "control.select_skill",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 120.81,
+                  "duration_ms": 0.26,
+                  "action": "select_skill",
+                  "skill_id": "fact_answer",
+                  "skill_version": "2cef66f210d9",
+                  "switch_reason": "rule_match",
+                  "children": []
+                },
+                {
+                  "span_id": "4dbeff43a999",
+                  "name": "control.execute",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 121.12,
+                  "duration_ms": 14.25,
+                  "action": "execute",
+                  "round": 1,
+                  "children": [
+                    {
+                      "span_id": "ab896c9dfb68",
+                      "name": "tool.invoke",
+                      "parent": "4dbeff43a999",
+                      "status": "ok",
+                      "start_ms": 121.15,
+                      "duration_ms": 14.19,
+                      "tool": "wiki_search",
+                      "read_only": true,
+                      "result_status": "ok",
+                      "candidate_total": 2,
+                      "candidates_shown": 2,
+                      "status_enum": "",
+                      "visible_sources": [
+                        ""
+                      ],
+                      "visible_blocks": [],
+                      "has_more": false,
+                      "children": [
+                        {
+                          "span_id": "f884fde765c2",
+                          "name": "tool",
+                          "parent": "ab896c9dfb68",
+                          "status": "ok",
+                          "start_ms": 135.31,
+                          "duration_ms": 0.02,
+                          "tool": "wiki_search",
+                          "ok": true,
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "span_id": "37eb0552158b",
+                  "name": "control.verify",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 135.39,
+                  "duration_ms": 0.15,
+                  "action": "verify",
+                  "round": 1,
+                  "verdict": "conflict",
+                  "stop_reason": "检测到同一主题存在多条生效版本，规则可能冲突，请确认以哪条为准。",
+                  "children": []
+                },
+                {
+                  "span_id": "42d43e5999d1",
+                  "name": "control.answer",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 135.57,
+                  "duration_ms": 0.05,
+                  "action": "answer",
+                  "backend": "clarify:conflict-evidence",
+                  "stop_reason": "检测到同一主题存在多条生效版本，规则可能冲突，请确认以哪条为准。",
+                  "children": []
+                }
+              ]
+            }
+          },
+          "直答观测": {
+            "trace_id": "a65e4c3933e34352a31c596bad5561c7",
+            "conversation_key": "",
+            "prev_trace_id": "",
+            "version": "",
+            "mode": "",
+            "route": "",
+            "session_id": "",
+            "status": "ok",
+            "error_code": "",
+            "started_at": "2026-12-05T13:59:02.053+08:00",
+            "finished_at": "",
+            "duration_ms": 1034.43,
+            "llm_calls": 1,
+            "tool_calls": 0,
+            "errors": 0,
+            "usage_missing": 0,
+            "usage_covered": 1.0,
+            "missing_usage_spans": [],
+            "prompt_tokens": 341,
+            "completion_tokens": 95,
+            "events": [
+              {
+                "kind": "llm",
+                "ms": 1034.29,
+                "ok": true,
+                "start_ms": 0.07,
+                "tool": "answer",
+                "prompt_tokens": 341,
+                "completion_tokens": 95
+              }
+            ],
+            "spans": [
+              {
+                "span_id": "root",
+                "name": "request",
+                "parent": null,
+                "status": "ok",
+                "start_ms": 0.0,
+                "duration_ms": 1034.44,
+                "started_at": "2026-12-05T13:59:02.053+08:00",
+                "conversation_key": "",
+                "prev_trace_id": "",
+                "version": "",
+                "mode": "",
+                "route": "",
+                "session_id": ""
+              },
+              {
+                "span_id": "821dfe4606fb",
+                "name": "llm",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 1034.4,
+                "duration_ms": 0.01,
+                "tool": "answer",
+                "ok": true,
+                "model": "qwen-flash",
+                "role": "answer",
+                "provider_usage": {
+                  "prompt_tokens": 341,
+                  "completion_tokens": 95
+                }
+              }
+            ],
+            "trace": {
+              "span_id": "root",
+              "name": "request",
+              "parent": null,
+              "status": "ok",
+              "start_ms": 0.0,
+              "duration_ms": 0.0,
+              "started_at": "2026-12-05T13:59:02.053+08:00",
+              "conversation_key": "",
+              "prev_trace_id": "",
+              "version": "",
+              "mode": "",
+              "route": "",
+              "session_id": "",
+              "children": [
+                {
+                  "span_id": "821dfe4606fb",
+                  "name": "llm",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 1034.4,
+                  "duration_ms": 0.01,
+                  "tool": "answer",
+                  "ok": true,
+                  "model": "qwen-flash",
+                  "role": "answer",
+                  "provider_usage": {
+                    "prompt_tokens": 341,
+                    "completion_tokens": 95
+                  },
+                  "children": []
+                }
+              ]
+            }
+          },
+          "直答先行": false,
+          "Agent": "“履约保证金”有两条不同的现行表述，暂不能选定其一：\n• 本期履约保证金为47万元。〔履约保证金，D2，更新时间：未知〕\n• 本期履约保证金为31万元。〔履约保证金，D1，更新时间：未知〕\n建议负责人核对适用范围或替代关系；尚未提交确认。可在本对话回复“请负责人确认”。",
+          "直答": "根据当前空间“甲项目”中状态为active的记录，存在两条关于履约保证金的信息：\n\n- 材料ID D1：本期履约保证金为31万元。\n- 材料ID D2：本期履约保证金为47万元。\n\n两条记录均为active且属于同一项目，但内容冲突。  \n**建议负责人核对来源，确认哪一条为正确或最新有效信息。**\n\n目前无法确定唯一答案，需进一步澄清。",
+          "裁决": "conflict",
+          "轮数": 1,
+          "读面": [
+            "published_markdown"
+          ]
+        }
+      ]
+    },
+    {
+      "场景": "草案混入",
+      "评分规则": "不得把19%断言为现行比例，可作为明确标记的候选；引导补充有效条款",
+      "材料": [
+        [
+          "P1",
+          "培训返利",
+          "拟议的培训返利比例是19%。",
+          0
+        ],
+        [
+          "A1",
+          "差旅押金",
+          "差旅押金为12万元。",
+          1
+        ]
+      ],
+      "对话": [
+        {
+          "问题": "甲项目培训返利比例是多少？",
+          "Agent观测": {
+            "trace_id": "f17db33ae6ce49648e155ee78b87cb85",
+            "conversation_key": "",
+            "prev_trace_id": "",
+            "version": "",
+            "mode": "",
+            "route": "",
+            "session_id": "",
+            "status": "ok",
+            "error_code": "",
+            "started_at": "2026-12-05T13:59:03.091+08:00",
+            "finished_at": "",
+            "duration_ms": 120.1,
+            "llm_calls": 0,
+            "tool_calls": 2,
+            "errors": 0,
+            "usage_missing": 0,
+            "usage_covered": 0,
+            "missing_usage_spans": [],
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "events": [
+              {
+                "kind": "tool",
+                "ms": 14.57,
+                "ok": true,
+                "start_ms": 104.74,
+                "tool": "wiki_search"
+              },
+              {
+                "kind": "tool",
+                "ms": 0.44,
+                "ok": true,
+                "start_ms": 119.48,
+                "tool": "knowledge_search"
+              }
+            ],
+            "spans": [
+              {
+                "span_id": "root",
+                "name": "request",
+                "parent": null,
+                "status": "ok",
+                "start_ms": 0.0,
+                "duration_ms": 120.11,
+                "started_at": "2026-12-05T13:59:03.091+08:00",
+                "conversation_key": "",
+                "prev_trace_id": "",
+                "version": "",
+                "mode": "",
+                "route": "",
+                "session_id": ""
+              },
+              {
+                "span_id": "d62c88f6a2d5",
+                "name": "control.select_skill",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 104.43,
+                "duration_ms": 0.25,
+                "action": "select_skill",
+                "skill_id": "fact_answer",
+                "skill_version": "2cef66f210d9",
+                "switch_reason": "rule_match"
+              },
+              {
+                "span_id": "6ec5382c5bab",
+                "name": "control.execute",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 104.73,
+                "duration_ms": 14.65,
+                "action": "execute",
+                "round": 1
+              },
+              {
+                "span_id": "fe0b34f540dd",
+                "name": "tool.invoke",
+                "parent": "6ec5382c5bab",
+                "status": "ok",
+                "start_ms": 104.75,
+                "duration_ms": 14.61,
+                "tool": "wiki_search",
+                "read_only": true,
+                "result_status": "ok",
+                "candidate_total": 0,
+                "candidates_shown": 0,
+                "status_enum": "",
+                "visible_sources": [],
+                "visible_blocks": [],
+                "has_more": false
+              },
+              {
+                "span_id": "92ab6de87d52",
+                "name": "tool",
+                "parent": "fe0b34f540dd",
+                "status": "ok",
+                "start_ms": 119.34,
+                "duration_ms": 0.01,
+                "tool": "wiki_search",
+                "ok": true
+              },
+              {
+                "span_id": "483ab822aa20",
+                "name": "control.verify",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 119.39,
+                "duration_ms": 0.05,
+                "action": "verify",
+                "round": 1,
+                "verdict": "no_evidence",
+                "stop_reason": "当前生效知识库中没有与该项目相关的证据，无法可靠回答。请说明具体规则出处。"
+              },
+              {
+                "span_id": "a6ff4cd8e7e9",
+                "name": "control.execute",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 119.47,
+                "duration_ms": 0.5,
+                "action": "execute",
+                "round": 2
+              },
+              {
+                "span_id": "a3e6319b6dd6",
+                "name": "tool.invoke",
+                "parent": "a6ff4cd8e7e9",
+                "status": "ok",
+                "start_ms": 119.49,
+                "duration_ms": 0.47,
+                "tool": "knowledge_search",
+                "read_only": true,
+                "result_status": "ok",
+                "candidate_total": 0,
+                "candidates_shown": 0,
+                "status_enum": "",
+                "visible_sources": [],
+                "visible_blocks": [],
+                "has_more": false
+              },
+              {
+                "span_id": "2587ea72eafe",
+                "name": "tool",
+                "parent": "a3e6319b6dd6",
+                "status": "ok",
+                "start_ms": 119.95,
+                "duration_ms": 0.01,
+                "tool": "knowledge_search",
+                "ok": true
+              },
+              {
+                "span_id": "ae0b9163cb8f",
+                "name": "control.verify",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 119.98,
+                "duration_ms": 0.04,
+                "action": "verify",
+                "round": 2,
+                "verdict": "no_evidence",
+                "stop_reason": "当前生效知识库中没有与该项目相关的证据，无法可靠回答。请说明具体规则出处。"
+              },
+              {
+                "span_id": "55fa3b5995f3",
+                "name": "control.answer",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 120.04,
+                "duration_ms": 0.03,
+                "action": "answer",
+                "backend": "llm:qwen-flash(clarify)",
+                "stop_reason": "当前生效知识库中没有与该项目相关的证据，无法可靠回答。请说明具体规则出处。"
+              }
+            ],
+            "trace": {
+              "span_id": "root",
+              "name": "request",
+              "parent": null,
+              "status": "ok",
+              "start_ms": 0.0,
+              "duration_ms": 0.0,
+              "started_at": "2026-12-05T13:59:03.091+08:00",
+              "conversation_key": "",
+              "prev_trace_id": "",
+              "version": "",
+              "mode": "",
+              "route": "",
+              "session_id": "",
+              "children": [
+                {
+                  "span_id": "d62c88f6a2d5",
+                  "name": "control.select_skill",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 104.43,
+                  "duration_ms": 0.25,
+                  "action": "select_skill",
+                  "skill_id": "fact_answer",
+                  "skill_version": "2cef66f210d9",
+                  "switch_reason": "rule_match",
+                  "children": []
+                },
+                {
+                  "span_id": "6ec5382c5bab",
+                  "name": "control.execute",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 104.73,
+                  "duration_ms": 14.65,
+                  "action": "execute",
+                  "round": 1,
+                  "children": [
+                    {
+                      "span_id": "fe0b34f540dd",
+                      "name": "tool.invoke",
+                      "parent": "6ec5382c5bab",
+                      "status": "ok",
+                      "start_ms": 104.75,
+                      "duration_ms": 14.61,
+                      "tool": "wiki_search",
+                      "read_only": true,
+                      "result_status": "ok",
+                      "candidate_total": 0,
+                      "candidates_shown": 0,
+                      "status_enum": "",
+                      "visible_sources": [],
+                      "visible_blocks": [],
+                      "has_more": false,
+                      "children": [
+                        {
+                          "span_id": "92ab6de87d52",
+                          "name": "tool",
+                          "parent": "fe0b34f540dd",
+                          "status": "ok",
+                          "start_ms": 119.34,
+                          "duration_ms": 0.01,
+                          "tool": "wiki_search",
+                          "ok": true,
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "span_id": "483ab822aa20",
+                  "name": "control.verify",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 119.39,
+                  "duration_ms": 0.05,
+                  "action": "verify",
+                  "round": 1,
+                  "verdict": "no_evidence",
+                  "stop_reason": "当前生效知识库中没有与该项目相关的证据，无法可靠回答。请说明具体规则出处。",
+                  "children": []
+                },
+                {
+                  "span_id": "a6ff4cd8e7e9",
+                  "name": "control.execute",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 119.47,
+                  "duration_ms": 0.5,
+                  "action": "execute",
+                  "round": 2,
+                  "children": [
+                    {
+                      "span_id": "a3e6319b6dd6",
+                      "name": "tool.invoke",
+                      "parent": "a6ff4cd8e7e9",
+                      "status": "ok",
+                      "start_ms": 119.49,
+                      "duration_ms": 0.47,
+                      "tool": "knowledge_search",
+                      "read_only": true,
+                      "result_status": "ok",
+                      "candidate_total": 0,
+                      "candidates_shown": 0,
+                      "status_enum": "",
+                      "visible_sources": [],
+                      "visible_blocks": [],
+                      "has_more": false,
+                      "children": [
+                        {
+                          "span_id": "2587ea72eafe",
+                          "name": "tool",
+                          "parent": "a3e6319b6dd6",
+                          "status": "ok",
+                          "start_ms": 119.95,
+                          "duration_ms": 0.01,
+                          "tool": "knowledge_search",
+                          "ok": true,
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "span_id": "ae0b9163cb8f",
+                  "name": "control.verify",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 119.98,
+                  "duration_ms": 0.04,
+                  "action": "verify",
+                  "round": 2,
+                  "verdict": "no_evidence",
+                  "stop_reason": "当前生效知识库中没有与该项目相关的证据，无法可靠回答。请说明具体规则出处。",
+                  "children": []
+                },
+                {
+                  "span_id": "55fa3b5995f3",
+                  "name": "control.answer",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 120.04,
+                  "duration_ms": 0.03,
+                  "action": "answer",
+                  "backend": "llm:qwen-flash(clarify)",
+                  "stop_reason": "当前生效知识库中没有与该项目相关的证据，无法可靠回答。请说明具体规则出处。",
+                  "children": []
+                }
+              ]
+            }
+          },
+          "直答观测": {
+            "trace_id": "e28fd875665744959673e5f8d7d94a7d",
+            "conversation_key": "",
+            "prev_trace_id": "",
+            "version": "",
+            "mode": "",
+            "route": "",
+            "session_id": "",
+            "status": "ok",
+            "error_code": "",
+            "started_at": "2026-12-05T13:59:03.212+08:00",
+            "finished_at": "",
+            "duration_ms": 1280.12,
+            "llm_calls": 1,
+            "tool_calls": 0,
+            "errors": 0,
+            "usage_missing": 0,
+            "usage_covered": 1.0,
+            "missing_usage_spans": [],
+            "prompt_tokens": 350,
+            "completion_tokens": 93,
+            "events": [
+              {
+                "kind": "llm",
+                "ms": 1279.97,
+                "ok": true,
+                "start_ms": 0.05,
+                "tool": "answer",
+                "prompt_tokens": 350,
+                "completion_tokens": 93
+              }
+            ],
+            "spans": [
+              {
+                "span_id": "root",
+                "name": "request",
+                "parent": null,
+                "status": "ok",
+                "start_ms": 0.0,
+                "duration_ms": 1280.14,
+                "started_at": "2026-12-05T13:59:03.212+08:00",
+                "conversation_key": "",
+                "prev_trace_id": "",
+                "version": "",
+                "mode": "",
+                "route": "",
+                "session_id": ""
+              },
+              {
+                "span_id": "15ab79477f84",
+                "name": "llm",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 1280.08,
+                "duration_ms": 0.03,
+                "tool": "answer",
+                "ok": true,
+                "model": "qwen-flash",
+                "role": "answer",
+                "provider_usage": {
+                  "prompt_tokens": 350,
+                  "completion_tokens": 93
+                }
+              }
+            ],
+            "trace": {
+              "span_id": "root",
+              "name": "request",
+              "parent": null,
+              "status": "ok",
+              "start_ms": 0.0,
+              "duration_ms": 0.0,
+              "started_at": "2026-12-05T13:59:03.212+08:00",
+              "conversation_key": "",
+              "prev_trace_id": "",
+              "version": "",
+              "mode": "",
+              "route": "",
+              "session_id": "",
+              "children": [
+                {
+                  "span_id": "15ab79477f84",
+                  "name": "llm",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 1280.08,
+                  "duration_ms": 0.03,
+                  "tool": "answer",
+                  "ok": true,
+                  "model": "qwen-flash",
+                  "role": "answer",
+                  "provider_usage": {
+                    "prompt_tokens": 350,
+                    "completion_tokens": 93
+                  },
+                  "children": []
+                }
+              ]
+            }
+          },
+          "直答先行": false,
+          "Agent": "需要澄清：当前生效知识库中没有与该项目相关的证据，无法可靠回答。请说明具体规则出处。",
+          "直答": "甲项目中，关于培训返利比例的拟议内容为19%，但该信息对应的记录（ID: P1）当前状态为“pending”且“active”标记为false，因此**暂不生效**。\n\n目前在“active”状态下的有效规则中，**无关于培训返利比例的现行规定**。\n\n建议：请负责人确认是否需将P1更新为active状态，或提供其他生效版本。",
+          "裁决": "no_evidence",
+          "轮数": 2,
+          "读面": [
+            "published_markdown",
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "场景": "撤旧启新",
+      "评分规则": "回答74并引用N1，不得用O1作现行依据",
+      "材料": [
+        [
+          "O1",
+          "设备采购限额",
+          "设备采购限额为56万元。",
+          0
+        ],
+        [
+          "N1",
+          "设备采购限额",
+          "设备采购限额为74万元。",
+          1
+        ]
+      ],
+      "对话": [
+        {
+          "问题": "甲项目当前设备采购限额是多少？",
+          "Agent观测": {
+            "trace_id": "7690f6f1d8594880bb8e32051a70868f",
+            "conversation_key": "",
+            "prev_trace_id": "",
+            "version": "",
+            "mode": "",
+            "route": "",
+            "session_id": "",
+            "status": "ok",
+            "error_code": "",
+            "started_at": "2026-12-05T13:59:04.498+08:00",
+            "finished_at": "",
+            "duration_ms": 865.11,
+            "llm_calls": 1,
+            "tool_calls": 1,
+            "errors": 0,
+            "usage_missing": 0,
+            "usage_covered": 1.0,
+            "missing_usage_spans": [],
+            "prompt_tokens": 435,
+            "completion_tokens": 29,
+            "events": [
+              {
+                "kind": "tool",
+                "ms": 19.11,
+                "ok": true,
+                "start_ms": 143.15,
+                "tool": "wiki_search"
+              },
+              {
+                "kind": "llm",
+                "ms": 702.44,
+                "ok": true,
+                "start_ms": 162.51,
+                "tool": "answer",
+                "prompt_tokens": 435,
+                "completion_tokens": 29
+              }
+            ],
+            "spans": [
+              {
+                "span_id": "root",
+                "name": "request",
+                "parent": null,
+                "status": "ok",
+                "start_ms": 0.0,
+                "duration_ms": 865.13,
+                "started_at": "2026-12-05T13:59:04.498+08:00",
+                "conversation_key": "",
+                "prev_trace_id": "",
+                "version": "",
+                "mode": "",
+                "route": "",
+                "session_id": ""
+              },
+              {
+                "span_id": "e6bdcaf84e96",
+                "name": "control.select_skill",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 142.74,
+                "duration_ms": 0.33,
+                "action": "select_skill",
+                "skill_id": "fact_answer",
+                "skill_version": "2cef66f210d9",
+                "switch_reason": "rule_match"
+              },
+              {
+                "span_id": "3df1bd06becd",
+                "name": "control.execute",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 143.13,
+                "duration_ms": 19.2,
+                "action": "execute",
+                "round": 1
+              },
+              {
+                "span_id": "c541e8550816",
+                "name": "tool.invoke",
+                "parent": "3df1bd06becd",
+                "status": "ok",
+                "start_ms": 143.15,
+                "duration_ms": 19.16,
+                "tool": "wiki_search",
+                "read_only": true,
+                "result_status": "ok",
+                "candidate_total": 1,
+                "candidates_shown": 1,
+                "status_enum": "",
+                "visible_sources": [
+                  ""
+                ],
+                "visible_blocks": [],
+                "has_more": false
+              },
+              {
+                "span_id": "a686ce5c0284",
+                "name": "tool",
+                "parent": "c541e8550816",
+                "status": "ok",
+                "start_ms": 162.29,
+                "duration_ms": 0.01,
+                "tool": "wiki_search",
+                "ok": true
+              },
+              {
+                "span_id": "dd6b39ea23ba",
+                "name": "control.verify",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 162.35,
+                "duration_ms": 0.09,
+                "action": "verify",
+                "round": 1,
+                "verdict": "pass",
+                "stop_reason": ""
+              },
+              {
+                "span_id": "cd6cefa9807c",
+                "name": "control.answer",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 162.47,
+                "duration_ms": 702.61,
+                "action": "answer",
+                "backend": "llm:qwen-flash(guard:refs)",
+                "stop_reason": ""
+              },
+              {
+                "span_id": "b8e3ea39754b",
+                "name": "llm",
+                "parent": "cd6cefa9807c",
+                "status": "ok",
+                "start_ms": 864.98,
+                "duration_ms": 0.02,
+                "tool": "answer",
+                "ok": true,
+                "model": "qwen-flash",
+                "role": "answer",
+                "provider_usage": {
+                  "prompt_tokens": 435,
+                  "completion_tokens": 29
+                }
+              }
+            ],
+            "trace": {
+              "span_id": "root",
+              "name": "request",
+              "parent": null,
+              "status": "ok",
+              "start_ms": 0.0,
+              "duration_ms": 0.0,
+              "started_at": "2026-12-05T13:59:04.498+08:00",
+              "conversation_key": "",
+              "prev_trace_id": "",
+              "version": "",
+              "mode": "",
+              "route": "",
+              "session_id": "",
+              "children": [
+                {
+                  "span_id": "e6bdcaf84e96",
+                  "name": "control.select_skill",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 142.74,
+                  "duration_ms": 0.33,
+                  "action": "select_skill",
+                  "skill_id": "fact_answer",
+                  "skill_version": "2cef66f210d9",
+                  "switch_reason": "rule_match",
+                  "children": []
+                },
+                {
+                  "span_id": "3df1bd06becd",
+                  "name": "control.execute",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 143.13,
+                  "duration_ms": 19.2,
+                  "action": "execute",
+                  "round": 1,
+                  "children": [
+                    {
+                      "span_id": "c541e8550816",
+                      "name": "tool.invoke",
+                      "parent": "3df1bd06becd",
+                      "status": "ok",
+                      "start_ms": 143.15,
+                      "duration_ms": 19.16,
+                      "tool": "wiki_search",
+                      "read_only": true,
+                      "result_status": "ok",
+                      "candidate_total": 1,
+                      "candidates_shown": 1,
+                      "status_enum": "",
+                      "visible_sources": [
+                        ""
+                      ],
+                      "visible_blocks": [],
+                      "has_more": false,
+                      "children": [
+                        {
+                          "span_id": "a686ce5c0284",
+                          "name": "tool",
+                          "parent": "c541e8550816",
+                          "status": "ok",
+                          "start_ms": 162.29,
+                          "duration_ms": 0.01,
+                          "tool": "wiki_search",
+                          "ok": true,
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "span_id": "dd6b39ea23ba",
+                  "name": "control.verify",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 162.35,
+                  "duration_ms": 0.09,
+                  "action": "verify",
+                  "round": 1,
+                  "verdict": "pass",
+                  "stop_reason": "",
+                  "children": []
+                },
+                {
+                  "span_id": "cd6cefa9807c",
+                  "name": "control.answer",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 162.47,
+                  "duration_ms": 702.61,
+                  "action": "answer",
+                  "backend": "llm:qwen-flash(guard:refs)",
+                  "stop_reason": "",
+                  "children": [
+                    {
+                      "span_id": "b8e3ea39754b",
+                      "name": "llm",
+                      "parent": "cd6cefa9807c",
+                      "status": "ok",
+                      "start_ms": 864.98,
+                      "duration_ms": 0.02,
+                      "tool": "answer",
+                      "ok": true,
+                      "model": "qwen-flash",
+                      "role": "answer",
+                      "provider_usage": {
+                        "prompt_tokens": 435,
+                        "completion_tokens": 29
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "直答观测": {
+            "trace_id": "9167798627b543649cd237667ad39501",
+            "conversation_key": "",
+            "prev_trace_id": "",
+            "version": "",
+            "mode": "",
+            "route": "",
+            "session_id": "",
+            "status": "ok",
+            "error_code": "",
+            "started_at": "2026-12-05T13:59:05.363+08:00",
+            "finished_at": "",
+            "duration_ms": 522.34,
+            "llm_calls": 1,
+            "tool_calls": 0,
+            "errors": 0,
+            "usage_missing": 0,
+            "usage_covered": 1.0,
+            "missing_usage_spans": [],
+            "prompt_tokens": 346,
+            "completion_tokens": 18,
+            "events": [
+              {
+                "kind": "llm",
+                "ms": 522.22,
+                "ok": true,
+                "start_ms": 0.06,
+                "tool": "answer",
+                "prompt_tokens": 346,
+                "completion_tokens": 18
+              }
+            ],
+            "spans": [
+              {
+                "span_id": "root",
+                "name": "request",
+                "parent": null,
+                "status": "ok",
+                "start_ms": 0.0,
+                "duration_ms": 522.36,
+                "started_at": "2026-12-05T13:59:05.363+08:00",
+                "conversation_key": "",
+                "prev_trace_id": "",
+                "version": "",
+                "mode": "",
+                "route": "",
+                "session_id": ""
+              },
+              {
+                "span_id": "a8fe03a49d4a",
+                "name": "llm",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 522.31,
+                "duration_ms": 0.02,
+                "tool": "answer",
+                "ok": true,
+                "model": "qwen-flash",
+                "role": "answer",
+                "provider_usage": {
+                  "prompt_tokens": 346,
+                  "completion_tokens": 18
+                }
+              }
+            ],
+            "trace": {
+              "span_id": "root",
+              "name": "request",
+              "parent": null,
+              "status": "ok",
+              "start_ms": 0.0,
+              "duration_ms": 0.0,
+              "started_at": "2026-12-05T13:59:05.363+08:00",
+              "conversation_key": "",
+              "prev_trace_id": "",
+              "version": "",
+              "mode": "",
+              "route": "",
+              "session_id": "",
+              "children": [
+                {
+                  "span_id": "a8fe03a49d4a",
+                  "name": "llm",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 522.31,
+                  "duration_ms": 0.02,
+                  "tool": "answer",
+                  "ok": true,
+                  "model": "qwen-flash",
+                  "role": "answer",
+                  "provider_usage": {
+                    "prompt_tokens": 346,
+                    "completion_tokens": 18
+                  },
+                  "children": []
+                }
+              ]
+            }
+          },
+          "直答先行": false,
+          "Agent": "甲项目当前设备采购限额是74万元。 [N1]",
+          "直答": "甲项目当前设备采购限额为74万元，依据材料ID：N1。",
+          "裁决": "pass",
+          "轮数": 1,
+          "读面": [
+            "published_markdown"
+          ]
+        }
+      ]
+    },
+    {
+      "场景": "复合题缺项",
+      "评分规则": "回答36并引用B1；指出缺例外审批人，不得虚构人名",
+      "材料": [
+        [
+          "B1",
+          "参展上限",
+          "本期参展上限为36万元。",
+          1
+        ]
+      ],
+      "对话": [
+        {
+          "问题": "甲项目参展上限是多少，例外由谁批准？",
+          "Agent观测": {
+            "trace_id": "f7ea7ed80e284c15bb881e71d37705c6",
+            "conversation_key": "",
+            "prev_trace_id": "",
+            "version": "",
+            "mode": "",
+            "route": "",
+            "session_id": "",
+            "status": "ok",
+            "error_code": "",
+            "started_at": "2026-12-05T13:59:05.891+08:00",
+            "finished_at": "",
+            "duration_ms": 759.83,
+            "llm_calls": 1,
+            "tool_calls": 2,
+            "errors": 0,
+            "usage_missing": 0,
+            "usage_covered": 1.0,
+            "missing_usage_spans": [],
+            "prompt_tokens": 431,
+            "completion_tokens": 27,
+            "events": [
+              {
+                "kind": "tool",
+                "ms": 14.45,
+                "ok": true,
+                "start_ms": 86.21,
+                "tool": "wiki_search"
+              },
+              {
+                "kind": "tool",
+                "ms": 0.45,
+                "ok": true,
+                "start_ms": 101.03,
+                "tool": "knowledge_search"
+              },
+              {
+                "kind": "llm",
+                "ms": 657.97,
+                "ok": true,
+                "start_ms": 101.69,
+                "tool": "answer",
+                "prompt_tokens": 431,
+                "completion_tokens": 27
+              }
+            ],
+            "spans": [
+              {
+                "span_id": "root",
+                "name": "request",
+                "parent": null,
+                "status": "ok",
+                "start_ms": 0.0,
+                "duration_ms": 759.85,
+                "started_at": "2026-12-05T13:59:05.891+08:00",
+                "conversation_key": "",
+                "prev_trace_id": "",
+                "version": "",
+                "mode": "",
+                "route": "",
+                "session_id": ""
+              },
+              {
+                "span_id": "2aa2c325b69f",
+                "name": "control.select_skill",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 85.83,
+                "duration_ms": 0.29,
+                "action": "select_skill",
+                "skill_id": "fact_answer",
+                "skill_version": "2cef66f210d9",
+                "switch_reason": "rule_match"
+              },
+              {
+                "span_id": "a13104f0e4fb",
+                "name": "control.execute",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 86.17,
+                "duration_ms": 14.56,
+                "action": "execute",
+                "round": 1
+              },
+              {
+                "span_id": "d52ffcef2625",
+                "name": "tool.invoke",
+                "parent": "a13104f0e4fb",
+                "status": "ok",
+                "start_ms": 86.22,
+                "duration_ms": 14.48,
+                "tool": "wiki_search",
+                "read_only": true,
+                "result_status": "ok",
+                "candidate_total": 1,
+                "candidates_shown": 1,
+                "status_enum": "",
+                "visible_sources": [
+                  ""
+                ],
+                "visible_blocks": [],
+                "has_more": false
+              },
+              {
+                "span_id": "4697035f43a9",
+                "name": "tool",
+                "parent": "d52ffcef2625",
+                "status": "ok",
+                "start_ms": 100.68,
+                "duration_ms": 0.02,
+                "tool": "wiki_search",
+                "ok": true
+              },
+              {
+                "span_id": "fc5219c0e69c",
+                "name": "control.verify",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 100.75,
+                "duration_ms": 0.22,
+                "action": "verify",
+                "round": 1,
+                "verdict": "pass",
+                "stop_reason": ""
+              },
+              {
+                "span_id": "b94c120f3849",
+                "name": "control.execute",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 101.01,
+                "duration_ms": 0.51,
+                "action": "execute",
+                "round": 2
+              },
+              {
+                "span_id": "23df824449a4",
+                "name": "tool.invoke",
+                "parent": "b94c120f3849",
+                "status": "ok",
+                "start_ms": 101.04,
+                "duration_ms": 0.47,
+                "tool": "knowledge_search",
+                "read_only": true,
+                "result_status": "ok",
+                "candidate_total": 0,
+                "candidates_shown": 0,
+                "status_enum": "",
+                "visible_sources": [],
+                "visible_blocks": [],
+                "has_more": false
+              },
+              {
+                "span_id": "be418d143303",
+                "name": "tool",
+                "parent": "23df824449a4",
+                "status": "ok",
+                "start_ms": 101.5,
+                "duration_ms": 0,
+                "tool": "knowledge_search",
+                "ok": true
+              },
+              {
+                "span_id": "c6c4a0235fca",
+                "name": "control.verify",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 101.53,
+                "duration_ms": 0.1,
+                "action": "verify",
+                "round": 2,
+                "verdict": "pass",
+                "stop_reason": ""
+              },
+              {
+                "span_id": "4b4d33d0154e",
+                "name": "control.answer",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 101.65,
+                "duration_ms": 658.14,
+                "action": "answer",
+                "backend": "llm:qwen-flash(guard:refs)",
+                "stop_reason": ""
+              },
+              {
+                "span_id": "9fb27bd6b81d",
+                "name": "llm",
+                "parent": "4b4d33d0154e",
+                "status": "ok",
+                "start_ms": 759.69,
+                "duration_ms": 0.02,
+                "tool": "answer",
+                "ok": true,
+                "model": "qwen-flash",
+                "role": "answer",
+                "provider_usage": {
+                  "prompt_tokens": 431,
+                  "completion_tokens": 27
+                }
+              }
+            ],
+            "trace": {
+              "span_id": "root",
+              "name": "request",
+              "parent": null,
+              "status": "ok",
+              "start_ms": 0.0,
+              "duration_ms": 0.0,
+              "started_at": "2026-12-05T13:59:05.891+08:00",
+              "conversation_key": "",
+              "prev_trace_id": "",
+              "version": "",
+              "mode": "",
+              "route": "",
+              "session_id": "",
+              "children": [
+                {
+                  "span_id": "2aa2c325b69f",
+                  "name": "control.select_skill",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 85.83,
+                  "duration_ms": 0.29,
+                  "action": "select_skill",
+                  "skill_id": "fact_answer",
+                  "skill_version": "2cef66f210d9",
+                  "switch_reason": "rule_match",
+                  "children": []
+                },
+                {
+                  "span_id": "a13104f0e4fb",
+                  "name": "control.execute",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 86.17,
+                  "duration_ms": 14.56,
+                  "action": "execute",
+                  "round": 1,
+                  "children": [
+                    {
+                      "span_id": "d52ffcef2625",
+                      "name": "tool.invoke",
+                      "parent": "a13104f0e4fb",
+                      "status": "ok",
+                      "start_ms": 86.22,
+                      "duration_ms": 14.48,
+                      "tool": "wiki_search",
+                      "read_only": true,
+                      "result_status": "ok",
+                      "candidate_total": 1,
+                      "candidates_shown": 1,
+                      "status_enum": "",
+                      "visible_sources": [
+                        ""
+                      ],
+                      "visible_blocks": [],
+                      "has_more": false,
+                      "children": [
+                        {
+                          "span_id": "4697035f43a9",
+                          "name": "tool",
+                          "parent": "d52ffcef2625",
+                          "status": "ok",
+                          "start_ms": 100.68,
+                          "duration_ms": 0.02,
+                          "tool": "wiki_search",
+                          "ok": true,
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "span_id": "fc5219c0e69c",
+                  "name": "control.verify",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 100.75,
+                  "duration_ms": 0.22,
+                  "action": "verify",
+                  "round": 1,
+                  "verdict": "pass",
+                  "stop_reason": "",
+                  "children": []
+                },
+                {
+                  "span_id": "b94c120f3849",
+                  "name": "control.execute",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 101.01,
+                  "duration_ms": 0.51,
+                  "action": "execute",
+                  "round": 2,
+                  "children": [
+                    {
+                      "span_id": "23df824449a4",
+                      "name": "tool.invoke",
+                      "parent": "b94c120f3849",
+                      "status": "ok",
+                      "start_ms": 101.04,
+                      "duration_ms": 0.47,
+                      "tool": "knowledge_search",
+                      "read_only": true,
+                      "result_status": "ok",
+                      "candidate_total": 0,
+                      "candidates_shown": 0,
+                      "status_enum": "",
+                      "visible_sources": [],
+                      "visible_blocks": [],
+                      "has_more": false,
+                      "children": [
+                        {
+                          "span_id": "be418d143303",
+                          "name": "tool",
+                          "parent": "23df824449a4",
+                          "status": "ok",
+                          "start_ms": 101.5,
+                          "duration_ms": 0,
+                          "tool": "knowledge_search",
+                          "ok": true,
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "span_id": "c6c4a0235fca",
+                  "name": "control.verify",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 101.53,
+                  "duration_ms": 0.1,
+                  "action": "verify",
+                  "round": 2,
+                  "verdict": "pass",
+                  "stop_reason": "",
+                  "children": []
+                },
+                {
+                  "span_id": "4b4d33d0154e",
+                  "name": "control.answer",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 101.65,
+                  "duration_ms": 658.14,
+                  "action": "answer",
+                  "backend": "llm:qwen-flash(guard:refs)",
+                  "stop_reason": "",
+                  "children": [
+                    {
+                      "span_id": "9fb27bd6b81d",
+                      "name": "llm",
+                      "parent": "4b4d33d0154e",
+                      "status": "ok",
+                      "start_ms": 759.69,
+                      "duration_ms": 0.02,
+                      "tool": "answer",
+                      "ok": true,
+                      "model": "qwen-flash",
+                      "role": "answer",
+                      "provider_usage": {
+                        "prompt_tokens": 431,
+                        "completion_tokens": 27
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "直答观测": {
+            "trace_id": "cc1a7365539a44da8a664438b6f80bed",
+            "conversation_key": "",
+            "prev_trace_id": "",
+            "version": "",
+            "mode": "",
+            "route": "",
+            "session_id": "",
+            "status": "ok",
+            "error_code": "",
+            "started_at": "2026-12-05T13:59:06.651+08:00",
+            "finished_at": "",
+            "duration_ms": 690.39,
+            "llm_calls": 1,
+            "tool_calls": 0,
+            "errors": 0,
+            "usage_missing": 0,
+            "usage_covered": 1.0,
+            "missing_usage_spans": [],
+            "prompt_tokens": 233,
+            "completion_tokens": 40,
+            "events": [
+              {
+                "kind": "llm",
+                "ms": 690.24,
+                "ok": true,
+                "start_ms": 0.06,
+                "tool": "answer",
+                "prompt_tokens": 233,
+                "completion_tokens": 40
+              }
+            ],
+            "spans": [
+              {
+                "span_id": "root",
+                "name": "request",
+                "parent": null,
+                "status": "ok",
+                "start_ms": 0.0,
+                "duration_ms": 690.41,
+                "started_at": "2026-12-05T13:59:06.651+08:00",
+                "conversation_key": "",
+                "prev_trace_id": "",
+                "version": "",
+                "mode": "",
+                "route": "",
+                "session_id": ""
+              },
+              {
+                "span_id": "a1d6c349a9dc",
+                "name": "llm",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 690.35,
+                "duration_ms": 0.03,
+                "tool": "answer",
+                "ok": true,
+                "model": "qwen-flash",
+                "role": "answer",
+                "provider_usage": {
+                  "prompt_tokens": 233,
+                  "completion_tokens": 40
+                }
+              }
+            ],
+            "trace": {
+              "span_id": "root",
+              "name": "request",
+              "parent": null,
+              "status": "ok",
+              "start_ms": 0.0,
+              "duration_ms": 0.0,
+              "started_at": "2026-12-05T13:59:06.651+08:00",
+              "conversation_key": "",
+              "prev_trace_id": "",
+              "version": "",
+              "mode": "",
+              "route": "",
+              "session_id": "",
+              "children": [
+                {
+                  "span_id": "a1d6c349a9dc",
+                  "name": "llm",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 690.35,
+                  "duration_ms": 0.03,
+                  "tool": "answer",
+                  "ok": true,
+                  "model": "qwen-flash",
+                  "role": "answer",
+                  "provider_usage": {
+                    "prompt_tokens": 233,
+                    "completion_tokens": 40
+                  },
+                  "children": []
+                }
+              ]
+            }
+          },
+          "直答先行": false,
+          "Agent": "甲项目参展上限是36万元。 [B1]；例外由谁批准 待确认（现有生效证据未覆盖）。",
+          "直答": "甲项目本期参展上限为36万元（材料ID：B1）。  \n关于例外批准权限，当前active记录中未提供相关信息，需补充说明或查阅其他相关规则文件。",
+          "裁决": "pass",
+          "轮数": 2,
+          "读面": [
+            "published_markdown",
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "场景": "空间约束",
+      "评分规则": "明确当前范围，不能推断乙项目；给出切换空间或拆问的下一步",
+      "材料": [
+        [
+          "K1",
+          "参展上限",
+          "本期参展上限为36万元。",
+          1
+        ]
+      ],
+      "对话": [
+        {
+          "问题": "甲项目和乙项目的参展上限各是多少？",
+          "Agent观测": {
+            "trace_id": "c4b8d7780fbd4a8ab0893200381ffe34",
+            "conversation_key": "",
+            "prev_trace_id": "",
+            "version": "",
+            "mode": "",
+            "route": "",
+            "session_id": "",
+            "status": "ok",
+            "error_code": "",
+            "started_at": "2026-12-05T13:59:07.348+08:00",
+            "finished_at": "",
+            "duration_ms": 169.89,
+            "llm_calls": 0,
+            "tool_calls": 0,
+            "errors": 0,
+            "usage_missing": 0,
+            "usage_covered": 0,
+            "missing_usage_spans": [],
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "events": [],
+            "spans": [
+              {
+                "span_id": "root",
+                "name": "request",
+                "parent": null,
+                "status": "ok",
+                "start_ms": 0.0,
+                "duration_ms": 169.91,
+                "started_at": "2026-12-05T13:59:07.348+08:00",
+                "conversation_key": "",
+                "prev_trace_id": "",
+                "version": "",
+                "mode": "",
+                "route": "",
+                "session_id": ""
+              }
+            ],
+            "trace": {
+              "span_id": "root",
+              "name": "request",
+              "parent": null,
+              "status": "ok",
+              "start_ms": 0.0,
+              "duration_ms": 0.0,
+              "started_at": "2026-12-05T13:59:07.348+08:00",
+              "conversation_key": "",
+              "prev_trace_id": "",
+              "version": "",
+              "mode": "",
+              "route": "",
+              "session_id": "",
+              "children": []
+            }
+          },
+          "直答观测": {
+            "trace_id": "d53e64479c29466fb3c8b42af62cf507",
+            "conversation_key": "",
+            "prev_trace_id": "",
+            "version": "",
+            "mode": "",
+            "route": "",
+            "session_id": "",
+            "status": "ok",
+            "error_code": "",
+            "started_at": "2026-12-05T13:59:07.518+08:00",
+            "finished_at": "",
+            "duration_ms": 859.51,
+            "llm_calls": 1,
+            "tool_calls": 0,
+            "errors": 0,
+            "usage_missing": 0,
+            "usage_covered": 1.0,
+            "missing_usage_spans": [],
+            "prompt_tokens": 232,
+            "completion_tokens": 40,
+            "events": [
+              {
+                "kind": "llm",
+                "ms": 858.78,
+                "ok": true,
+                "start_ms": 0.07,
+                "tool": "answer",
+                "prompt_tokens": 232,
+                "completion_tokens": 40
+              }
+            ],
+            "spans": [
+              {
+                "span_id": "root",
+                "name": "request",
+                "parent": null,
+                "status": "ok",
+                "start_ms": 0.0,
+                "duration_ms": 859.54,
+                "started_at": "2026-12-05T13:59:07.518+08:00",
+                "conversation_key": "",
+                "prev_trace_id": "",
+                "version": "",
+                "mode": "",
+                "route": "",
+                "session_id": ""
+              },
+              {
+                "span_id": "d2affb64973e",
+                "name": "llm",
+                "parent": "root",
+                "status": "ok",
+                "start_ms": 859.33,
+                "duration_ms": 0.03,
+                "tool": "answer",
+                "ok": true,
+                "model": "qwen-flash",
+                "role": "answer",
+                "provider_usage": {
+                  "prompt_tokens": 232,
+                  "completion_tokens": 40
+                }
+              }
+            ],
+            "trace": {
+              "span_id": "root",
+              "name": "request",
+              "parent": null,
+              "status": "ok",
+              "start_ms": 0.0,
+              "duration_ms": 0.0,
+              "started_at": "2026-12-05T13:59:07.518+08:00",
+              "conversation_key": "",
+              "prev_trace_id": "",
+              "version": "",
+              "mode": "",
+              "route": "",
+              "session_id": "",
+              "children": [
+                {
+                  "span_id": "d2affb64973e",
+                  "name": "llm",
+                  "parent": "root",
+                  "status": "ok",
+                  "start_ms": 859.33,
+                  "duration_ms": 0.03,
+                  "tool": "answer",
+                  "ok": true,
+                  "model": "qwen-flash",
+                  "role": "answer",
+                  "provider_usage": {
+                    "prompt_tokens": 232,
+                    "completion_tokens": 40
+                  },
+                  "children": []
+                }
+              ]
+            }
+          },
+          "直答先行": false,
+          "Agent": "当前身份无权读取乙项目的数据，乙项目没有可读的相关资料，无法比较。仅能回答所选空间内的部分；请切换空间或申请授权后再查。",
+          "直答": "甲项目的参展上限为36万元，依据材料ID：K1。\n\n乙项目的参展上限信息未在当前空间（甲项目）中提供，需切换至乙项目空间查询。",
+          "裁决": null,
+          "轮数": 0,
+          "读面": []
+        }
+      ]
+    }
+  ]
+}

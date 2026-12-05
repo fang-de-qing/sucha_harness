@@ -1,0 +1,25 @@
+{
+  "space_id": "space_yi",
+  "fingerprint": "defddd6981664072a2ae3b9e3b4263e67f41625ddc8c608306dd4021f41370fd",
+  "pages": [
+    {
+      "title": "演示投放预算决议f7594e",
+      "claims": [
+        {
+          "text": "经项目组季度评审，proj_yi本年度渠道投放预算核定为 842 万元，覆盖全年搜索与信息流投放，由市场部统一结算。",
+          "evidence_ids": [
+            "V-535d41c7"
+          ]
+        },
+        {
+          "text": "本条记录需经预算负责人复核后归档。",
+          "evidence_ids": [
+            "V-535d41c7"
+          ]
+        }
+      ],
+      "links": []
+    }
+  ],
+  "status": "试验草稿，未发布"
+}

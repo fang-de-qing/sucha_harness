@@ -1,0 +1,215 @@
+{
+  "format": "wiki-delta-1",
+  "parent": "cec771a0acc143d9873ecd027b8023cb",
+  "depth": 2,
+  "ops": [
+    [
+      "set",
+      [
+        "activation",
+        "id"
+      ],
+      "V-2f843af0"
+    ],
+    [
+      "set",
+      [
+        "activation",
+        "prior"
+      ],
+      "86a30adef19f2c87ed0abf5ff7244d73c44d83b7a0d0090e72a69ff40e316465"
+    ],
+    [
+      "set",
+      [
+        "activation",
+        "prior_stamp"
+      ],
+      "2026-12-03 00:05:26.243283"
+    ],
+    [
+      "set",
+      [
+        "activation",
+        "replace_id"
+      ],
+      "V-57db54b5"
+    ],
+    [
+      "set",
+      [
+        "activation",
+        "replaced_revision"
+      ],
+      "c61028e50df370ed998a08332ad3f42e29e1c41b10c06440fe8982ad0e051368"
+    ],
+    [
+      "set",
+      [
+        "activation",
+        "replaced_stamp"
+      ],
+      "2026-12-03 00:05:22.433591"
+    ],
+    [
+      "set",
+      [
+        "activation",
+        "stamp"
+      ],
+      "2026-12-03 00:05:26.262415"
+    ],
+    [
+      "splice",
+      [
+        "added"
+      ],
+      0,
+      1,
+      [
+        "V-2f843af0"
+      ]
+    ],
+    [
+      "remove",
+      [
+        "coverage",
+        "V-57db54b5"
+      ]
+    ],
+    [
+      "set",
+      [
+        "coverage",
+        "V-2f843af0"
+      ],
+      [
+        "topic-563d1f0bc4771c410fb74c85"
+      ]
+    ],
+    [
+      "set",
+      [
+        "draft_id"
+      ],
+      "51232fbc8d814bf6942ecf55e1c2adf3"
+    ],
+    [
+      "set",
+      [
+        "fingerprint"
+      ],
+      "c4dd53781a5fee1ddd4b4a1ac2bff36496e12a47ebefe0c94fec92055071191c"
+    ],
+    [
+      "splice",
+      [
+        "pages",
+        "topic-563d1f0bc4771c410fb74c85",
+        "claims"
+      ],
+      0,
+      1,
+      [
+        {
+          "text": "经项目组季度评审，proj_yi本年度渠道投放预算核定为 842 万元，覆盖全年搜索与信息流投放，由市场部统一结算。",
+          "evidence_ids": [
+            "V-2f843af0"
+          ],
+          "revisions": {
+            "V-2f843af0": "cf0d61672d780e9aefc5423700572491f5b59cb3078fca780b4b60346ba0f1de"
+          }
+        }
+      ]
+    ],
+    [
+      "set",
+      [
+        "parent"
+      ],
+      "cec771a0acc143d9873ecd027b8023cb"
+    ],
+    [
+      "splice",
+      [
+        "recompiled"
+      ],
+      0,
+      1,
+      [
+        "V-2f843af0"
+      ]
+    ],
+    [
+      "remove",
+      [
+        "records",
+        "V-57db54b5"
+      ]
+    ],
+    [
+      "set",
+      [
+        "records",
+        "V-2f843af0"
+      ],
+      {
+        "id": "V-2f843af0",
+        "project": "proj_yi",
+        "scope": "project_specific",
+        "topic": "演示投放预算决议8b0e8c",
+        "content": "## 预算决议\n经项目组季度评审，proj_yi本年度渠道投放预算核定为 842 万元，覆盖全年搜索与信息流投放，由市场部统一结算。",
+        "knowledge_type": "rule",
+        "source_id": "p0b-8b0e8c",
+        "source_revision_id": "p0b-8b0e8c",
+        "source": "预算批复8b0e8c",
+        "source_type": "project_plan",
+        "document_generated_at": "2026-01-10 09:30:00",
+        "updated_at": "2026-12-03 00:05:26.262415",
+        "active": true,
+        "status": "active",
+        "start": 66,
+        "end": 132,
+        "section_path": "[\"演示投放预算决议8b0e8c\", \"预算决议\"]",
+        "space_id": "space_yi",
+        "version": "",
+        "supersedes": "",
+        "effective_date": "",
+        "effective_to": "",
+        "created_at": "2026-12-03 00:05:26.262415",
+        "confirmed_by": "",
+        "confirmed_at": "",
+        "tags": [],
+        "applicability_type": "single_project",
+        "applicable_project_id": "proj_yi"
+      }
+    ],
+    [
+      "splice",
+      [
+        "removed"
+      ],
+      0,
+      0,
+      [
+        "V-57db54b5"
+      ]
+    ],
+    [
+      "remove",
+      [
+        "revisions",
+        "V-57db54b5"
+      ]
+    ],
+    [
+      "set",
+      [
+        "revisions",
+        "V-2f843af0"
+      ],
+      "cf0d61672d780e9aefc5423700572491f5b59cb3078fca780b4b60346ba0f1de"
+    ]
+  ],
+  "checksum": "108fa3a1d0236c075795c6806b64c6d2c29c1efec96d5dc7bfed32a32cca86fe"
+}
