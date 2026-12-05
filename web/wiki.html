@@ -24,6 +24,92 @@ body{max-width:1380px;background:#0d1221;color:#e1e7f5;margin:24px auto;font:15p
 .reader-path{display:flex;gap:.4em;align-items:center;flex-wrap:wrap}.reader-path span{padding:.4em;background:#373861;border-radius:6px}.reader-diagram{max-height:540px;overflow:auto;background:#101b32;border-radius:12px}.reader-diagram svg{min-width:620px}.reader-grid .reader-rail{border-right:none;max-height:none}.reader-rail blockquote{max-height:22em;overflow:auto}.wiki-actions button[aria-pressed=true]{border-color:#a3a4ff;background:#33385d}
 .map-heading{margin:28px 0 20px}.map-heading p{color:#9daac4}.map-heading input{width:min(100%,480px)}.knowledge-map{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}.map-card{text-align:left;padding:24px;border:1px solid #34405f;border-radius:16px;background:linear-gradient(145deg,#1d2945,#141d30);min-height:230px;transition:transform .15s}.map-card:hover{transform:translateY(-3px);border-color:#9cafff}.map-card h3{font-size:21px;margin:12px 0}.map-card p{color:#bdc9df;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;line-height:1.8}.health-panel{margin-top:28px;padding:18px;border:1px solid #34405f;border-radius:12px}.health-panel summary{cursor:pointer}
 .wiki-tabs{flex-wrap:wrap}.operations-panel,.saved-answers,.maintenance-panel{padding:24px;border:1px solid #303b60;border-radius:16px;background:#121b2e;margin-top:24px}.operations-panel>p,.saved-answers>p,.maintenance-panel>p{color:#aebcd6;max-width:80ch}.operation-event{position:relative;margin-left:10px;border-left:3px solid #8d94ff;padding:18px 24px}.operation-event h3{margin:8px 0}.operation-event small{display:block}.saved-answer{padding:24px;margin-top:20px}.saved-answer h3{font-size:21px}.saved-answer>small:first-child{display:inline-block;padding:4px 10px;border-radius:20px;background:#30345c;color:#d2d6ff}.maintenance-panel article{padding:20px}.maintenance-panel article button{margin-right:8px}.map-card:focus-visible,.wiki-tabs button:focus-visible{outline:3px solid #b5c1ff;outline-offset:3px}@media(max-width:760px){.operations-panel,.saved-answers,.maintenance-panel{padding:16px}.wiki-tabs{gap:6px}.wiki-tabs button{padding:7px 9px}.map-card{min-height:195px}.wiki-hero{padding:20px}.wiki-hero h2{font-size:26px}}
+</style><style id="visual-refresh">
+:root{color-scheme:dark;--bg:#0a0f1d;--bg2:#0d1426;--surface:#141e33;--surface2:#1a2740;--surface3:#202e4a;--ink:#e9eef8;--soft:#b7c4dc;--muted:#8e9db8;--line:#2b3956;--line2:#23304a;--brand:#6c7cff;--brand2:#8f9bff;--teal:#4fd8c2;--amber:#f0b75c;--red:#ff7b7b;--green:#57d3a1;--radius:14px}
+*{box-sizing:border-box}
+html{min-height:100%;background:#090d19}
+body{min-height:100vh;max-width:1520px;margin:0 auto;padding:24px 28px 48px;color:var(--ink);font:16px/1.65 "Space Grotesk","Noto Sans SC","Source Han Sans SC",sans-serif;background:radial-gradient(circle at 8% 0%,rgba(108,124,255,.16),transparent 34%),radial-gradient(circle at 94% 6%,rgba(79,216,194,.1),transparent 30%),linear-gradient(180deg,var(--bg2),var(--bg) 60%,#090d19);background-attachment:fixed}
+body>a{display:inline-block;margin-bottom:14px;padding:8px 12px;border:1px solid var(--line);border-radius:999px;color:var(--soft);text-decoration:none;background:rgba(20,30,51,.8)}
+body>a:hover{color:#fff;border-color:var(--brand2)}
+h1{font-size:30px;margin:0 0 4px;color:#fff;letter-spacing:.02em}
+h2{font-size:22px;color:#fff}
+h3{font-size:17px;color:#fff}
+small,.muted{color:var(--muted)}
+a{color:var(--brand2)}
+input,select,button,textarea{color:var(--ink);background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;font:inherit}
+button{cursor:pointer}
+button:hover{border-color:var(--brand2);background:var(--surface3)}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+body>label{display:inline-block;margin:6px 12px 6px 0;color:var(--soft)}
+#refresh{margin-left:8px;border-color:var(--brand);color:#fff;background:var(--brand)}
+.wiki-hero{margin-top:20px;padding:26px 30px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(120deg,rgba(32,46,74,.94),rgba(20,30,51,.94));box-shadow:inset 0 1px rgba(255,255,255,.04)}
+.wiki-hero h2{font-size:32px;margin:6px 0}
+.wiki-hero p{color:var(--soft);margin:6px 0}
+.wiki-hero small{color:var(--teal);letter-spacing:.08em}
+.wiki-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}
+.wiki-tabs button{min-height:44px;padding:9px 15px;color:var(--soft);background:rgba(20,30,51,.82)}
+.wiki-tabs button.active{background:var(--brand);border-color:var(--brand2);color:#fff}
+.wiki-layout{display:grid;grid-template-columns:290px minmax(0,1fr);gap:22px;align-items:start}
+.wiki-layout aside{border-right:1px solid var(--line2);padding-right:20px}
+.wiki-layout aside input{width:100%;margin-bottom:12px}
+.topic-card{width:100%;text-align:left;display:flex;flex-direction:column;gap:6px;margin-bottom:10px;padding:14px;background:rgba(20,30,51,.8)}
+.topic-card.selected{border-color:var(--brand2);background:rgba(32,46,74,.95)}
+.topic-card strong{font-size:16px;color:#fff}
+.wiki-detail{padding:20px 24px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(160deg,rgba(26,39,64,.96),rgba(17,25,43,.96));min-width:0}
+.wiki-detail h3{margin-top:24px}
+.wiki-actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.wiki-warning{padding:14px;border-left:3px solid var(--amber);background:rgba(240,183,92,.12);color:#ffe0b0;border-radius:10px}
+article{padding:16px;border:1px solid var(--line);border-radius:12px;background:rgba(20,30,51,.8)}
+article p{margin:8px 0;color:var(--soft)}
+.reader-grid{display:grid;grid-template-columns:minmax(0,3fr) minmax(235px,2fr);gap:16px}
+.reader-grid>*{min-width:0}
+.reader-grid pre,.reader-grid blockquote{white-space:pre-wrap;overflow-wrap:anywhere}
+.reader-rail{border-left:1px solid var(--line);padding-left:16px}
+.reader-grid mark{background:rgba(240,183,92,.28);color:#fff;border-radius:3px;padding:0 2px}
+.reader-pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+details>summary{cursor:pointer;color:var(--soft)}
+.reader-path{display:flex;gap:.4em;align-items:center;flex-wrap:wrap}
+.reader-path span{padding:.4em;background:rgba(108,124,255,.18);border-radius:6px}
+.reader-diagram{max-height:540px;overflow:auto;background:#0e182c;border-radius:12px}
+.reader-diagram svg{min-width:620px}
+.reader-rail blockquote{max-height:22em;overflow:auto}
+.wiki-actions button[aria-pressed=true]{border-color:var(--brand2);background:rgba(108,124,255,.26)}
+.map-heading{margin:28px 0 20px}
+.map-heading p{color:var(--soft)}
+.map-heading input{width:min(100%,480px)}
+.knowledge-map{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.map-card{text-align:left;padding:24px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,rgba(32,46,74,.95),rgba(20,30,51,.95));min-height:230px;transition:transform .15s,border-color .15s}
+.map-card:hover{transform:translateY(-3px);border-color:var(--brand2)}
+.map-card h3{font-size:21px;margin:12px 0}
+.map-card p{color:var(--soft);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;line-height:1.8}
+.health-panel{margin-top:28px;padding:18px;border:1px solid var(--line);border-radius:12px;background:rgba(20,30,51,.72)}
+.operations-panel,.saved-answers,.maintenance-panel{padding:24px;border:1px solid var(--line);border-radius:16px;background:rgba(18,27,46,.94);margin-top:24px}
+.operations-panel>p,.saved-answers>p,.maintenance-panel>p{color:var(--soft);max-width:80ch}
+.operation-event{position:relative;margin-left:10px;border-left:3px solid var(--brand);padding:18px 24px}
+.operation-event h3{margin:8px 0}
+.saved-answer{padding:24px;margin-top:20px}
+.saved-answer h3{font-size:21px}
+.saved-answer>small:first-child{display:inline-block;padding:4px 10px;border-radius:999px;background:rgba(108,124,255,.18);color:var(--brand2)}
+.maintenance-panel article button{margin-right:8px}
+#graphBox,#impactBox{border:1px solid var(--line);border-radius:12px;margin:12px 0;padding:14px;background:rgba(14,22,40,.86)}
+#graphBox svg{width:100%;height:auto;display:block}
+.g-legend{font-size:13px;color:var(--muted);margin:6px 0}
+#graphText{font-size:14px;color:var(--soft)}
+.gnode-topic{fill:rgba(108,124,255,.3);stroke:var(--brand2)}
+.gnode-version{fill:#16223a;stroke:var(--amber)}
+.gnode-revision{fill:rgba(87,211,161,.16);stroke:var(--green)}
+.gedge{stroke:var(--muted);fill:none}
+.gedge-label{font-size:11px;fill:var(--muted)}
+#nodeDetail{border:1px solid var(--amber);border-radius:8px;padding:8px 12px;margin:8px 0;background:rgba(240,183,92,.08);min-height:20px;white-space:pre-wrap}
+#impactBox .imp-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.network-panel{background:rgba(17,25,44,.94);border:1px solid var(--line);padding:20px;border-radius:16px}
+.network-wrap{height:560px;overflow:hidden;border-radius:12px;background:radial-gradient(ellipse at center,rgba(32,46,74,.8),rgba(10,15,29,.96))}
+.network-wrap canvas{touch-action:none}
+.network-legend{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:12px}
+.network-info{padding:16px 0;color:var(--soft)}
+@media(max-width:980px){.reader-grid,.reader-pair{grid-template-columns:1fr}.reader-rail{border-left:0;padding-left:0}.wiki-layout{grid-template-columns:1fr}.wiki-layout aside{border-right:0;padding-right:0;border-bottom:1px solid var(--line2);padding-bottom:16px}.network-wrap{height:420px}}
+@media(max-width:640px){body{padding:12px}h1{font-size:24px}.wiki-hero{padding:20px}.wiki-hero h2{font-size:26px}.wiki-tabs button{padding:7px 9px}.map-card{min-height:195px}.operations-panel,.saved-answers,.maintenance-panel{padding:16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style><meta name="viewport" content="width=device-width,initial-scale=1">
 <a href="/">返回工作台</a><h1>项目知识中心</h1>
 <label>演示身份 <select id="user"></select></label>

@@ -1,0 +1,19 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>一图看懂：简介 + 核心工作</title><style>
+:root{color-scheme:dark;--bg:#0a0f1d;--surface:#141e33;--ink:#e9eef8;--soft:#b7c4dc;--line:#2b3956;--brand:#6c7cff;--brand2:#8f9bff;--teal:#4fd8c2}
+*{box-sizing:border-box}
+html{min-height:100%;background:#090d19}
+body{margin:0;min-height:100vh;color:var(--ink);font:16px/1.65 "Space Grotesk","Noto Sans SC","Source Han Sans SC",sans-serif;background:radial-gradient(circle at 10% 0%,rgba(108,124,255,.16),transparent 34%),linear-gradient(180deg,#0d1426,#090d19)}
+nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:16px 4%;border-bottom:1px solid var(--line);background:rgba(13,20,38,.86)}
+nav strong{font-weight:500;color:#fff;letter-spacing:.02em}
+button,a{font:inherit;color:var(--soft);text-decoration:none}
+button{padding:9px 14px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:rgba(26,39,64,.86);cursor:pointer}
+button:hover,a:hover{border-color:var(--brand2);color:#fff}
+a{padding:9px 12px;border:1px solid transparent;border-radius:10px}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+main{overflow:auto;padding:24px 4% 48px}
+main img{display:block;width:100%;max-width:1600px;margin:auto;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+main.large img{width:1600px;max-width:none}
+@media(max-width:640px){nav{gap:8px;padding:12px}main{padding:14px 12px 32px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{nav{display:none}main img,main.large img{width:100%;border:0}}
+</style><nav aria-label="框图工具"><strong>一图看懂 / 简介 + 核心工作</strong><button type="button" aria-pressed="false" onclick="let v=document.querySelector('main').classList.toggle('large');this.setAttribute('aria-pressed',v);this.textContent=v?'适应宽度':'放大阅读'">放大阅读</button><a href="/">返回工作台</a><a href="core-work.svg">查看 SVG 原图</a><a href="wiki-layers.html">三层 Wiki 架构图</a></nav><main><img src="core-work.svg" alt="分层泳道图：多项目团队知识问答工作台的简介与核心工作，含知识层、编排层、协作层、验证层，以及技术栈、实测收益与诚实边界。"></main></html>

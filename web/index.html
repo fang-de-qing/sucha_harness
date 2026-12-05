@@ -4,12 +4,102 @@
 :root{font:15px/1.6 system-ui;color:#203047;background:#f3f5fa}body{max-width:1150px;margin:25px auto;padding:0 20px}header,.bar{display:flex;gap:14px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}h1{font-size:25px}h2{font-size:19px}nav{display:flex;gap:10px;margin:20px 0}button,input,select,textarea{font:inherit;padding:9px 12px;border:1px solid #cdd6e3;border-radius:7px;box-sizing:border-box}button{cursor:pointer;background:white;color:#3344ad}button:hover{background:#edf0ff}button.primary{background:#4353cf;color:white}button:disabled{opacity:.5;cursor:wait}textarea{width:100%;min-height:135px}label{display:block;margin:12px 0}label input,label select{display:block;width:100%;margin-top:4px}input[type=checkbox]{width:auto;display:inline}section,article{background:white;padding:22px;border:1px solid #dee4ed;border-radius:12px;margin:14px 0}article{padding:16px}small,.muted{color:#65738b}pre,p.body{white-space:pre-wrap;overflow-wrap:anywhere}pre{max-height:430px;overflow:auto}#notice{white-space:pre-wrap;padding:10px 0}#notice.bad{color:#b42424}#notice.good{color:#15754b}.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}.hide{display:none}dialog{max-width:760px;width:85%;border:1px solid #cad2e2;border-radius:12px;padding:25px}dialog::backdrop{background:#13213f66}.pill{background:#eaf4eb;color:#236336;padding:3px 7px;border-radius:5px}.pending{background:#fff1d5;color:#805600}a{color:#4353cf}#messages{max-height:530px;overflow:auto}#messages article{background:#f8faff}.pending-wrap{margin-top:12px;padding:10px 12px;border-left:3px solid #d9a441;background:#fffaf0;border-radius:6px}.pending-wrap>strong{color:#805600;font-weight:500;font-size:13px}.pending-wrap details{margin-top:6px}code{overflow-wrap:anywhere}@media(max-width:700px){.grid{grid-template-columns:1fr}body{padding:0 12px}nav{flex-wrap:wrap}}
 .candidate-group{margin:20px 0;border:1px solid #e1e6ef;border-radius:12px;padding:16px;background:#f8faff}.candidate-group>summary{cursor:pointer;font-weight:650;color:#3344ad}.candidate-group article{margin-bottom:0}
 .candidate-group article>small{display:block;margin-top:8px;overflow-wrap:anywhere}.candidate-group article>strong{display:block}.candidate-group>summary{padding:4px 0}
+</style><style id="visual-refresh">
+:root{background:#090d19;color-scheme:dark;--bg:#0a0f1d;--bg2:#0d1426;--surface:#141e33;--surface2:#1a2740;--surface3:#202e4a;--ink:#e9eef8;--soft:#b7c4dc;--muted:#8e9db8;--line:#2b3956;--line2:#23304a;--brand:#6c7cff;--brand2:#8f9bff;--teal:#4fd8c2;--amber:#f0b75c;--red:#ff7b7b;--green:#57d3a1;--radius:14px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;min-height:100%;background:#090d19}
+body{min-height:100vh;max-width:1540px;margin:0 auto;padding:24px 28px 48px;color:var(--ink);font:16px/1.65 "Space Grotesk","Noto Sans SC","Source Han Sans SC",sans-serif;background:radial-gradient(circle at 10% 0%,rgba(108,124,255,.18),transparent 36%),radial-gradient(circle at 92% 8%,rgba(79,216,194,.12),transparent 34%),linear-gradient(180deg,var(--bg2),var(--bg) 55%,#090d19);background-attachment:fixed;display:grid;grid-template-columns:minmax(230px,270px) minmax(0,1fr) minmax(250px,300px);gap:18px;align-items:start}
+header,.bar,body>nav,#notice{grid-column:1/-1}
+header{padding:22px 26px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(120deg,rgba(32,46,74,.92),rgba(20,30,51,.92));box-shadow:inset 0 1px rgba(255,255,255,.04)}
+header h1{font-size:30px;letter-spacing:.02em;margin:0;color:#fff}
+header small{display:block;margin-top:6px;color:var(--soft);font-size:14px}
+header nav a{color:var(--soft);text-decoration:none;padding:9px 12px;border-radius:9px}
+header nav a:hover{color:#fff;background:rgba(143,155,255,.14)}
+.bar{padding:14px 18px;border:1px solid var(--line2);border-radius:var(--radius);background:rgba(20,30,51,.78)}
+.bar label{margin:0;min-width:0}
+body>nav{display:flex;gap:8px;flex-wrap:wrap;margin:0;padding:6px;border:1px solid var(--line2);border-radius:var(--radius);background:rgba(13,20,38,.82)}
+body>nav button{border:0;background:transparent;color:var(--soft);padding:10px 16px;min-height:44px;border-radius:10px;white-space:nowrap}
+body>nav button:hover{background:rgba(143,155,255,.12);color:#fff}
+body>nav button.active{background:var(--brand);color:#fff;box-shadow:0 0 0 1px rgba(143,155,255,.45)}
+#notice{margin:0;padding:0;min-height:0}
+#notice:not(:empty){padding:12px 16px;border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:10px;background:rgba(32,46,74,.7);color:var(--ink)}
+#notice.bad{border-left-color:var(--red);color:#ffd9d9}
+#notice.good{border-left-color:var(--green);color:#d8fff0}
+section,article{border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(160deg,rgba(26,39,64,.96),rgba(17,25,43,.96));box-shadow:inset 0 1px rgba(255,255,255,.03)}
+section{padding:22px}
+article{padding:16px}
+h2{font-size:21px;margin:0 0 6px;color:#fff}
+h3{font-size:17px;color:#fff}
+small,.muted{color:var(--muted)}
+a{color:var(--brand2)}
+button,input,select,textarea{color:var(--ink);background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;font:inherit;transition:border-color .15s,background .15s,transform .15s}
+button{cursor:pointer;color:var(--ink)}
+button:hover{border-color:var(--brand2);background:var(--surface3)}
+button:active{transform:translateY(1px)}
+button.primary{background:var(--brand);border-color:var(--brand2);color:#fff;font-weight:500}
+button.primary:hover{background:var(--brand2)}
+button:disabled{opacity:.48;cursor:progress}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+label{display:block;margin:12px 0;color:var(--soft)}
+input[type=checkbox]{width:auto;min-height:0;margin-right:6px}
+textarea{width:100%;min-height:140px;resize:vertical;line-height:1.6}
+pre,p.body{white-space:pre-wrap;overflow-wrap:anywhere;color:var(--soft)}
+pre{max-height:430px;overflow:auto;padding:14px;background:#0b1220;border:1px solid var(--line2);border-radius:10px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}
+.hide{display:none!important}
+.side-rail{grid-row:5;position:sticky;top:18px;max-height:calc(100vh - 36px);overflow:auto;padding:18px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(180deg,rgba(26,39,64,.94),rgba(13,20,38,.94))}
+#inactiveRail{grid-column:1}
+#evidenceRail{grid-column:3}
+#chat{grid-column:2;grid-row:5;padding:22px}
+section:not(#chat){grid-column:1/-1;grid-row:5}
+.rail-kicker{display:block;margin-bottom:4px;color:var(--teal);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.rail-title h2{font-size:18px;margin:0}
+.rail-title p{margin:4px 0 14px;color:var(--muted);font-size:13px}
+.rail-section{padding:12px;margin:10px 0;border:1px solid var(--line2);border-radius:10px;background:rgba(11,18,32,.62)}
+.rail-section strong{display:block;color:var(--ink);font-size:14px}
+.rail-section p{margin:6px 0;color:var(--soft);font-size:13px}
+.rail-section small{display:block;font-size:12px}
+.rail-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.rail-actions button{min-height:38px;padding:7px 10px;font-size:13px}
+.evidence-item{border-left:3px solid var(--teal)}
+.evidence-item.inactive{border-left-color:var(--amber)}
+#messages{max-height:min(56vh,560px);overflow:auto;padding-right:6px;display:flex;flex-direction:column;gap:12px}
+#messages article{background:rgba(11,18,32,.56);border:1px solid var(--line2);padding:15px 17px}
+#messages article>strong{display:block;color:#fff;margin-bottom:6px}
+#messages article>p{margin:6px 0;color:var(--soft)}
+#askForm{margin-top:16px;display:flex;gap:12px;align-items:flex-end}
+#askForm label{flex:1;margin:0}
+#askForm button{white-space:nowrap}
+.pill{display:inline-block;padding:3px 9px;border-radius:999px;background:rgba(87,211,161,.15);color:var(--green);font-size:12px}
+.pill.pending{background:rgba(240,183,92,.15);color:var(--amber)}
+.pending-wrap{margin-top:12px;padding:12px 14px;border-left:3px solid var(--amber);background:rgba(240,183,92,.08);border-radius:10px}
+.pending-wrap>strong{color:var(--amber);font-weight:500;font-size:13px}
+.pending-wrap details{margin-top:6px}
+.candidate-group{margin:14px 0;border:1px solid var(--line2);border-radius:12px;padding:14px;background:rgba(11,18,32,.48)}
+.candidate-group>summary{cursor:pointer;font-weight:500;color:var(--brand2)}
+.candidate-group article{margin-bottom:0;background:rgba(20,30,51,.75)}
+.candidate-group article>small{display:block;margin-top:8px}
+.candidate-group article>strong{display:block}
+dialog{max-width:780px;width:min(92vw,780px);border:1px solid var(--line);border-radius:16px;padding:24px;background:linear-gradient(160deg,#1a2740,#0d1426);color:var(--ink)}
+dialog::backdrop{background:rgba(4,8,18,.72)}
+@media(max-width:1180px){body{grid-template-columns:1fr;padding:18px}header,.bar,body>nav,#notice,section:not(#chat),#inactiveRail,#chat,#evidenceRail{grid-column:1}#chat{grid-row:5}#inactiveRail{grid-row:6}#evidenceRail{grid-row:7}.side-rail{position:static;max-height:none}#messages{max-height:460px}}
+@media(max-width:640px){body{padding:12px}header{padding:18px}header h1{font-size:24px}body>nav button{padding:9px 12px}.grid{grid-template-columns:1fr}#askForm{flex-direction:column;align-items:stretch}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
 <header><div><h1>团队知识工作台</h1><small>来源文档 → 知识内容 → 负责人确认激活 → 引用回答</small></div><nav><a href="/wiki">主题知识</a><a href="/wiki#overview">图谱总览 →</a></nav></header>
 <div class="bar"><label>演示身份<select id="user"></select></label><label>查询空间（可多选，Ctrl/Shift 点选）<select id="project" multiple size="4"></select></label><span id="role" class="muted"></span></div>
 <nav><button data-tab="chat">问答</button><button data-tab="upload">接入文档</button><button data-tab="review">待审核</button><button data-tab="knowledge">知识内容</button><button data-tab="documents">来源文档</button><button data-tab="feedback">反馈处理</button><button data-tab="members">项目成员</button></nav>
 <div id="notice" role="status"></div>
-<section id="feedback" class="hide"><h2>反馈处理</h2><p>成员提交反馈后，内容以“反馈”类型生成一条待审核候选知识；负责人可直接「通过并激活」或「不通过并删除」，无需填写知识 ID 与回归编号。激活/取消激活由后台编译校验后同事务切换状态与 Wiki 版本，处理中按钮显示“正在更新 Wiki…”。成员只能查看、无权审核。删除仅对未激活候选开放，保留来源原文并留下处理痕迹。</p><button id="refreshFeedback">刷新反馈</button><div id="feedbackList"></div></section><section id="chat"><h2>基于当前激活知识回答</h2><small>未激活知识不会参与问答。不再提供历史版本或未来生效日期查询。</small><div id="messages"></div><form id="askForm"><label>问题<input id="question" required maxlength="1000" placeholder="当前生效的预算规则是什么？"></label><button class="primary">发送</button></form></section>
+<aside id="inactiveRail" class="side-rail inactive-rail" aria-label="未激活与待审信息">
+<div class="rail-title"><span class="rail-kicker">Inactive only</span><h2>未激活信息</h2><p>关键词命中，仅供参考，不是现行依据</p></div>
+<div id="inactiveList"></div>
+</aside>
+<section id="feedback" class="hide"><h2>反馈处理</h2><p>成员提交反馈后，内容以“反馈”类型生成一条待审核候选知识；负责人可直接「通过并激活」或「不通过并删除」，无需填写知识 ID 与回归编号。激活/取消激活由后台编译校验后同事务切换状态与 Wiki 版本，处理中按钮显示“正在更新 Wiki…”。成员只能查看、无权审核。删除仅对未激活候选开放，保留来源原文并留下处理痕迹。</p><button id="refreshFeedback">刷新反馈</button><div id="feedbackList"></div></section>
+<section id="chat"><h2>基于当前激活知识回答</h2><small>未激活知识不会参与问答。不再提供历史版本或未来生效日期查询。</small><div id="messages"></div><form id="askForm"><label>问题<input id="question" required maxlength="1000" placeholder="当前生效的预算规则是什么？"></label><button class="primary">发送</button></form></section>
+<aside id="evidenceRail" class="side-rail evidence-rail" aria-label="证据轨道">
+<div class="rail-title"><span class="rail-kicker">Evidence rail</span><h2>证据轨道</h2><p>本次回答引用的已激活依据</p></div>
+<div id="evidenceList"></div>
+</aside>
 <section id="upload" class="hide"><h2>上传来源文档</h2><p class="muted">文档原文保存到来源表，切分出的知识保存到内容表，默认未激活。生成时间必须填写文档实际生成时间，不是本次上传时间；时间按北京时间解释。</p><form id="uploadForm"><div class="grid"><label>来源文档名称<input id="docName" required maxlength="255"></label><label>来源 ID（选填；留空自动生成）<input id="docId" maxlength="64"></label><label>文档来源类型<select id="sourceType"></select></label><label>文档实际生成时间<input id="generatedAt" type="datetime-local" required step="1"></label><label>知识标题<input id="title" required maxlength="255"></label><label>知识类型<select id="knowledgeType"></select></label></div><label>原文文件（可选，支持文本）<input id="file" type="file" accept=".txt,.md,.csv,.log"></label><label>文档原文<textarea id="raw" required maxlength="100000"></textarea></label><button class="primary">上传并生成未激活知识</button></form></section>
 <section id="review" class="hide"><div class="bar"><h2>待审核候选</h2><button id="refreshReview">刷新</button></div><small>本项目所有来源产生的未激活候选（上传文档、群聊结论、反馈等）。负责人可「通过并激活」或「不通过并删除」；激活后 Wiki 同步发布，删除仅对未激活候选开放且不可恢复。</small><div id="reviewList"></div></section><section id="knowledge" class="hide"><div class="bar"><h2>知识内容</h2><button id="refreshKnowledge">刷新</button></div><small>每行一条知识。已激活项可「取消激活」，未激活项可「确认激活」「编辑」「删除」；已激活项不能直接编辑或删除，须先取消激活。默认独立激活，只有明确选中旧条目才在一次事务中停旧启新。</small><div id="knowledgeList"></div></section>
 <section id="documents" class="hide"><div class="bar"><h2>来源文档</h2><button id="refreshDocuments">刷新</button></div><small>一份文档可以对应多条知识。未知生成时间明确留空，不以入库时间补填。</small><div id="documentList"></div></section>
@@ -33,16 +123,18 @@ function options(id,values){el(id).replaceChildren();for(const [value,text] of O
 // 身份只经 X-User-Id 请求头传递，绝不写进 JSON body。
 async function init(){meta=await api('meta');const sel=el('user'),old=sel.value;sel.replaceChildren();for(const u of meta.demo_users||[]){const o=add(sel,'option',u.role_hint?u.label+' · '+u.role_hint:u.label);o.value=u.user_id}if([...sel.options].some(o=>o.value===old))sel.value=old;options('sourceType',meta.source_types);options('knowledgeType',meta.knowledge_types);el('knowledgeType').value='uncategorized';options('editType',meta.knowledge_types);await loadProjects()}
 async function loadProjects(){const d=await api('spaces');spaces=d.spaces;const old=project();el('project').replaceChildren();for(const s of spaces){const o=add(el('project'),'option',s.name);o.value=s.project_id||'general'}if(spaces.some(s=>(s.project_id||'general')===old))el('project').value=old;else if(spaces.length)el('project').options[0].selected=true;await changedProject()}
-async function changedProject(){session=crypto.randomUUID();el('messages').replaceChildren();el('feedbackList').replaceChildren();el('reviewList').replaceChildren();el('knowledgeList').replaceChildren();el('documentList').replaceChildren();el('memberList').replaceChildren();const sp=currentSpace();const kind=sp?.space_type==='team_public'?'团队公共空间（通用知识）':'项目空间';const n=selectedSpaceIds().length;el('role').textContent=spaces.length?`可读 ${spaces.length} 个空间 · 问答已选 ${n} 个 · 主空间${kind}：${owner()?'可编辑、确认激活与停用':'可阅读和提交候选'}`:'没有可读空间';el('memberForm').classList.toggle('hide',!owner());await showTab(tab)}
-async function showTab(key){tab=key;for(const n of document.querySelectorAll('body>section'))n.classList.toggle('hide',n.id!==key);if(!project())return;if(key==='knowledge')await loadKnowledge();if(key==='documents')await loadDocuments();if(key==='members')await loadMembers();if(key==='feedback')await loadFeedback();if(key==='review')await loadReview()}
+async function changedProject(){session=crypto.randomUUID();el('messages').replaceChildren();renderPending([]);renderEvidence({});el('feedbackList').replaceChildren();el('reviewList').replaceChildren();el('knowledgeList').replaceChildren();el('documentList').replaceChildren();el('memberList').replaceChildren();const sp=currentSpace();const kind=sp?.space_type==='team_public'?'团队公共空间（通用知识）':'项目空间';const n=selectedSpaceIds().length;el('role').textContent=spaces.length?`可读 ${spaces.length} 个空间 · 问答已选 ${n} 个 · 主空间${kind}：${owner()?'可编辑、确认激活与停用':'可阅读和提交候选'}`:'没有可读空间';el('memberForm').classList.toggle('hide',!owner());await showTab(tab)}
+async function showTab(key){tab=key;for(const n of document.querySelectorAll('body>section'))n.classList.toggle('hide',n.id!==key);for(const b of document.querySelectorAll('[data-tab]'))b.classList.toggle('active',b.dataset.tab===key);for(const rail of [el('inactiveRail'),el('evidenceRail')])rail.classList.toggle('hide',key!=='chat');if(!project())return;if(key==='knowledge')await loadKnowledge();if(key==='documents')await loadDocuments();if(key==='members')await loadMembers();if(key==='feedback')await loadFeedback();if(key==='review')await loadReview()}
 for(const b of document.querySelectorAll('[data-tab]'))b.onclick=handle(()=>showTab(b.dataset.tab));
 el('user').onchange=handle(async()=>{el('documentDialog').close();el('editDialog').close();await loadProjects()});el('project').onchange=handle(changedProject);
 el('file').onchange=handle(async()=>{const f=el('file').files[0];if(f){if(f.size>6000000)throw Error('文档过大，请控制在 200 万字符（约 6MB）内');el('raw').value=await f.text();if(!el('docName').value)el('docName').value=f.name}});
 el('uploadForm').onsubmit=handle(async()=>{if(!project())throw Error('请先选择项目');const d=await api('upload','POST',{project:project(),topic:el('title').value,source_name:el('docName').value,source_id:el('docId').value,source_type:el('sourceType').value,generated_at:el('generatedAt').value,knowledge_type:el('knowledgeType').value,content:el('raw').value});tell(d.duplicate?'来源已存在，未重复生成知识':`已保存来源 ${d.source_id}，生成 ${d.count} 条未激活知识`)});
-function renderPending(box,items){
- if(!items.length)return;
- const wrap=add(box,'section','');wrap.className='pending-wrap';
- add(wrap,'strong','关键词命中的未激活记录（仅供参考，不是现行依据）');
+function renderPending(items){
+ const box=el('inactiveList');box.replaceChildren();
+ if(!items.length){const empty=add(box,'p','提问后显示命中的未激活记录。');empty.className='muted';return}
+ const wrap=add(box,'section','');wrap.className='rail-section';
+ add(wrap,'strong','关键词命中的未激活记录');
+ add(wrap,'small','仅供参考，不是现行依据');
  const field=add(wrap,'select','');field.setAttribute('aria-label','筛选时间类型');
  field.add(new Option('按知识更新时间','updated_at'));field.add(new Option('按来源文档生成时间','document_generated_at'));
  function dateInput(label){const l=add(wrap,'label',label);const n=add(l,'input','');n.type='date';return n}
@@ -54,11 +146,25 @@ function renderPending(box,items){
  const pages=Math.max(1,Math.ceil(rows.length/20));page=Math.max(0,Math.min(page,pages-1));
  count.textContent='全部命中 '+items.length+' 条，当前筛选 '+rows.length+' 条'+(rows.length?' · 第 '+(page+1)+' / '+pages+' 页':'');
  list.replaceChildren();prev.disabled=page===0;next.disabled=page>=pages-1;
- for(const i of rows.slice(page*20,page*20+20)){const det=add(list,'details','');add(det,'summary',(i.replaced_by?'已被替换 → '+i.replaced_by:'待审核／未激活')+' · '+i.topic+' · '+(key==='updated_at'?'更新：':'文档生成：')+(i[key]||'未知'));add(det,'p',i.content);
- add(det,'small','命中词：'+i.matched_keywords.join('、')+'；文档生成时间：'+(i.document_generated_at||'未知')+'；知识更新时间：'+(i.updated_at||'未知'));
+ for(const i of rows.slice(page*20,page*20+20)){const det=add(list,'details','');det.className='rail-section';add(det,'summary',(i.replaced_by?'已被替换 → '+i.replaced_by:'待审核／未激活')+' · '+i.topic+' · '+(key==='updated_at'?'更新：':'文档生成：')+(i[key]||'未知'));add(det,'p',i.content);
+ add(det,'small','命中词：'+(i.matched_keywords||[]).join('、')+'；文档生成时间：'+(i.document_generated_at||'未知')+'；知识更新时间：'+(i.updated_at||'未知'));
  if(i.source_id){const btn=add(det,'button','查看来源文档');btn.onclick=handle(()=>openDocument(i.source_id))}}
  }
  for(const input of [field,start,end])input.onchange=()=>{page=0;draw()};reset.onclick=()=>{start.value=end.value='';page=0;draw()};prev.onclick=()=>{page--;draw()};next.onclick=()=>{page++;draw()};draw();
+}
+function renderEvidence(d){
+ const box=el('evidenceList');box.replaceChildren();
+ const items=d.evidence||[];
+ const summary=add(box,'p',items.length+' 条已激活依据'+(d.backend?' · '+d.backend:''));summary.className='muted';
+ if(d.clarify_reason){const note=add(box,'section','本次未直接回答：'+d.clarify_reason);note.className='rail-section inactive'}
+ if(!items.length){const empty=add(box,'p','提问后显示本次回答引用的已激活依据。');empty.className='muted';return}
+ for(const item of items){
+  const card=add(box,'article','');card.className='rail-section evidence-item';
+  add(card,'strong',(item.topic||'知识依据')+' · '+(item.id||''));
+  add(card,'p',item.content||'');
+  add(card,'small','知识更新时间：'+(item.updated_at||'未知')+'；文档生成时间：'+(item.document_generated_at||'未知'));
+  if(item.source_id){const btn=add(card,'button','查看来源文档');btn.onclick=handle(()=>openDocument(item.source_id))}
+ }
 }
 let chosenMeeting=null,chosenResume=null;
 function showMeetingChoices(d,thread){
@@ -80,7 +186,7 @@ function showMeetingChoices(d,thread){
  }}
  dialog.showModal()
 }
-el('askForm').onsubmit=handle(async()=>{const thread=session,choice=chosenMeeting,resume=chosenResume;chosenMeeting=null;chosenResume=null;const q=el('question').value.trim();if(!q)return;const messages=el('messages');const box=add(messages,'article','');add(box,'strong',q);const reply=add(box,'p','正在查询…');const ids=selectedSpaceIds();if(!ids.length)throw Error('请至少选择一个查询空间');const payload={question:choice?.value||q,session_id:thread,space_id:ids[0],space_ids:ids};if(resume)payload.resume=resume;const d=await api('chat','POST',payload);if(thread!==session)return;reply.textContent=d.reply;showMeetingChoices(d,thread);attachFeedback(box,d,q);add(box,'small',d.backend+(d.clarify_reason?' · 需要澄清':''));for(const item of d.evidence||[]){const details=add(box,'details','');add(details,'summary',(item.id||'')+' · '+(item.topic||''));add(details,'p',item.content||'');add(details,'small','知识更新时间：'+(item.updated_at||'未知')+'；文档生成时间：'+(item.document_generated_at||'未知'));if(item.source_id){const b=add(details,'button','查看来源文档');b.onclick=handle(()=>openDocument(item.source_id))}}renderPending(box,d.pending_related||[]);el('question').value='';messages.scrollTop=messages.scrollHeight});
+el('askForm').onsubmit=handle(async()=>{const thread=session,choice=chosenMeeting,resume=chosenResume;chosenMeeting=null;chosenResume=null;const q=el('question').value.trim();if(!q)return;el('inactiveList').replaceChildren();el('evidenceList').replaceChildren();const messages=el('messages');const box=add(messages,'article','');add(box,'strong',q);const reply=add(box,'p','正在查询…');const ids=selectedSpaceIds();if(!ids.length)throw Error('请至少选择一个查询空间');const payload={question:choice?.value||q,session_id:thread,space_id:ids[0],space_ids:ids};if(resume)payload.resume=resume;const d=await api('chat','POST',payload);if(thread!==session)return;reply.textContent=d.reply;showMeetingChoices(d,thread);attachFeedback(box,d,q);add(box,'small',d.backend+(d.clarify_reason?' · 需要澄清':''));renderEvidence(d);renderPending(d.pending_related||[]);add(box,'small','证据 '+((d.evidence||[]).length)+' 条已放入右侧轨道');el('question').value='';messages.scrollTop=messages.scrollHeight});
 // 激活/取消激活：直接提交，后台编译校验后同事务切换状态与发布指针。
 // 处理中按钮禁用并显示“正在更新 Wiki…”；失败一律提示状态未改变。
 async function runWikiAction(id,active,replaceId,btn,refresh){

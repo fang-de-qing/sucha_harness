@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 760" role="img" aria-labelledby="title desc">
+  <title id="title">多项目团队知识问答工作台 · 整体架构</title>
+  <desc id="desc">四层主线：知识层、编排层、协作层与验证层，把高频更新的文档做成可追溯知识，再由有边界的流程决定怎么答、答完能查账。</desc>
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .title { font: 700 28px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #0f172a; }
+      .sub { font: 400 15px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #475569; }
+      .lane-t { font: 700 18px "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .lane-s { font: 400 13px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #475569; }
+      .card-t { font: 700 16px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #0f172a; }
+      .card-b { font: 400 13.5px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #334155; }
+      .pill { font: 600 12px "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .arrow { stroke: #64748b; stroke-width: 2; fill: none; marker-end: url(#arr); }
+      .dash { stroke: #6366f1; stroke-width: 2; stroke-dasharray: 6 5; fill: none; marker-end: url(#arr-b); }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#6366f1"/>
+    </marker>
+  </defs>
+
+  <rect width="1400" height="760" class="bg"/>
+  <text x="48" y="52" class="title">多项目团队知识问答工作台 · 整体架构</text>
+  <text x="48" y="78" class="sub">一句话：先把常变的资料做成可追溯知识，再让有边界的流程决定怎么答、答完能查账。</text>
+
+  <!-- Lane 1: 知识层 -->
+  <rect x="48" y="104" width="1304" height="138" rx="16" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.5"/>
+  <text x="72" y="140" class="lane-t" fill="#3730a3">1. 知识层</text>
+  <text x="72" y="164" class="lane-s">三层 Wiki · 增量编译</text>
+  <text x="72" y="184" class="lane-s">不建向量库，只编变化块</text>
+
+  <rect x="270" y="120" width="320" height="106" rx="12" fill="#ffffff" stroke="#c7d2fe"/>
+  <text x="290" y="150" class="card-t">RS 来源切片层</text>
+  <text x="290" y="174" class="card-b">文档切成带 ID 和原文锚点的小块</text>
+  <text x="290" y="196" class="card-b">未激活切片与正式问答严格隔离</text>
+
+  <path d="M 594 173 L 626 173" class="arrow"/>
+
+  <rect x="630" y="120" width="320" height="106" rx="12" fill="#ffffff" stroke="#c7d2fe"/>
+  <text x="650" y="150" class="card-t">增量编译与发布层</text>
+  <text x="650" y="174" class="card-b">只把变动切片送模型，未变切片复用</text>
+  <text x="650" y="196" class="card-b">MySQL 事务切换发布指针，失败不切版</text>
+
+  <path d="M 954 173 L 986 173" class="arrow"/>
+
+  <rect x="990" y="120" width="340" height="106" rx="12" fill="#ffffff" stroke="#c7d2fe"/>
+  <text x="1010" y="150" class="card-t">读取与可视化层</text>
+  <text x="1010" y="174" class="card-b">按授权空间读取已发布 Wiki 与证据锚点</text>
+  <text x="1010" y="196" class="card-b">可全览待激活分块，但可见不等于生效</text>
+
+  <!-- Lane 2: 编排层 -->
+  <rect x="48" y="258" width="1304" height="146" rx="16" fill="#f0f9ff" stroke="#bae6fd" stroke-width="1.5"/>
+  <text x="72" y="294" class="lane-t" fill="#0369a1">2. 编排层</text>
+  <text x="72" y="318" class="lane-s">手写主控 Loop</text>
+  <text x="72" y="338" class="lane-s">规则带路，权限代码把关</text>
+
+  <rect x="270" y="276" width="192" height="110" rx="12" fill="#ffffff" stroke="#bae6fd"/>
+  <text x="288" y="306" class="card-t">① 入口分流</text>
+  <text x="288" y="330" class="card-b">注入用户身份与空间</text>
+  <text x="288" y="352" class="card-b">还原“那乙呢”等短问</text>
+
+  <path d="M 466 331 L 486 331" class="arrow"/>
+
+  <rect x="490" y="276" width="192" height="110" rx="12" fill="#ffffff" stroke="#bae6fd"/>
+  <text x="508" y="306" class="card-t">② 规划选技能</text>
+  <text x="508" y="330" class="card-b">从 4 个 Skill 选方法</text>
+  <text x="508" y="352" class="card-b">最多重查 2 轮</text>
+
+  <path d="M 686 331 L 706 331" class="arrow"/>
+
+  <rect x="710" y="276" width="192" height="110" rx="12" fill="#ffffff" stroke="#bae6fd"/>
+  <text x="728" y="306" class="card-t">③ 受控执行</text>
+  <text x="728" y="330" class="card-b">工具白名单 + 参数校验</text>
+  <text x="728" y="352" class="card-b">必要时委派 Reader</text>
+
+  <path d="M 906 331 L 926 331" class="arrow"/>
+
+  <rect x="930" y="276" width="200" height="110" rx="12" fill="#fff1f2" stroke="#fda4af" stroke-width="1.5"/>
+  <text x="948" y="306" class="card-t">④ 治理硬闸</text>
+  <text x="948" y="330" class="card-b">核对口径、单位与期间</text>
+  <text x="948" y="352" class="card-b">缺项问具体，冲突列双方</text>
+
+  <path d="M 1134 331 L 1154 331" class="arrow"/>
+
+  <rect x="1158" y="276" width="172" height="110" rx="12" fill="#ffffff" stroke="#bae6fd"/>
+  <text x="1174" y="306" class="card-t">⑤ 校验成文</text>
+  <text x="1174" y="330" class="card-b">只转述已核过的证据</text>
+  <text x="1174" y="352" class="card-b">越界或矛盾即拦截</text>
+
+  <!-- Lane 3: 协作层 -->
+  <rect x="48" y="420" width="1304" height="134" rx="16" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.5"/>
+  <text x="72" y="456" class="lane-t" fill="#047857">3. 协作层</text>
+  <text x="72" y="480" class="lane-s">受限子 Agent 补读</text>
+  <text x="72" y="500" class="lane-s">不换源、不下结论</text>
+
+  <rect x="270" y="438" width="320" height="98" rx="12" fill="#ffffff" stroke="#a7f3d0"/>
+  <text x="290" y="468" class="card-t">结构化委派单</text>
+  <text x="290" y="492" class="card-b">仅长文或缺项时触发，短文主控自读</text>
+  <text x="290" y="514" class="card-b">限定 source_id、游标与字数预算</text>
+
+  <path d="M 594 487 L 626 487" class="arrow"/>
+
+  <rect x="630" y="438" width="320" height="98" rx="12" fill="#ffffff" stroke="#a7f3d0"/>
+  <text x="650" y="468" class="card-t">按游标补读原句</text>
+  <text x="650" y="492" class="card-b">只读授权来源下一页（steps &lt; 3）</text>
+  <text x="650" y="514" class="card-b">交回原句、block_id 与停止原因</text>
+
+  <path d="M 954 487 L 986 487" class="arrow"/>
+
+  <rect x="990" y="438" width="340" height="98" rx="12" fill="#ffffff" stroke="#a7f3d0"/>
+  <text x="1010" y="468" class="card-t">主控核验并回</text>
+  <text x="1010" y="492" class="card-b">逐条校验原文锚点后再并入证据池</text>
+  <text x="1010" y="514" class="card-b">每次问答自动留档完整 Trace</text>
+
+  <path d="M 806 386 L 806 434" class="dash"/>
+
+  <!-- Lane 4: 验证层 -->
+  <rect x="48" y="570" width="1304" height="154" rx="16" fill="#fffbeb" stroke="#fde68a" stroke-width="1.5"/>
+  <text x="72" y="606" class="lane-t" fill="#b45309">4. 验证层</text>
+  <text x="72" y="630" class="lane-s">可复算、可回看</text>
+  <text x="72" y="650" class="lane-s">同模型配对对照</text>
+
+  <rect x="270" y="588" width="330" height="118" rx="12" fill="#ffffff" stroke="#fde68a"/>
+  <text x="290" y="616" class="card-t">飞行记录仪（Trace）</text>
+  <text x="290" y="640" class="card-b">记录提问、命中证据、工具次数与停机原因</text>
+  <text x="290" y="662" class="card-b">绑定运行指纹，支持离线复算与排查</text>
+  <text x="290" y="684" class="pill" fill="#b45309">Trace 审计 8/8 · 全程可回放</text>
+
+  <rect x="620" y="588" width="340" height="118" rx="12" fill="#ffffff" stroke="#fde68a"/>
+  <text x="640" y="616" class="card-t">同模型配对实测（qwen-flash）</text>
+  <text x="640" y="640" class="card-b">6 类场景 × 4 次，任务达标 24/24（直答 23/24）</text>
+  <text x="640" y="662" class="card-b">Token −50.1% · 模型调用 −57.1% · P95 −54.0%</text>
+  <text x="640" y="684" class="pill" fill="#047857">注：基于固定夹具与真实模型，非线上高并发压测</text>
+
+  <rect x="980" y="588" width="350" height="118" rx="12" fill="#ffffff" stroke="#fde68a"/>
+  <text x="1000" y="616" class="card-t">核心技术栈与回归门禁</text>
+  <text x="1000" y="640" class="card-b">Python 3.12 · FastAPI · Pydantic · MySQL</text>
+  <text x="1000" y="662" class="card-b">自研三层 Wiki · Skill + Multi-Agent · Trace</text>
+  <text x="1000" y="684" class="pill" fill="#0369a1">核心 21/21 · 专项 67 项 · 门禁 14 项</text>
+</svg>

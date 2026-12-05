@@ -1,2 +1,19 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>可插拔 Agent Harness · 架构手记</title><style>*{box-sizing:border-box}body{margin:0;background:#fff;color:#384152;font:15px system-ui}nav{display:flex;align-items:center;gap:18px;padding:12px 3%;border-bottom:1px solid #eee}button,a{font:inherit;color:#54417a;cursor:pointer}button{background:#f6f2ff;border:1px solid #d9cee8;border-radius:7px;padding:5px 12px}main{overflow:auto}img{display:block;width:100%;max-width:1750px;margin:auto}main.large img{width:1600px;max-width:none}@media print{nav{display:none}img,main.large img{width:100%}}</style><nav aria-label="图纸工具"><strong>架构手记 / 方案图</strong><button type="button" aria-pressed="false" onclick="let v=document.querySelector('main').classList.toggle('large');this.setAttribute('aria-pressed',v);this.textContent=v?'适应宽度':'放大阅读'">放大阅读</button><a href="agent-harness.svg">查看 SVG 原图</a><a href="wiki-layers.html">切换到三层 Wiki 图</a></nav><main><img src="agent-harness.svg" alt="可插拔 Harness 架构方案：主控、技能目录、可选阅读 Worker、受控工具，以及会议查询实例。"></main></html>
-
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>可插拔 Agent Harness · 架构手记</title><style>
+:root{color-scheme:dark;--bg:#0a0f1d;--surface:#141e33;--ink:#e9eef8;--soft:#b7c4dc;--muted:#8e9db8;--line:#2b3956;--brand:#6c7cff;--brand2:#8f9bff;--teal:#4fd8c2}
+*{box-sizing:border-box}
+html{min-height:100%;background:#090d19}
+body{margin:0;min-height:100vh;color:var(--ink);font:16px/1.65 "Space Grotesk","Noto Sans SC","Source Han Sans SC",sans-serif;background:radial-gradient(circle at 10% 0%,rgba(108,124,255,.16),transparent 34%),linear-gradient(180deg,#0d1426,#090d19)}
+nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:16px 4%;border-bottom:1px solid var(--line);background:rgba(13,20,38,.86)}
+nav strong{font-weight:500;color:#fff;letter-spacing:.02em}
+button,a{font:inherit;color:var(--soft);text-decoration:none}
+button{padding:9px 14px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:rgba(26,39,64,.86);cursor:pointer}
+button:hover,a:hover{border-color:var(--brand2);color:#fff}
+a{padding:9px 12px;border:1px solid transparent;border-radius:10px}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+main{overflow:auto;padding:24px 4% 48px}
+main img{display:block;width:100%;max-width:1750px;margin:auto;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+main.large img{width:1600px;max-width:none}
+@media(max-width:640px){nav{gap:8px;padding:12px}main{padding:14px 12px 32px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{nav{display:none}main img,main.large img{width:100%;border:0}}
+</style><nav aria-label="图纸工具"><strong>架构手记 / 方案图</strong><button type="button" aria-pressed="false" onclick="let v=document.querySelector('main').classList.toggle('large');this.setAttribute('aria-pressed',v);this.textContent=v?'适应宽度':'放大阅读'">放大阅读</button><a href="/">返回工作台</a><a href="agent-harness.svg">查看 SVG 原图</a><a href="wiki-layers.html">切换到三层 Wiki 图</a></nav><main><img src="agent-harness.svg" alt="可插拔 Harness 架构方案：主控、技能目录、可选阅读 Worker、受控工具，以及会议查询实例。"></main></html>
