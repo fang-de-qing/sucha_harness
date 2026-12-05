@@ -49,7 +49,7 @@
 
 更新一条预算，不必把整个空间重新送给模型：编译以变化切片为单位，查询读取已发布版本。
 
-![三层 Wiki 架构图](web/wiki-layers.png)
+<img src="web/wiki-layers.png" width="100%" alt="三层 Wiki 架构图">
 
 [放大架构图](web/wiki-layers.html) · [Wiki 阅读与关联视图](docs/架构/Wiki阅读与关联视图.md)
 
@@ -63,7 +63,7 @@
 
 通用的是“规划、执行、核验、续问”这套流程；业务方法由注册的 Skill 提供，权限和证据标准仍由后端执行。
 
-![可插拔 Harness 总体架构图](web/agent-harness.png)
+<img src="web/agent-harness.png" width="100%" alt="可插拔 Harness 总体架构图">
 
 [放大架构图](web/agent-harness.html) · [主控实现](app/agent/harness/control.py) · [技能注册表](app/agent/harness/skills/catalog.py)
 
