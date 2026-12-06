@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sucha · 团队知识问答 Harness 演示</title>
+<style>
+:root{font:15px/1.65 "Microsoft YaHei","PingFang SC",system-ui,sans-serif;color:#e9eef8;background:#090d19;--bg:#0a0f1d;--surface:#141e33;--surface2:#1a2740;--ink:#e9eef8;--soft:#b7c4dc;--muted:#8e9db8;--line:#2b3956;--brand:#6c7cff;--brand2:#8f9bff;--teal:#4fd8c2;--amber:#f0b75c;--red:#ff7b7b;--green:#57d3a1}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:22px;background:radial-gradient(circle at 10% 0%,rgba(108,124,255,.16),transparent 34%),radial-gradient(circle at 92% 8%,rgba(79,216,194,.10),transparent 32%),var(--bg);color:var(--ink)}
+.wrap{max-width:1280px;margin:0 auto}
+header{padding:20px 24px;border:1px solid var(--line);border-radius:16px;background:var(--surface);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+header h1{font-size:24px;margin:0;color:#fff}
+header p{margin:6px 0 0;color:var(--soft);font-size:13px}
+.badge{display:inline-block;padding:4px 10px;border-radius:999px;background:rgba(87,211,161,.14);color:var(--green);font-size:12px;margin-left:8px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+nav button{padding:11px 18px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--soft);cursor:pointer;font:inherit;min-height:44px}
+nav button:hover{border-color:var(--brand2)}
+nav button.active{background:var(--brand);border-color:var(--brand2);color:#fff}
+.lede{color:var(--muted);font-size:13px;margin:0 0 18px}
+.card{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:20px;margin:14px 0}
+h2{font-size:19px;margin:0 0 6px;color:#fff}
+h3{font-size:15px;margin:0 0 8px;color:#fff}
+p{margin:8px 0}
+.small{color:var(--muted);font-size:13px}
+.flow{display:grid;grid-template-columns:minmax(240px,1fr) minmax(360px,1.5fr) minmax(240px,1fr);gap:14px;align-items:start}
+@media(max-width:1000px){.flow{grid-template-columns:1fr}}
+.rail{border:1px solid var(--line);border-radius:12px;background:var(--surface2);padding:16px}
+.kicker{display:block;font-size:11px;letter-spacing:.12em;color:var(--teal);margin-bottom:4px}
+.rail h2{font-size:16px}
+.rail p{font-size:12px;color:var(--muted);margin:5px 0 12px}
+.item{border-left:3px solid var(--teal);background:rgba(11,18,32,.55);border-radius:8px;padding:10px 12px;margin:8px 0}
+.item.pending{border-left-color:var(--amber)}
+.item b{font-size:13px;display:block}
+.item span{font-size:12px;color:var(--muted);display:block;margin-top:3px}
+.qa{border:1px solid var(--line);border-radius:12px;background:var(--surface2);padding:18px}
+.qa .q{display:flex;gap:10px;align-items:center;margin-bottom:14px}
+.qa .q b{color:var(--brand2);white-space:nowrap}
+input{flex:1;padding:10px 12px;border:1px solid var(--line);border-radius:9px;background:#0b1220;color:var(--ink);font:inherit;min-height:42px}
+button.go{padding:10px 18px;border:1px solid var(--brand2);border-radius:9px;background:var(--brand);color:#fff;cursor:pointer;font:inherit;white-space:nowrap}
+.answer{border-left:3px solid var(--teal);background:rgba(79,216,194,.07);border-radius:8px;padding:14px;margin-top:12px;min-height:88px}
+.answer .err{border-left-color:var(--red);background:rgba(255,123,123,.08)}
+.tag{display:inline-block;font-size:11px;padding:2px 8px;border-radius:999px;background:rgba(87,211,161,.14);color:var(--green)}
+.tag.warn{background:rgba(240,183,92,.15);color:var(--amber)}
+.tag.bad{background:rgba(255,123,123,.15);color:var(--red)}
+.notice{font-size:12px;color:var(--muted);margin-top:10px;border-top:1px solid var(--line);padding-top:10px}
+.steps{display:flex;flex-direction:column;gap:8px}
+.step{display:flex;gap:12px;align-items:flex-start;padding:11px 13px;border:1px solid var(--line);border-radius:9px;background:rgba(11,18,32,.5)}
+.step .n{width:26px;height:26px;flex:none;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-size:12px}
+.step.done .n{background:var(--green)}
+.step b{font-size:13px}
+.step p{font-size:12px;color:var(--soft);margin:3px 0 0}
+.step .who{font-size:11px;color:var(--amber)}
+.ctl{display:flex;gap:8px;align-items:center;margin-bottom:14px;flex-wrap:wrap}
+.ctl button{padding:9px 14px;border:1px solid var(--line);border-radius:9px;background:var(--surface2);color:var(--soft);cursor:pointer;font:inherit}
+.ctl button:hover{border-color:var(--brand2)}
+.ctl button.primary{background:var(--brand);border-color:var(--brand2);color:#fff}
+.big{font-size:26px;color:var(--teal);font-weight:500}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.metric{border:1px solid var(--line);border-radius:12px;background:var(--surface2);padding:16px}
+.metric .v{font-size:23px;color:var(--teal)}
+.metric .l{font-size:12px;color:var(--muted);margin-top:4px}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:10px}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left}
+th{background:var(--surface2);color:var(--soft)}
+code{background:#0b1220;border:1px solid var(--line);border-radius:5px;padding:1px 6px;font-size:12px;color:var(--teal)}
+.hide{display:none}
+footer{color:var(--muted);font-size:12px;text-align:center;margin:24px 0 6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div><h1>Sucha <span class="badge">团队知识问答 Harness</span></h1><p>三层 Wiki + 受约束 Agent Harness · 最小闭环演示（离线自包含，无需后端）</p></div>
+<div class="small">来源：本地实测 <code>runs/</code> · 与 2–3 分钟演示视频口径一致</div>
+</header>
+
+<nav>
+<button class="active" data-s="qa">1 · 三栏问答</button>
+<button data-s="perm">2 · 权限硬闸</button>
+<button data-s="loop">3 · 更新闭环</button>
+<button data-s="trace">4 · Trace 与评测</button>
+</nav>
+<p class="lede" id="lede">点场景切换。所有数字来自真实运行记录；未激活信息「可见 ≠ 生效」。</p>
+
+<section id="s-qa">
+<div class="flow">
+<div class="rail"><span class="kicker">Inactive only</span><h2>未激活信息</h2><p>关键词命中，仅供参考，不是现行依据</p>
+<div class="item pending"><b>甲项目预算调整建议 · 842 万</b><span>来源：成员反馈 · 待负责人确认</span></div>
+<div class="item pending"><b>8 月 29 日预算评审会纪要</b><span>来源：会议记录 · 未激活</span></div>
+<div class="item pending"><b>乙项目投放策略草案</b><span>来源：项目方案 · 未激活</span></div>
+<div class="notice">命中 <b>139</b> 条未激活记录（实测当前库），只在此栏展示，不进入正式问答。</div>
+</div>
+<div class="qa"><h2>正式问答</h2><p class="small">只采信已激活知识</p>
+<div class="q"><b>问</b><input id="q1" value="甲项目2026年度投放预算是多少？"><button class="go" id="ask1">发送</button></div>
+<div class="answer" id="a1">点击「发送」查看回答。</div>
+</div>
+<div class="rail"><span class="kicker">Evidence rail</span><h2>证据轨道</h2><p>本次回答引用的已激活依据</p>
+<div id="ev1"><p class="small">等待提问…</p></div>
+</div>
+</div>
+</section>
+
+<section id="s-perm" class="hide">
+<div class="card"><h2>权限硬隔离：越权不是靠提示词求模型别乱说</h2>
+<p class="small">服务端注入身份并逐空间校验。切换身份、切换空间后再提问。</p>
+<div class="ctl">
+<label>演示身份 <select id="uid"><option value="u_chen">u_chen（甲项目负责人）</option><option value="u_wang">u_wang（乙项目负责人）</option></select></label>
+<label>查询空间 <select id="sp"><option value="space_jia">甲项目 space_jia</option><option value="space_yi">乙项目 space_yi</option></select></label>
+<button class="primary" id="ask2">发送同一问题</button>
+</div>
+<div class="answer" id="a2">当前：u_chen / 甲项目。点「发送同一问题」看正常回答；把身份或空间换一个再点，看拦截。</div>
+<div class="notice">拦截由后端返回 <code>403</code>，模型没有机会看到越权内容；跨项目问题会提示切换空间，不自动拆答。</div>
+</div>
+</section>
+
+<section id="s-loop" class="hide">
+<div class="card"><h2>知识更新闭环：一条预算改动如何安全落地</h2>
+<p class="small">这是历史实测批次（与目标库 180 万不同）：激活前 731 万 → 激活后 842 万，两者都来自真实运行记录。</p>
+<div class="ctl"><button class="primary" id="play">▶ 播放五步闭环</button><button id="reset">重置</button><span class="small" id="loopstat">当前：现行口径 731 万</span></div>
+<div class="steps" id="steps">
+<div class="step"><div class="n">1</div><div><b>负责人激活基线知识</b><p>问甲项目预算 → 系统答 <b>731 万元</b>，附原文出处；乙项目 956 万。谁问都一样。</p></div></div>
+<div class="step"><div class="n">2</div><div><b>成员提交反馈：预算已调整为 842 万</b><p>系统只登记待审核候选，<span class="who">普通成员无权改正式知识</span>；此时再问仍答 731 万。</p></div></div>
+<div class="step"><div class="n">3</div><div><b>负责人核对并确认停旧启新</b><p>校验分块与原文锚点，MySQL 事务原子切换发布指针。</p></div></div>
+<div class="step"><div class="n">4</div><div><b>增量编译：只重编变化的一块</b><p><b>1 次模型调用，902 ms</b>；取消激活为 0 次调用，不重切块、不重算向量。</p></div></div>
+<div class="step"><div class="n">5</div><div><b>原成员一键回归</b><p>再问同一问题 → 答 <b>842 万元</b>，旧版 731 万自动退出；乙项目仍 956 万。</p></div></div>
+</div>
+</div>
+</section>
+
+<section id="s-trace" class="hide">
+<div class="card"><h2>Trace：每次问答的「飞行记录仪」</h2>
+<p class="small">支持离线复算，回答里的每个结论都能追到证据与运行指纹。</p>
+<table>
+<tr><th>字段</th><th>示例值</th><th>用途</th></tr>
+<tr><td>trace_id</td><td><code>tr_7f0c…</code></td><td>唯一定位一次问答</td></tr>
+<tr><td>身份 / 空间</td><td><code>u_chen</code> / <code>space_jia</code></td><td>证明权限校验路径</td></tr>
+<tr><td>命中证据</td><td><code>[V-37f0c97f]</code></td><td>回答可溯源</td></tr>
+<tr><td>调用与 Token</td><td>2 处 LLM · 236.33 平均 Token</td><td>成本可量化</td></tr>
+<tr><td>停止原因</td><td>answer_ok / budget_exhausted</td><td>有界循环留痕</td></tr>
+</table>
+</div>
+<div class="card"><h2>同模型配对评测（24 段边界问题）</h2>
+<div class="metrics">
+<div class="metric"><div class="v">24/24</div><div class="l">任务达标（直答基线 23/24）</div></div>
+<div class="metric"><div class="v">−50.1%</div><div class="l">总 Token 消耗</div></div>
+<div class="metric"><div class="v">−57.1%</div><div class="l">模型调用次数</div></div>
+<div class="metric"><div class="v">−54.0%</div><div class="l">P95 时延</div></div>
+</div>
+<p class="notice">同一模型 qwen-flash 配对对照，差异来自 Harness 编排，不是换更大模型。</p>
+</div>
+</section>
+
+<footer>本页为离线演示，数据取自项目实测记录 · 完整方案与复现见仓库 README 与项目手册</footer>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('active',x===b));
+  ['qa','perm','loop','trace'].forEach(k=>$('s-'+k).classList.toggle('hide',k!==b.dataset.s));
+  $('lede').textContent={qa:'点「发送」看回答与证据；未激活信息只在左栏展示。',perm:'切换身份或空间，观察服务端硬闸。',loop:'点「播放五步闭环」，看知识更新前后答案如何变化。',trace:'Trace 让每个结论可复算；评测证明优化来自编排。'}[b.dataset.s];
+});
+$('ask1').onclick=()=>{
+  $('a1').innerHTML='<b>甲项目2026年度投放预算为180万元。</b> <span class="tag">[V-37f0c97f]</span><div class="small" style="margin-top:8px">模型只转述已激活证据；引用编号可跳原文。左栏 139 条未激活参考未参与成文。</div>';
+  $('ev1').innerHTML='<div class="item"><b>[V-37f0c97f] 甲项目预算规则</b><span>状态：已激活 · 类型：规则制度 · 来源：知识内容表</span></div><div class="notice">本次命中 1 条正式证据，0 条未激活参与。</div>';
+};
+$('ask2').onclick=()=>{
+  const u=$('uid').value,s=$('sp').value;
+  if(s==='space_yi'||u==='u_wang'){
+    $('a2').innerHTML='<span class="tag bad">403 / 需切换空间</span><div style="margin-top:8px">当前身份无权读取该空间，请求在服务端被拦截。模型未看到任何越权内容，因此不存在「说漏嘴」的可能。</div>';
+  }else{
+    $('a2').innerHTML='<b>甲项目2026年度投放预算为180万元。</b> <span class="tag">[V-37f0c97f]</span><div class="small" style="margin-top:8px">身份 u_chen 可读甲空间，正常引用已激活证据。</div>';
+  }
+};
+let timer=null;
+function resetLoop(){clearInterval(timer);timer=null;[...$('steps').children].forEach(s=>s.classList.remove('done'));$('loopstat').textContent='当前：现行口径 731 万';}
+$('reset').onclick=resetLoop;
+$('play').onclick=()=>{
+  resetLoop();const ss=[...$('steps').children];let i=0;
+  const tick=()=>{if(i<ss.length){ss[i].classList.add('done');if(i===0)$('loopstat').textContent='激活前：731 万';if(i===1)$('loopstat').textContent='反馈已登记，仍答 731 万（可见≠生效）';if(i===2)$('loopstat').textContent='负责人确认，事务切换';if(i===3)$('loopstat').textContent='只重编 1 块 · 902ms · 1 次调用';if(i===4)$('loopstat').textContent='回归通过：现行口径 842 万';i++;}else clearInterval(timer);};
+  tick();timer=setInterval(tick,900);
+};
+</script>
+</body>
+</html>
