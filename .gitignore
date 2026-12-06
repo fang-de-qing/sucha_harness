@@ -30,3 +30,7 @@ runs/traces/
 
 # 派生主题整理稿可能含项目资料
 data/wiki/
+
+# 本地临时目录与运行日志，不进版本库
+.tmp_edge_*/
+runs/*.log
