@@ -34,7 +34,7 @@
 
   <rect x="270" y="120" width="320" height="106" rx="12" fill="#ffffff" stroke="#c7d2fe"/>
   <text x="290" y="150" class="card-t">RS 来源切片层</text>
-  <text x="290" y="174" class="card-b">文档切成带 ID 和原文锚点的小块</text>
+  <text x="290" y="174" class="card-b">文档切成带编号和原文位置的小块</text>
   <text x="290" y="196" class="card-b">未激活切片与正式问答严格隔离</text>
 
   <path d="M 594 173 L 626 173" class="arrow"/>
@@ -48,7 +48,7 @@
 
   <rect x="990" y="120" width="340" height="106" rx="12" fill="#ffffff" stroke="#c7d2fe"/>
   <text x="1010" y="150" class="card-t">读取与可视化层</text>
-  <text x="1010" y="174" class="card-b">按授权空间读取已发布 Wiki 与证据锚点</text>
+  <text x="1010" y="174" class="card-b">按授权空间读取已发布 Wiki 与原文出处</text>
   <text x="1010" y="196" class="card-b">可全览待激活分块，但可见不等于生效</text>
 
   <!-- Lane 2: 编排层 -->
@@ -59,8 +59,9 @@
 
   <rect x="270" y="276" width="192" height="110" rx="12" fill="#ffffff" stroke="#bae6fd"/>
   <text x="288" y="306" class="card-t">① 入口分流</text>
-  <text x="288" y="330" class="card-b">注入用户身份与空间</text>
-  <text x="288" y="352" class="card-b">还原“那乙呢”等短问</text>
+  <text x="288" y="328" class="card-b">注入用户身份与空间</text>
+  <text x="288" y="350" class="card-b">及管理后的上下文信息</text>
+  <text x="288" y="372" class="card-b">还原“那乙呢”等短问</text>
 
   <path d="M 466 331 L 486 331" class="arrow"/>
 
@@ -99,21 +100,21 @@
   <rect x="270" y="438" width="320" height="98" rx="12" fill="#ffffff" stroke="#a7f3d0"/>
   <text x="290" y="468" class="card-t">结构化委派单</text>
   <text x="290" y="492" class="card-b">仅长文或缺项时触发，短文主控自读</text>
-  <text x="290" y="514" class="card-b">限定 source_id、游标与字数预算</text>
+  <text x="290" y="514" class="card-b">限定来源范围、页数与字数上限</text>
 
   <path d="M 594 487 L 626 487" class="arrow"/>
 
   <rect x="630" y="438" width="320" height="98" rx="12" fill="#ffffff" stroke="#a7f3d0"/>
-  <text x="650" y="468" class="card-t">按游标补读原句</text>
+  <text x="650" y="468" class="card-t">按页补读原句</text>
   <text x="650" y="492" class="card-b">只读授权来源下一页（steps &lt; 3）</text>
-  <text x="650" y="514" class="card-b">交回原句、block_id 与停止原因</text>
+  <text x="650" y="514" class="card-b">交回原句、出处编号与停止原因</text>
 
   <path d="M 954 487 L 986 487" class="arrow"/>
 
   <rect x="990" y="438" width="340" height="98" rx="12" fill="#ffffff" stroke="#a7f3d0"/>
-  <text x="1010" y="468" class="card-t">主控核验并回</text>
-  <text x="1010" y="492" class="card-b">逐条校验原文锚点后再并入证据池</text>
-  <text x="1010" y="514" class="card-b">每次问答自动留档完整 Trace</text>
+  <text x="1010" y="468" class="card-t">主控核验后合并</text>
+  <text x="1010" y="492" class="card-b">逐条核对原文出处后再并入证据</text>
+  <text x="1010" y="514" class="card-b">每次问答自动留档完整记录</text>
 
   <path d="M 806 386 L 806 434" class="dash"/>
 
@@ -124,7 +125,7 @@
   <text x="72" y="650" class="lane-s">同模型配对对照</text>
 
   <rect x="270" y="588" width="330" height="118" rx="12" fill="#ffffff" stroke="#fde68a"/>
-  <text x="290" y="616" class="card-t">飞行记录仪（Trace）</text>
+  <text x="290" y="616" class="card-t">跟踪节点并记录（Trace）</text>
   <text x="290" y="640" class="card-b">记录提问、命中证据、工具次数与停机原因</text>
   <text x="290" y="662" class="card-b">绑定运行指纹，支持离线复算与排查</text>
   <text x="290" y="684" class="pill" fill="#b45309">Trace 审计 8/8 · 全程可回放</text>
@@ -136,8 +137,8 @@
   <text x="640" y="684" class="pill" fill="#047857">注：基于固定夹具与真实模型，非线上高并发压测</text>
 
   <rect x="980" y="588" width="350" height="118" rx="12" fill="#ffffff" stroke="#fde68a"/>
-  <text x="1000" y="616" class="card-t">核心技术栈与回归门禁</text>
+  <text x="1000" y="616" class="card-t">核心技术栈与硬性约束</text>
   <text x="1000" y="640" class="card-b">Python 3.12 · FastAPI · Pydantic · MySQL</text>
   <text x="1000" y="662" class="card-b">自研三层 Wiki · Skill + Multi-Agent · Trace</text>
-  <text x="1000" y="684" class="pill" fill="#0369a1">核心 21/21 · 专项 67 项 · 门禁 14 项</text>
+  <text x="1000" y="684" class="pill" fill="#0369a1">核心 21/21 · 专项 67 项 · 约束 14 项</text>
 </svg>

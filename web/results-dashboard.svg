@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1160" role="img" aria-labelledby="title desc">
+<title id="title">Agent Harness 实测结果总览</title>
+<desc id="desc">同模型配对评测结果，展示任务达标、引用质量、Token、模型调用和 P95 时延对比。</desc>
+<defs>
+<style>
+.bg{fill:#f8fafc}.title{font:700 28px "PingFang SC","Microsoft YaHei",sans-serif;fill:#0f172a}.sub{font:400 15px "PingFang SC","Microsoft YaHei",sans-serif;fill:#475569}.h{font:700 16px "PingFang SC","Microsoft YaHei",sans-serif;fill:#0f172a}.b{font:400 14px "PingFang SC","Microsoft YaHei",sans-serif;fill:#334155}.num{font:700 26px "PingFang SC","Microsoft YaHei",sans-serif}.small{font:600 12px "PingFang SC","Microsoft YaHei",sans-serif}.axis{font:400 12px "PingFang SC","Microsoft YaHei",sans-serif;fill:#64748b}
+</style>
+</defs>
+<rect width="1400" height="1160" class="bg"/>
+<text x="48" y="52" class="title">Agent Harness · 同模型配对评测结果</text>
+<text x="48" y="79" class="sub">qwen-flash · temperature 0.1 · 6 类场景 × 4 次 · 24 段对话 / 28 次提问</text>
+<!-- KPI cards -->
+<g transform="translate(48,108)">
+<rect width="300" height="126" rx="16" fill="#eef2ff" stroke="#c7d2fe"/><text x="22" y="34" class="h">整段任务达标</text><text x="22" y="76" class="num" fill="#3730a3">24 / 24</text><text x="184" y="76" class="small" fill="#3730a3">基线 23 / 24</text><text x="22" y="104" class="b">多轮状态与治理规则减少漂移</text>
+<rect x="320" width="300" height="126" rx="16" fill="#ecfdf5" stroke="#a7f3d0"/><text x="342" y="34" class="h">引用精确率 / 召回率</text><text x="342" y="76" class="num" fill="#047857">100% / 100%</text><text x="342" y="104" class="b">20/20 引对且引全</text>
+<rect x="640" width="300" height="126" rx="16" fill="#eff6ff" stroke="#bfdbfe"/><text x="662" y="34" class="h">每段平均 Token</text><text x="662" y="76" class="num" fill="#1d4ed8">236.33</text><text x="808" y="76" class="small" fill="#1d4ed8">−50.1%</text><text x="662" y="104" class="b">基线 473.62 · 只送命中切片</text>
+<rect x="960" width="344" height="126" rx="16" fill="#fffbeb" stroke="#fde68a"/><text x="982" y="34" class="h">模型调用 / 每轮 P95</text><text x="982" y="76" class="num" fill="#b45309">12 / 868ms</text><text x="1152" y="76" class="small" fill="#b45309">−57.1% / −54.0%</text><text x="982" y="104" class="b">基线 28 次 / 1887ms</text>
+</g>
+<!-- bar chart -->
+<rect x="48" y="270" width="760" height="490" rx="16" fill="#fff" stroke="#e2e8f0"/>
+<text x="76" y="308" class="h">成本与时延：Harness vs 直答基线</text>
+<text x="76" y="334" class="sub">数值越低越好；每项按基线归一化为 100%</text>
+<line x1="220" y1="386" x2="740" y2="386" stroke="#e2e8f0"/><line x1="220" y1="486" x2="740" y2="486" stroke="#e2e8f0"/><line x1="220" y1="586" x2="740" y2="586" stroke="#e2e8f0"/><line x1="220" y1="686" x2="740" y2="686" stroke="#e2e8f0"/>
+<text x="76" y="422" class="h">平均 Token</text><rect x="220" y="400" width="520" height="24" rx="6" fill="#cbd5e1"/><rect x="220" y="434" width="260" height="24" rx="6" fill="#2563eb"/><text x="750" y="419" class="small">基线 473.62</text><text x="490" y="453" class="small" fill="#1d4ed8">Harness 236.33</text>
+<text x="76" y="522" class="h">模型调用</text><rect x="220" y="500" width="520" height="24" rx="6" fill="#cbd5e1"/><rect x="220" y="534" width="223" height="24" rx="6" fill="#6366f1"/><text x="750" y="519" class="small">基线 28</text><text x="452" y="553" class="small" fill="#4338ca">Harness 12</text>
+<text x="76" y="622" class="h">每轮 P95</text><rect x="220" y="600" width="520" height="24" rx="6" fill="#cbd5e1"/><rect x="220" y="634" width="239" height="24" rx="6" fill="#d97706"/><text x="750" y="619" class="small">基线 1887ms</text><text x="468" y="653" class="small" fill="#b45309">Harness 868ms</text>
+<text x="220" y="714" class="axis">0%</text><text x="470" y="714" class="axis">50%</text><text x="720" y="714" class="axis">100%（基线）</text>
+<!-- evidence map -->
+<rect x="840" y="270" width="464" height="490" rx="16" fill="#fff" stroke="#e2e8f0"/>
+<text x="868" y="308" class="h">从问题到证据的验收闭环</text>
+<circle cx="900" cy="370" r="22" fill="#eef2ff" stroke="#818cf8"/><text x="892" y="377" class="h" fill="#3730a3">1</text><text x="940" y="365" class="h">分流与权限</text><text x="940" y="387" class="b">身份 / 空间 / 项目</text>
+<path d="M900 394 L900 440" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="900" cy="470" r="22" fill="#eff6ff" stroke="#60a5fa"/><text x="892" y="477" class="h" fill="#1d4ed8">2</text><text x="940" y="465" class="h">命中与补读</text><text x="940" y="487" class="b">Skill / Reader / 原句</text>
+<path d="M900 494 L900 540" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="900" cy="570" r="22" fill="#fff1f2" stroke="#fb7185"/><text x="892" y="577" class="h" fill="#be123c">3</text><text x="940" y="565" class="h">治理与核验</text><text x="940" y="587" class="b">口径 / 单位 / 期间 / 冲突</text>
+<path d="M900 594 L900 640" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="900" cy="670" r="22" fill="#ecfdf5" stroke="#34d399"/><text x="892" y="677" class="h" fill="#047857">4</text><text x="940" y="665" class="h">回答与 Trace</text><text x="940" y="687" class="b">引用 / 停止原因 / 可复算</text>
+<text x="868" y="735" class="small" fill="#475569">关键结果：引用精确率 20/20 · 召回率 20/20</text>
+
+<rect x="48" y="790" width="1304" height="330" rx="16" fill="#fff" stroke="#c7d2fe"/>
+<text x="76" y="827" class="h">单块替换：Wiki 省掉了多少向量处理？</text>
+<text x="76" y="854" class="sub">同一任务：替换 1 个正文已变的分块。对照方案采用增量更新，无嵌入缓存命中；不假设 Milvus 需要全库重建。</text>
+<rect x="76" y="879" width="382" height="150" rx="12" fill="#eef2ff"/><text x="94" y="910" class="h">Wiki｜项目实测</text><text x="94" y="942" class="b">重新嵌入：0 个分块</text><text x="94" y="970" class="b">更新向量记录：0 条</text><text x="94" y="998" class="b">编译：1 次模型调用；替换耗时 902 ms</text><rect x="482" y="879" width="390" height="150" rx="12" fill="#f0f9ff"/><text x="500" y="910" class="h">Milvus｜稠密向量方案推算</text><text x="500" y="942" class="b">重新嵌入：1 个分块</text><text x="500" y="970" class="b">更新向量记录：1 条（写入新向量）</text><text x="500" y="998" class="b">端到端耗时：未做同环境测量</text><rect x="896" y="879" width="426" height="150" rx="12" fill="#ecfdf5"/><text x="914" y="910" class="h">每替换 1 块｜差额</text><text x="914" y="942" class="b">少嵌入 1 个分块</text><text x="914" y="970" class="b">少写 1 条向量记录</text><text x="914" y="998" class="b">若连续替换 100 个不同块：两项各少 100</text><text x="76" y="1065" class="b">计数单位是分块和向量记录，不是网络请求；批量写入可以一次处理多条。Wiki 仍有编译和发布成本。</text>
+<text x="76" y="1092" class="sub">902 ms 来自项目单块替换记录；上方 P95 降幅的对手是同模型直答，不是 Milvus。这两组数据都不能推出相对 Milvus 的提速倍数。</text></svg>

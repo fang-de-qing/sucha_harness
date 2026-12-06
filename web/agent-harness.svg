@@ -102,15 +102,15 @@
   <path d="M 374 605 L 404 605" class="arrow"/>
 
   <rect x="408" y="550" width="360" height="110" rx="12" fill="#ffffff" stroke="#7dd3fc"/>
-  <text x="426" y="578" class="card-t">按游标补读授权来源</text>
-  <text x="426" y="602" class="card-b">仅按宿主下发的 source_id 与游标翻下一页，</text>
+  <text x="426" y="578" class="card-t">按页补读授权来源</text>
+  <text x="426" y="602" class="card-b">仅按宿主指定的授权文档逐页往下读，</text>
   <text x="426" y="624" class="card-b">最多读 3 步、累计不超过 4000 字。</text>
 
   <path d="M 772 605 L 802 605" class="arrow"/>
 
   <rect x="806" y="550" width="522" height="110" rx="12" fill="#ffffff" stroke="#7dd3fc"/>
-  <text x="824" y="578" class="card-t">交回原句、锚点与停止原因</text>
-  <text x="824" y="602" class="card-b">只返回命中的原句、block_id 与未补齐项，由主控逐项核验锚点</text>
+  <text x="824" y="578" class="card-t">交回原句、出处与停止原因</text>
+  <text x="824" y="602" class="card-b">只返回命中的原句、出处编号与未补齐项，由主控逐项核对</text>
   <text x="824" y="624" class="card-b">后再并入证据池；全程写入 Trace，可随时回放排查。</text>
 
   <path d="M 447 270 L 447 306" class="dash"/>

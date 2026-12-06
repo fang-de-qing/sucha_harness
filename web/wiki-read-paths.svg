@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">激活与未激活信息的两条读取路径</title><desc id="desc">已激活信息进入已发布 Wiki 和正式答案，未激活信息通过问题关键词匹配后独立展示。</desc>
+<defs><style>
+.t{font:700 22px "PingFang SC","Microsoft YaHei",sans-serif;fill:#0f172a}.h{font:700 16px "PingFang SC","Microsoft YaHei",sans-serif;fill:#0f172a}.b{font:400 14px "PingFang SC","Microsoft YaHei",sans-serif;fill:#334155}.s{font:600 12px "PingFang SC","Microsoft YaHei",sans-serif}.arr{stroke:#64748b;stroke-width:2;fill:none;marker-end:url(#a)}
+</style><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 1L8 5L0 9z" fill="#64748b"/></marker></defs>
+<rect width="1200" height="360" fill="#f8fafc"/>
+<text x="36" y="42" class="t">Wiki 两条读取路径 · 可见 ≠ 生效</text>
+<text x="36" y="68" class="b">草稿可以被发现，但只有负责人激活后的知识才能成为正式答案依据</text>
+<rect x="36" y="104" width="260" height="210" rx="16" fill="#fff" stroke="#cbd5e1"/>
+<text x="62" y="140" class="h">知识记录</text>
+<rect x="62" y="158" width="208" height="54" rx="10" fill="#eef2ff" stroke="#c7d2fe"/><text x="80" y="191" class="h" fill="#3730a3">已激活</text><text x="168" y="191" class="s" fill="#3730a3">active = 1</text>
+<rect x="62" y="230" width="208" height="54" rx="10" fill="#fff7ed" stroke="#fed7aa"/><text x="80" y="263" class="h" fill="#c2410c">未激活</text><text x="168" y="263" class="s" fill="#c2410c">active = 0</text>
+<path d="M296 185H350" class="arr"/><path d="M296 257H350" class="arr"/>
+<rect x="360" y="132" width="278" height="106" rx="14" fill="#eef2ff" stroke="#c7d2fe"/><text x="382" y="166" class="h" fill="#3730a3">已发布 Wiki</text><text x="382" y="192" class="b">读取当前发布版本</text><text x="382" y="216" class="b">绑定 RS 原文证据</text>
+<rect x="360" y="238" width="278" height="76" rx="14" fill="#fff7ed" stroke="#fed7aa"/><text x="382" y="270" class="h" fill="#c2410c">问题关键词</text><text x="382" y="294" class="b">数据库全文 / 分词匹配</text>
+<path d="M638 185H700" class="arr"/><path d="M638 276H700" class="arr"/>
+<rect x="710" y="132" width="450" height="106" rx="14" fill="#ecfdf5" stroke="#a7f3d0"/><text x="734" y="166" class="h" fill="#047857">正式问答路径</text><text x="734" y="192" class="b">治理校验 → 模型受控成文 → 引用与证据轨道</text><text x="734" y="216" class="s" fill="#047857">参与正式结论</text>
+<rect x="710" y="238" width="450" height="76" rx="14" fill="#fff7ed" stroke="#fed7aa"/><text x="734" y="270" class="h" fill="#c2410c">独立参考栏</text><text x="734" y="294" class="b">答案下方展示命中记录 · 仅供参考 · 不参与成文</text>
+</svg>

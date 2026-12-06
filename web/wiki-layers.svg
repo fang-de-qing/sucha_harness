@@ -26,7 +26,7 @@
 
   <rect x="72" y="164" width="592" height="86" rx="12" fill="#eef2ff" stroke="#a5b4fc"/>
   <text x="92" y="192" class="card-t">① RS 来源切片层（Raw Source）</text>
-  <text x="92" y="216" class="card-b">上传时绑定项目空间与分类，切分为带稳定 ID、修订号和原文锚点的切片。</text>
+  <text x="92" y="216" class="card-b">上传时绑定项目空间与分类，切分为带编号、修订号和原文位置的切片。</text>
   <text x="92" y="236" class="card-b">未激活切片仅在参考栏可见，绝不混入正式回答。</text>
 
   <path d="M 368 252 L 368 274" class="arrow"/>
@@ -41,7 +41,7 @@
   <rect x="72" y="392" width="592" height="86" rx="12" fill="#fffbeb" stroke="#fcd34d"/>
   <text x="92" y="420" class="card-t">③ 已发布读取与可视化层</text>
   <text x="92" y="444" class="card-b">问答、主题页、关系图谱共用同一空间已发布版本，按项目分侧做关键词召回。</text>
-  <text x="92" y="464" class="card-b">点击证据编号可直接跳回原文锚点，不依赖 Embedding 或向量库。</text>
+  <text x="92" y="464" class="card-b">点击证据编号可直接跳回原文出处，不依赖 Embedding 或向量库。</text>
 
   <rect x="712" y="108" width="640" height="388" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
   <text x="736" y="142" class="sec">二、日常治理与实测开销</text>
